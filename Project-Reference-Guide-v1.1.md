@@ -1,4 +1,4 @@
-![Project Reference Guide v1.1](https://www.dropbox.com/s/8jb3squkxttduj0/Screen%20Shot%202023-05-22%20at%209.11.10%20PM%20%40%20300ppi.png?raw=1)
+![Project Reference Guide v1.1](https://www.dropbox.com/s/8gaqs5lsl30318s/Screen%20Shot%202023-05-22%20at%209.11.10%20PM%20%40%20300ppi.png?raw=1)
 
 # Contents
 ## [Getting Started](#1-getting-started)
