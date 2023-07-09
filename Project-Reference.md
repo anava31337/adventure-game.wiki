@@ -1,6 +1,5 @@
-[TEST](#test)
 # Contents
-## Getting Started
+## [Getting Started](#a)
 ### Working in Unity
 - Navigating the Interface 
 - Scene 
@@ -19,9 +18,7 @@
 ## Creating A Game Build
 ## Glossary
 
-# Getting Started
+# <a name="a"></a> Getting Started
 ## Working in Unity
 ### Navigating the Interface
 First we will begin by familiarizing ourselves with Unity’s interface. Below is a screenshot of a standard ‘TEST‘ Scene, along with some labeled elements.
-
-### TEST [#test]
