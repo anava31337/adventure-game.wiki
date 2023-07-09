@@ -13,10 +13,12 @@
 - Adding New GameObject(s)
 - Sprite Editor
 - Creating Prefabs
-
+[My Heading](#custom-id)
 ## Creating & Editing Maps
 ## Creating A Game Build
 ## Glossary
+
+### My Heading {#custom-id}
 
 # Getting Started
 ## Working in Unity
