@@ -19,6 +19,18 @@
 # Game Elements
 # Music/Sound
 # Technical Description
+Initially, the game will be released as a PC/Mac standalone version.
+
+Could add console support (through e-stores) 
+in the future.
+
+Consider the following engines: Unity 3D
+
+For project management use JIRA. Use Github for 
+storing code and assets.
+
+TBD properly in Technical Design Document.
+
 # Marketing/Funding
 # Demographics
 # Localization
