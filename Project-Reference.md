@@ -14,12 +14,12 @@
 - Sprite Editor
 - Creating Prefabs
 
-[TEST](#custom-id1)
+[TEST](#test)
 ## Creating & Editing Maps
 ## Creating A Game Build
 ## Glossary
 
-### TEST {#custom-id1}
+### TEST {#test}
 
 # Getting Started
 ## Working in Unity
