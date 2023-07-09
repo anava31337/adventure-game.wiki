@@ -38,3 +38,145 @@ Assets such as art and music or sound effect files can be added to the project b
 ### <a name="1a-game"></a> Game
 Game View is where we can see a preview of the game, approximately as the player should see it. Some things (such as UI elements, because they are based on screen position and may be too large to fit within this window) may look strange here, and resolution can be a bit distorted based on how big the window and the application itself are in your OS. In other words, this view likely won’t be pixel perfect, and may even play worse in terms of performance and quality than if you were to create an actual build, which we will go over later but it is sufficient for most testing purposes. Game view can also be set to ‘Maximize on Play‘ with the click of a button just under the Game tab to the right indicated in Fig 1.2 below, though even when maximized resolution will still be distorted based on window size. 
 
+Inspector
+Here we can inspect information of specific GameObject(s) and other assets by selecting them in the current Scene or by selecting them within the Project tab. This is also where we attach new Component(s) to GameObject(s), and by doing so, add new functionality to them. All of the Component(s) (and by extension, any public or ‘serialized’ variables) attached to a given GameObject can be viewed and altered here.
+
+Components
+In Fig 1.1, we can see the ‘Player’ Prefab is selected in the Hierarchy tab, and in the Inspector, we can see the Transform, SpriteRenderer, Animator and RigidBody Components are attached to the ‘Player’. Each of these Components has different variables, which can be altered to change the behavior of the GameObject they are attached to in some way. 
+For example, the Transform Component has X/Y/Z variables for each Position, Rotation and Scale, which as you may already be aware or have guessed, are used to define the position, rotation and scale of the selected GameObject in the Game World. The Transform Component is automatically attached to all GameObjects by default and cannot be deleted or removed, but other Components can be added or removed as needed for functionality. Any scripts that are custom written for the project are also attached just like Components.
+
+Project Structure
+Not a Unity term but one we will use to describe the structure of folder/file organization for the project. Project file structure may evolve over time and if it can be improved upon for the sake of organization, ease of use or practicality, should be, but for now the overall structure should be fairly adequate for keeping track of where things should go. It may be a good idea to familiarize yourself with where particular assets (art, music, sounds, Prefab(s), etc.,) are kept, as well as the overall file structure in general.
+
+Adding Assets
+Adding and keeping art, music, sound effects, map files, etc., organized should be fairly straightforward. As stated previously, Assets can be added directly to the project by dragging/dropping from a file navigation application such as Windows Explorer or Finder (if using Mac OS) into the Project tab. Each type of Asset has a specific folder that it should be kept in. All of the Art assets, such as character sprite sheets or Tilesets are stored under the 
+‘...Assets/Resources/Art’ folder, highlighted in the image below, each with their own appropriate folders.
+
+The arrow to the left of the folder icon can be used to expand or collapse each set of folders/subfolder(s). You will notice there are many subfolders in the Art resources folder such as Animations, Animation Controllers, Debug, Effects, Items, NPCs, etc.,. Each of these folders are pretty self-explanatory except for a few. You would put art for the Player character in the ‘Assets/Resources/Art/Player’ folder, art for the NPCs and enemies in their respective ‘Enemies’, and ‘NPCs’ folders, etc., It is also important to note that the ‘Assets/Resources/Art‘ folder structure and the ‘Assets/Resources/Prefabs‘ folder structure are very similar, though serve different purposes. It is important to make sure we are placing art into the ‘Resources/Art‘ folder, and not the ‘Resources/Prefabs’ folder.
+
+Tilesets as of right now have three subfolders into which they are divided, ‘Overworld‘, ‘Dungeons’ and ‘Towns’, but we could further subdivide those into different categories later if desired, this just seemed like a basic way to organize different types of locations the player may encounter.
+
+Adding New GameObject(s)
+Most of the time, when we are creating new GameObject(s) (or Prefab(s)) it is generally  because we are adding a sprite into the game to create some sort of visual element that may or may not interact with the Game World in some way. This process is pretty simple, as we can directly drag and drop any given sprite directly from the Art folder it is contained in, into the Hierarchy or Scene view, which will automatically attach that sprite to a new GameObject with a Sprite Renderer (and Transform) component and place in it the Game World via the Scene view or Hierarchy tab.
+If we are using art which contains multiple sprites in a single file, such as sprite sheets for characters, or tilesets for tiles, we must first let Unity know that the artwork contains multiple sprites and we must then slice the art into different ‘cells’ using the Sprite Editor. 
+
+To do this we must access the Sprite Editor window, and first select the art file (the actual .png file, not the GameObject/Prefab) in the Project tab, and then view the Import Settings of the art asset in the Inspector tab. Within the Inspector tab will be a ‘Sprite Editor‘ button which will open the Sprite Editor.
+Alternatively, you can use the Unity toolbar at the top of the Unity application and navigate to Window/2D/Sprite Editor, though you must still first select the artwork you want to edit via the Project tab in order to open that art in the Sprite Editor.
+
+Sprite Editor
+Using the Sprite Editor, we can split a single .png sprite sheet file into a multi-cell or multi-framed art asset, allowing us to then make tiles or animations from that art.
+There are different ways in which we can split or slice artwork, which way we do so depends on what kind of art we are working with. We will go over this process in further detail later.
+
+Creating Prefabs
+We have learned how we can create GameObject(s) from art files and how to work with them a bit, and we have talked about Prefab(s) but what exactly is a Prefab? Simply stated it is a predefined GameObject. We will mostly use them for things that the player interacts with, including doors, Items, NPCs, Enemies, etc.,. but we will also create Prefab(s) for Objects, which in this sense means any non-tile artwork that is used for making Tiled maps.
+
+For example, if we were to create an Item such as an Apple and we want to add some code to heal the player whenever they pick one up in the world, it is useful to make a Prefab which always has the predefined behavior of an Apple. Basically it serves as the template or blueprint from which we will use to generate Apples into the Game World.
+
+To make that example a bit more concrete, let’s imagine how we would create that Apple “template”. First, we would need art for the Apple obviously. Then, we would add that art into the project via the appropriate Art folder. In this case, perhaps the ‘Assets/Resources/Art/Items/Power Ups’ folder would be a good location to place to drop this type of art. After that, we can grab it from the folder we just placed in, drag and drop it into the Hierarchy tab, and we can see we have visual representation of our Apple in the Game World, and have created a GameObject of an Apple by doing this. Which is great, but what about the behavior of an Apple? Well, if we want our character or other objects in the world to “collide“ with the Apple, then we will also want to add a component called a BoxCollider2D. 
+
+We can add this component by selecting the Apple in the Hierarchy tab, viewing the components attached to the Apple in the Inspector tab, and then at the bottom of the Inspector tab, there is a button labeled ‘Add Component’ which we can click to bring up a pop up menu. In this pop up menu, we can actually do a search for the component we are looking for if we know the name of the component (BoxCollider2D, in this case) or we can browse through different categories of components, most of which come with Unity. This is also where any Scripts or code that is custom written for our game can be attached to different GameObject(s) as well.
+Speaking of code that is written specifically for our game, there would also likely be another script called ‘Apple’ that would be attached to this ‘Apple’ GameObject in order to make it behave like we want the apple to behave for our purposes. For example, if we want it to heal the hero’s HP or perhaps we want the apple to be able to fall from a tree and disappear if the player doesn’t grab the apple within 30 seconds, or something to that effect. We would first have to write the code in order to actually make the apple disappear or to heal the player or whatever we want the apple to do, and then add that code to the ‘Apple’ GameObject the same way we would add a Component.
+So, now we have our apple set exactly the way that we want all the apples in the game to behave. We can now make a Prefab from it, so that when we generate our apples from the code that loads the game maps, and by extension the items and characters that inhabit the world, all the apples generated from that code will load a copy of this apple template or Prefab. All we have to do to create a Prefab, is to drag this ‘Apple’ GameObject we have edited over from the Hierarchy tab into the Project tab in the appropriate folder. This is why the ‘Assets/Resources/Art’ folder and the ‘Assets/Resources/Prefabs’ folder are structured almost identically, because in Tiled we refer to the location of the art file to generate the Tiled map, but in Unity we load any ‘Objects’ as Prefab(s) so it is fairly simple to tell Unity where the Prefab is located based on Tiled map data and the location of the art that Tiled is referring to.
+
+Animations
+Creating animations that can be used in-game is a bit of a tedious process but it is important to understand. Rarely will we ever actually animate a GameObject from scratch. Most of the elements in the game that require animation are characters; NPCs, Enemies, etc.,. As such, once we have our Player character fully animated, we will use them as the base template for all other NPCs and any humanoid enemies too, though some enemies and NPCs might require additional animation work on a case by case basis as well.
+
+Adding an Animation Controller to a GameObject
+Before we can begin to actually animate anything, there are several things we must do. First, the GameObject we want to animate must have an ‘Animation Controller’ linked to the ‘Animator’ component of that GameObject. To do that, first we must create an Animation Controller. Navigate to the ‘Assets/Resources/Art/Animation Controllers’ folder. Now in the right area of the Project tab, right click in an empty spot in the folder and select ‘Create>Animation Controller’. 
+
+So for example, to create an Animation Controller for an NPC character, let us navigate to the ‘Assets/Resources/Art/Animation Controllers/NPC’ folder. Since there are no Animation Controllers in this folder yet, we can just go ahead and click anywhere in the right area of the Project tab and select ‘Create>Animation Controller’, and go ahead and name the Animation Controller we just created ‘NPC’. 
+
+Now that we have an Animation Controller created for our NPC character, we can go ahead and attach it to a GameObject by selecting the GameObject in the Hierarchy tab or Scene view, then dragging the ‘NPC’ Animation Controller we just created into the Inspector tab where the Components of the GameObject can be viewed, to the ‘Controller’ field of the Animator component. Now, when we select that GameObject and navigate to the ‘Animation’ tab (located just to the right of the Scene tab) we can view the animations that are attached to that GameObject/Animation Controller, and any Animation Parameters that the Animation Controller has as well.
+
+Adding an Animation Layer
+You may or may not notice we don’t have any animations attached to this new Animation Controller, but before we can add an Animation, we will need to add an animation Layer. For our purposes, most things in the game will only have one animation Layer, which we will always name the ‘Base Layer‘. To add this ‘Base Layer’, in the ‘Animation’ tab select ‘Layers’ tab as shown in the figure below and click on the plus sign on the right hand side and name the layer ‘Base Layer‘. That’s all we have to do in this area, but we will also have to add an animation Parameter.
+
+Adding Animation Parameters to an Animation Controller
+Next we will add a Parameter to our Animation Controller which will serve as the ‘trigger’ to play our Animation. While Animations and animation Parameters are slightly different, we will basically use them in unison. In other words, for every animation Parameter we have for an Animation Controller, we will also have a corresponding Animation for that Parameter as well. That way we can change the state of a Parameter, (True/False, in our case) and turn animations off and on accordingly. 
+The code I have built to switch the animations works by changing the Animation based on the current animation Parameter state. For example, if a character has a “WalkRight” Parameter, when the animation is triggered by pressing the button that makes the character move right, all other animation Parameters are set to “False” and the “WalkRight” parameter is set to “True”, which in turn changes the Animation state itself to “WalkRight“ and disables all other animation states.
+To add a new Parameter, all you have to do is navigate to the Animation tab, then below that you will see ‘Layer’ and ‘Parameter’. Select ‘Parameter’, and then click the + symbol to the lower right of the Parameter tab, and then select “Bool” and name the Parameter. Keep in mind the Parameter itself should have the exact same name as whatever the name of the Animation itself is or will be.
+
+Creating Animations
+So now that we have a ‘Base Layer‘ animation layer, and a Parameter for our animation, we can actually create an animation, and then attach some sprites to that animation. First, let’s create an Animation by navigating to the ‘Assets/Resources/Art/Animations/NPC‘ folder. Right click in the right area of the project tab, inside the folder we just navigated to and select, ‘Create>Animation‘ and go ahead and name our Animation ‘WalkRight’, just like we named our Parameter.
+
+Attaching Animations to GameObject(s)
+So now we have an Animation that we can to add to our Animator. To do this, navigate to the Animator tab, and drag the ‘WalkRight‘ animation we just created into the right portion of the Animation tab, where the ‘Entry’, ‘Any State‘ and ‘Exit’ states can be seen. It will automatically be attached to the ‘Entry’ state, so that the ‘WalkRight’ animation becomes the default animation applied to this GameObject whenever it is first loaded into the Game World. Now normally, we would probably want the ‘IdleRight‘ or ‘IdleLeft’ animations to be the default animations applied to a character but for example purposes, let’s continue using the ‘WalkRight’ animation and follow through with that just for illustrative purposes.
+So, now that we have added this animation to this GameObject’s Animator, we can then navigate to the Animation tab to the right of the Animator tab as seen below, and now we have the option to select the ‘WalkRight‘ animation we just added to the Animator. In order to actually add sprites to this ‘WalkRight‘ animation we must drag them from the Project tab into the right portion of the Animation tab shown in the image below. Once moved, they are assigned to the ‘WalkRight‘ animation, and can be reordered as needed to produce the correct appearance and can also be spread out to lengthen a particular frame of animation.
+
+We can also preview the animation here in the Animation tab just by pressing the play button. But in order to make our ‘WalkRight’ animation loop so that it plays over and over as long as the ‘WalkRight’ parameter is true, we have to navigate to where we first created the ‘WalkRight’ animation in the ‘Resources/Art/Animations/NPC‘ folder in the Project tab and select it. Now view in the Inspector and check the ‘Loop Time’ option.
+Note that we can also alter the speed of the animation by changing the ‘Samples’ here as well, which is essentially the FPS (frames per second) of the animation. Typically we want a lower number for most animations such as walking, jumping, etc., typically around 8-12, but attack animations and some other animations might look better at a high Sample rate.
+
+Creating Animation Transitions
+To make transitions to new animations, just right click on the initial state we want the transition to come from (typically ‘Any State’ for our purposes, though we may later require more complex animation transitions), click ‘Make Transition’ and just click on the animation state you want to transition to.
+For most of our animations, transitions will be pretty simple. Essentially what we want for most of our humanoid characters will look something like this: 
+
+
+
+This is so every animation can be reached from any other state, or ‘Any State’, and we want the default animation to be the ‘IdleRight’ (or sometimes ‘IdleLeft’). Because this process is a bit tedious and complex, this is why we will use the Player character as a template for all other character animations once he is fully completed and animated the way he should be in order to save time and work.
+
+Creating & Editing Maps
+Tiles
+
+Before adding a Tileset to Tiled to build a map, it is best practice to add the Tileset into Unity first and then from that same art file, load the same Tileset into Tiled so that when the Map is saved from Tiled as a ‘.json’ file, the art refers to the correct file location and is read properly into Unity.
+
+In order for the art to refer to the file location of the Tileset, it has to be embedded into the map. What that essentially means is that when the ‘.json’ file created from Tiled is opened, the path where the art is located is embedded as such:
+
+
+
+In Fig 1.4 on line 696, a reference to the ‘adventuregame.png’ file can be seen, which is the value of the “image” attribute. In a file where the Tileset is not embedded, there is no actual reference to the location of the file, but rather a reference to the file location of the ‘.tsx’ or the unembedded Tileset file, which makes it impractical for telling Unity where the actual art is. This is why it is best practice to first import the art into the appropriate folder in Unity before creating the loading the art in Tiled and creating your map, and to ensure all the tiles and objects are embedded into the Tiled map as well.
+
+Adding a New Tileset in Unity
+First locate the most appropriate folder in the project to place the Tileset in Unity. Again, for now, Tilesets are divided into three categories: Dungeons, Towns and Overworld, and we can create further categories later or change how they are divided if for some reason it becomes too complex to navigate this way or a better system of categorization is later developed.
+When adding new Tilesets, before actually importing the art for the Tileset into the project, first create a folder for the Tileset and give it the same name as the filename of the Tileset art itself. For example, if .png file for the Tileset is named “adventuregame.png“, name the folder which will contain the file, “adventuregame“, and place the art for that Tileset in that folder. Best practice is to copy/paste the name from the file when creating the new folder to avoid any spelling differences/mistakes.
+
+The easiest way to split a tileset up is by navigating to and selecting the tileset art file in the Project tab. In the Inspector tab, make sure the art is set to ‘Multiple‘ and open up tileset art in the Sprite Editor.
+Then from the Sprite Editor, in the top left of the select the ‘Slice’ option, then for Type, select ‘Grid by Cell Size’. In this case, our cell size will be 16x16, because that is the size of the tiles we are working with. So, then in the Pixel Size X and Y, enter 16. Also for tilesets, we always want to select ‘Keep Empty Rects’, we will also always set our Pivot Point to Center, and our method to Delete Existing. Then we just click ‘Slice’ and our art has been sliced!
+
+Adding a New Tileset in Tiled
+To add a new Tileset to Tiled, find the 
+
+Placing Tiles in Tiled
+Ensure the ‘Stamp Brush’ tool is the active selected tool, indicated by the stamp icon on the upper portion of the Tiled window interface as circled below. 
+
+Flipping/Rotating Tiles in Tiled
+Flip a Tile on the x-axis: press the ‘x’ key while using the Stamp Brush tool.
+Flip a Tile on the y-axis: press the ‘y’ key while using the Stamp Brush tool.
+Rotate a Tile clockwise: press the ‘z’ key while using the Stamp Brush tool.
+Rotate a Tile counter-clockwise: press ‘z’ + Shift keys while using the Stamp Brush tool.
+
+Adding Tile Animations in Tiled
+Text
+
+Objects
+‘Objects’ in this sense are used to place things on the map that do not have the limitation of being bound to the map by tile size or even placement on the tile grid. This can range from things like simple art elements for example, perhaps an ‘object set’ of trees that vary in size and should not be bound to the map by placing them on specific tiles or tile coordinates. Also, anything which the Player interacts with that might require specific code in order to function as intended will likely also be considered an ‘Object’. For example, Items (both ‘Power Ups’ and ‘Inventory’ type items), or interactive elements in the environment. So, the apple example we looked at earlier is a good example of an Object.
+
+Adding New Objects in Unity
+Text
+
+Adding “Object” Set in Tiled
+Text
+
+Placing Objects in Tiled
+Text
+
+Flipping/Rotating Objects in Tiled
+Flip an Object on the x-axis: press the ‘x’  key while using the Insert Tile tool.
+Flip an Object on the y-axis: press the ‘y’  key while using the Insert Tile tool.
+Rotate an Object clockwise: press the ‘z’  key while using the Insert Tile tool.
+Rotate an Object counter-clockwise: press ‘z’ + Shift keys while using the Insert Tile tool.
+
+Layer Properties
+Layer Opacity and Color Tint in Tiled
+Text
+
+Parallax Scrolling in Tiled
+Text
+
+Other Layer Properties in Tiled
+
+Map Properties
+Map Properties
+Text
+
+Creating A Game Build
+Text
