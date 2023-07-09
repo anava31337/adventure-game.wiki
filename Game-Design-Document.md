@@ -1,4 +1,4 @@
-# Game Overview
+# Game Overview/Project Description
 - The executive summary
 - A very brief description of the theme and setting of the game
 - A few bullet points introducing the main features
@@ -8,6 +8,8 @@
 ## Story
 ## Theme
 ## Gameplay
+### Objectives
+### Game Progression
 ## Game Mechanics
 ## Items
 ### Power Ups
@@ -19,9 +21,9 @@
 # Game Elements
 # Music/Sound
 # Technical Description
-Initially, the game will be released as a PC/Mac standalone version.
+Initially, the game will release as a digital PC/Mac standalone version available through common retailers such as Steam, GOG, etc.,.
 
-Could add console support (through e-stores) 
+Could add console support (through e-stores, perhaps no physical release?) 
 in the future.
 
 Consider the following engines: Unity 3D
