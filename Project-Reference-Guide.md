@@ -1,4 +1,4 @@
-![Project Reference Guide v1.1](https://www.dropbox.com/s/8gaqs5lsl30318s/Screen%20Shot%202023-05-22%20at%209.11.10%20PM%20%40%20300ppi.png?dl=02%20at%209.11.10%20PM%20%40%20300ppi.png?dl=0)
+![Project Reference Guide v1.1](https://uc11a50ee5b2c8b87335f0252471.dl.dropboxusercontent.com/cd/0/get/B_ivD14sQeW76nH5seWk5yVLo42ucoF-2Zq7P03tN9yc7MzeCOSDVXwc1Q5yDhl_BUrcP0laeR-ipzBSzc-wiUQ5aHC2EekfpYwDABqVGUHIzyPowUOObB9J-i0QOiFrnKffxQIh1dEPHBfbS-D8bEREcNqf337EPMtFKbq5oCHt6ujKjrQHZjMNMw1fy9jblhUmo3V1WaYOsdnVG7FnY9Ug/file#)
 # Contents
 ## [Getting Started](#1-getting-started)
 ### [Working in Unity](#1a-working-in-unity)
