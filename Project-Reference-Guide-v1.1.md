@@ -35,22 +35,23 @@ A list of all the GameObject(s) the current Scene is displayed here in a list fo
 
 ### <a name="1a-project"></a> Project
 This is where we navigate to the physical location of the files used in the project and add new art and other assets to the project. Notice that this is displayed in both in List format, on the left portion of the tab (for folder navigation only, not for selecting or adding new files), and Icon format in the right portion of the tab (for dragging and dropping assets, examining details of selected assets, etc.,). 
+
 Assets such as art and music or sound effect files can be added to the project by dragging/dropping from a file navigation application such as Windows Explorer or Finder (if using Mac OS) into the Project tab. Add new assets (GameObject(s), Prefab(s), etc.,) to the current Scene by dragging from this right area and moving them to either the Hierarchy tab, or to the Scene view tab directly.
 
 ### <a name="1a-game"></a> Game
 Game View is where we can see a preview of the game, approximately as the player should see it. Some things (such as UI elements, because they are based on screen position and may be too large to fit within this window) may look strange here, and resolution can be a bit distorted based on how big the window and the application itself are in your OS. In other words, this view likely won’t be pixel perfect, and may even play worse in terms of performance and quality than if you were to create an actual build, which we will go over later but it is sufficient for most testing purposes. Game view can also be set to ‘Maximize on Play‘ with the click of a button just under the Game tab to the right indicated in Fig 1.2 below, though even when maximized resolution will still be distorted based on window size. 
 
-Inspector
+### <a name="1a-inspector"></a> Inspector
 Here we can inspect information of specific GameObject(s) and other assets by selecting them in the current Scene or by selecting them within the Project tab. This is also where we attach new Component(s) to GameObject(s), and by doing so, add new functionality to them. All of the Component(s) (and by extension, any public or ‘serialized’ variables) attached to a given GameObject can be viewed and altered here.
 
-Components
+### <a name="1a-components"></a> Components
 In Fig 1.1, we can see the ‘Player’ Prefab is selected in the Hierarchy tab, and in the Inspector, we can see the Transform, SpriteRenderer, Animator and RigidBody Components are attached to the ‘Player’. Each of these Components has different variables, which can be altered to change the behavior of the GameObject they are attached to in some way. 
 For example, the Transform Component has X/Y/Z variables for each Position, Rotation and Scale, which as you may already be aware or have guessed, are used to define the position, rotation and scale of the selected GameObject in the Game World. The Transform Component is automatically attached to all GameObjects by default and cannot be deleted or removed, but other Components can be added or removed as needed for functionality. Any scripts that are custom written for the project are also attached just like Components.
 
-Project Structure
+### <a name="1a-project-structure"></a> Project Structure
 Not a Unity term but one we will use to describe the structure of folder/file organization for the project. Project file structure may evolve over time and if it can be improved upon for the sake of organization, ease of use or practicality, should be, but for now the overall structure should be fairly adequate for keeping track of where things should go. It may be a good idea to familiarize yourself with where particular assets (art, music, sounds, Prefab(s), etc.,) are kept, as well as the overall file structure in general.
 
-Adding Assets
+### <a name="1a-adding-assets"></a> Adding Assets
 Adding and keeping art, music, sound effects, map files, etc., organized should be fairly straightforward. As stated previously, Assets can be added directly to the project by dragging/dropping from a file navigation application such as Windows Explorer or Finder (if using Mac OS) into the Project tab. Each type of Asset has a specific folder that it should be kept in. All of the Art assets, such as character sprite sheets or Tilesets are stored under the 
 ‘...Assets/Resources/Art’ folder, highlighted in the image below, each with their own appropriate folders.
 
