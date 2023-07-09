@@ -1,1 +1,1 @@
-Welcome to the AdventureGame wiki!
+Welcome to the Adventure Game wiki! Here you'll find several helpful documents that are continually evolving and being improved upon, including the Game Design Document, Technical Design Document and Project Reference Guide.
