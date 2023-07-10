@@ -224,40 +224,44 @@ Creating A Game Build
 (Placeholder Text)
 
 # <a name="_glossary"></a> Glossary
-## <a name="_glossary-numerical"></a> 0#
-## <a name="_glossary-a"></a> A
-## <a name="_glossary-b"></a> B
+[//]: # (## <a name="_glossary-numerical"></a> 0#)
+[//]: # (## <a name="_glossary-a"></a> A)
+[//]: # (## <a name="_glossary-b"></a> B)
 ## <a name="_glossary-c"></a> C
 ### <a name="_glossary-c-component"></a> **Component**
 A Component is a script which gives functionality to a GameObject. Unity comes installed with many standard components. The most basic of which is the  ‘Transform’ component. Every GameObject automatically has a Transform component when they are created, which indicates its physical location in the Game World (an X/Y/Z coordinate used to position the GameObject in the Game world). There are many other standard components such as the SpriteRenderer, which renders a 2D image which most of our art assets will probably have. Any custom written scripts are also considered components. You can learn more about individual components and what they do in the Unity 2019.4 LTS Manual here [https://docs.unity3d.com/2019.4/Documentation/Manual/](https://docs.unity3d.com/2019.4/Documentation/Manual/)
-## <a name="_glossary-d"></a> D
-## <a name="_glossary-e"></a> E
-## <a name="_glossary-f"></a> F
+
+[//]: # (## <a name="_glossary-d"></a> D)
+[//]: # (## <a name="_glossary-e"></a> E)
+[//]: # (## <a name="_glossary-f"></a> F)
 ## <a name="_glossary-g"></a> G
 ### <a name="_glossary-g-gameobject"></a> **GameObject**
 Unity defines a GameObject as a “Base class for all entities in Unity Scenes.”  Essentially, everything that can be placed into the Game World is a GameObject. Including sprites, tile maps, the camera, and UI elements.
-## <a name="_glossary-h"></a> H
-## <a name="_glossary-i"></a> I
-## <a name="_glossary-j"></a> J
-## <a name="_glossary-k"></a> K
-## <a name="_glossary-l"></a> L
-## <a name="_glossary-m"></a> M
-## <a name="_glossary-n"></a> N
-## <a name="_glossary-o"></a> O
+
+[//]: # (## <a name="_glossary-h"></a> H)
+[//]: # (## <a name="_glossary-i"></a> I)
+[//]: # (## <a name="_glossary-j"></a> J)
+[//]: # (## <a name="_glossary-k"></a> K)
+[//]: # (## <a name="_glossary-l"></a> L)
+[//]: # (## <a name="_glossary-m"></a> M)
+[//]: # (## <a name="_glossary-n"></a> N)
+[//]: # (## <a name="_glossary-o"></a> O)
 ## <a name="_glossary-p"></a> P
 ### <a name="_glossary-p-Prefab"></a> **Prefab**
 A Prefab is an extension of a GameObject that has been saved as a predefined, specific instance of that GameObject. In our project, almost everything will have a Prefab, besides tiles. Essentially anything that interacts with the player or the world. The Player, NPCs, Enemies, Items, etc., will all have a corresponding Prefab that has all the of the appropriate functionality for the GameObject saved so that it can be loaded into the world in a specific way.
-## <a name="_glossary-q"></a> Q
-## <a name="_glossary-r"></a> R
+
+[//]: # (## <a name="_glossary-q"></a> Q)
+[//]: # (## <a name="_glossary-r"></a> R)
 ## <a name="_glossary-s"></a> S
 ### <a name="_glossary-s-scene"></a> **Scene**
 A Scene is essentially the equivalent of a level. Each Scene is loaded from the project separately. Scenes should be named the same name as the Tiled map upon which they are based. For example if the name of the Tiled map is “Dungeon1.json“, the scene should be named “Dungeon1“. The reason being that the MapManager script uses the scene name to load the appropriate map from the ‘...Assets/Resources/Maps’ folder.
 ## <a name="_glossary-t"></a> T
 ### <a name="_glossary-t-tileset"></a> **Tileset**
 A collection of tiles contained in a single ‘.png’ file. Tilesets are split when importing into Tiled / Unity respectively. Standard tile size for our project is 16 x 16 pixels. No spacing between tiles in the art file. “Blank” or “empty” tiles (a completely transparent area devoid of any pixels in a single tile area) in the tileset are also considered tiles and will be assigned a number ID/index of their own up splitting the Tileset.
-## <a name="_glossary-u"></a> U
-## <a name="_glossary-v"></a> V
-## <a name="_glossary-w"></a> W
-## <a name="_glossary-x"></a> X
-## <a name="_glossary-y"></a> Y
-## <a name="_glossary-z"></a> Z
+
+[//]: # (## <a name="_glossary-u"></a> U)
+[//]: # (## <a name="_glossary-v"></a> V)
+[//]: # (## <a name="_glossary-w"></a> W)
+[//]: # (## <a name="_glossary-x"></a> X)
+[//]: # (## <a name="_glossary-y"></a> Y)
+[//]: # (## <a name="_glossary-z"></a> Z)
