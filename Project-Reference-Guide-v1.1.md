@@ -46,19 +46,19 @@
 ### [Map Properties](#2d-map-properties)
 - [Map Properties](#2d1-map-properties)
 
-## Creating A Game Build
+## [Creating A Game Build](#3-creating-a-game-build)
 
-## Glossary
+## [Glossary](#_glossary)
 
 # <a name="1-getting-started"></a> Getting Started
 ## <a name="1a-working-in-unity"></a> Working in Unity
 ### <a name="1a-navigating-the-interface"></a> Navigating the Interface
-First we will begin by familiarizing ourselves with Unity’s interface. Below is a screenshot of a standard ‘TEST‘ Scene, along with some labeled elements.
+First we will begin by familiarizing ourselves with Unity’s interface. Below is a screenshot of a standard ‘TEST‘ _**Scene**_, along with some labeled elements.
 
 These are the most basic and important elements of navigating the interface. Almost everything takes places in one of these windows/tabs.
 
 ### <a name="1a-scene"></a> Scene
-Scene view is where we can move and manipulate GameObject(s) in the physical space of the ‘Game World’. Almost everything in Unity is considered a GameObject. If it’s in the game, chances are it is derived from a GameObject. They are essentially the building blocks of making games in Unity. A Prefab is very similar, except that it has been predefined by the user to always behave in a specific way or perform a specific function. GameObject(s) and Prefab(s) can be dragged and dropped from the Project tab directly into the Scene view/Game World.
+Scene view is where we can move and manipulate _**GameObject(s)**_ in the physical space of the ‘Game World’. Almost everything in Unity is considered a [_**GameObject**_](#_glossary-g-gameobject). If it’s in the game, chances are it is derived from a _**GameObject**_. They are essentially the building blocks of making games in Unity. A _**Prefab**_ is very similar, except that it has been predefined by the user to always behave in a specific way or perform a specific function. _**GameObject(s)**_ and _**Prefab(s)**_ can be dragged and dropped from the Project tab directly into the Scene view/Game World.
 
 ### <a name="1a-hierarchy"></a> Hierarchy
 A list of all the GameObject(s) the current Scene is displayed here in a list format. This is almost the same as the Scene view in the sense that GameObject(s) can be placed here directly from the Project tab, yet it can be easier to find and select specific GameObject(s) here due to the list format, particularly if you know the name of the GameObject in a scene where there may be hundreds or even thousands of GameObject(s).
@@ -76,7 +76,7 @@ Here we can inspect information of specific GameObject(s) and other assets by se
 
 ### <a name="1a-components"></a> Components
 In Fig 1.1, we can see the ‘Player’ Prefab is selected in the Hierarchy tab, and in the Inspector, we can see the Transform, SpriteRenderer, Animator and RigidBody Components are attached to the ‘Player’. Each of these Components has different variables, which can be altered to change the behavior of the GameObject they are attached to in some way. 
-For example, the Transform Component has X/Y/Z variables for each Position, Rotation and Scale, which as you may already be aware or have guessed, are used to define the position, rotation and scale of the selected GameObject in the Game World. The Transform Component is automatically attached to all GameObjects by default and cannot be deleted or removed, but other Components can be added or removed as needed for functionality. Any scripts that are custom written for the project are also attached just like Components.
+For example, the Transform [_**Component**_](#_glossary-c-component) has X/Y/Z variables for each Position, Rotation and Scale, which as you may already be aware or have guessed, are used to define the position, rotation and scale of the selected GameObject in the Game World. The Transform Component is automatically attached to all GameObjects by default and cannot be deleted or removed, but other Components can be added or removed as needed for functionality. Any scripts that are custom written for the project are also attached just like Components.
 
 ### <a name="1a-project-structure"></a> Project Structure
 Not a Unity term but one we will use to describe the structure of folder/file organization for the project. Project file structure may evolve over time and if it can be improved upon for the sake of organization, ease of use or practicality, should be, but for now the overall structure should be fairly adequate for keeping track of where things should go. It may be a good idea to familiarize yourself with where particular assets (art, music, sounds, Prefab(s), etc.,) are kept, as well as the overall file structure in general.
@@ -98,6 +98,7 @@ Alternatively, you can use the Unity toolbar at the top of the Unity application
 
 ### <a name="1a-sprite-editor"></a> Sprite Editor
 Using the Sprite Editor, we can split a single .png sprite sheet file into a multi-cell or multi-framed art asset, allowing us to then make tiles or animations from that art.
+
 There are different ways in which we can split or slice artwork, which way we do so depends on what kind of art we are working with. We will go over this process in further detail later.
 
 ### <a name="1a-creating-prefabs"></a> Creating Prefabs
@@ -112,7 +113,7 @@ Speaking of code that is written specifically for our game, there would also lik
 
 So, now we have our apple set exactly the way that we want all the apples in the game to behave. We can now make a Prefab from it, so that when we generate our apples from the code that loads the game maps, and by extension the items and characters that inhabit the world, all the apples generated from that code will load a copy of this apple template or Prefab. All we have to do to create a Prefab, is to drag this ‘Apple’ GameObject we have edited over from the Hierarchy tab into the Project tab in the appropriate folder. This is why the ‘Assets/Resources/Art’ folder and the ‘Assets/Resources/Prefabs’ folder are structured almost identically, because in Tiled we refer to the location of the art file to generate the Tiled map, but in Unity we load any ‘Objects’ as Prefab(s) so it is fairly simple to tell Unity where the Prefab is located based on Tiled map data and the location of the art that Tiled is referring to.
 
-Animations
+## <a name="1b-animations"></a> Animations
 Creating animations that can be used in-game is a bit of a tedious process but it is important to understand. Rarely will we ever actually animate a GameObject from scratch. Most of the elements in the game that require animation are characters; NPCs, Enemies, etc.,. As such, once we have our Player character fully animated, we will use them as the base template for all other NPCs and any humanoid enemies too, though some enemies and NPCs might require additional animation work on a case by case basis as well.
 
 ### <a name="1b-adding-an-animation-controller-to-a-gameobject"></a> Adding an Animation Controller to a GameObject
@@ -221,3 +222,42 @@ Rotate an Object counter-clockwise: press ‘z’ + Shift keys while using the I
 
 Creating A Game Build
 (Placeholder Text)
+
+# <a name="_glossary"></a> Glossary
+## <a name="_glossary-numerical"></a> 0#
+## <a name="_glossary-a"></a> A
+## <a name="_glossary-b"></a> B
+## <a name="_glossary-c"></a> C
+### <a name="_glossary-c-component"></a> **Component**
+A Component is a script which gives functionality to a GameObject. Unity comes installed with many standard components. The most basic of which is the  ‘Transform’ component. Every GameObject automatically has a Transform component when they are created, which indicates its physical location in the Game World (an X/Y/Z coordinate used to position the GameObject in the Game world). There are many other standard components such as the SpriteRenderer, which renders a 2D image which most of our art assets will probably have. Any custom written scripts are also considered components. You can learn more about individual components and what they do in the Unity 2019.4 LTS Manual here [https://docs.unity3d.com/2019.4/Documentation/Manual/](https://docs.unity3d.com/2019.4/Documentation/Manual/)
+## <a name="_glossary-d"></a> D
+## <a name="_glossary-e"></a> E
+## <a name="_glossary-f"></a> F
+## <a name="_glossary-g"></a> G
+### <a name="_glossary-g-gameobject"></a> **GameObject**
+Unity defines a GameObject as a “Base class for all entities in Unity Scenes.”  Essentially, everything that can be placed into the Game World is a GameObject. Including sprites, tile maps, the camera, and UI elements.
+## <a name="_glossary-h"></a> H
+## <a name="_glossary-i"></a> I
+## <a name="_glossary-j"></a> J
+## <a name="_glossary-k"></a> K
+## <a name="_glossary-l"></a> L
+## <a name="_glossary-m"></a> M
+## <a name="_glossary-n"></a> N
+## <a name="_glossary-o"></a> O
+## <a name="_glossary-p"></a> P
+### <a name="_glossary-p-Prefab"></a> **Prefab**
+A Prefab is an extension of a GameObject that has been saved as a predefined, specific instance of that GameObject. In our project, almost everything will have a Prefab, besides tiles. Essentially anything that interacts with the player or the world. The Player, NPCs, Enemies, Items, etc., will all have a corresponding Prefab that has all the of the appropriate functionality for the GameObject saved so that it can be loaded into the world in a specific way.
+## <a name="_glossary-q"></a> Q
+## <a name="_glossary-r"></a> R
+## <a name="_glossary-s"></a> S
+### <a name="_glossary-s-scene"></a> **Scene**
+A Scene is essentially the equivalent of a level. Each Scene is loaded from the project separately. Scenes should be named the same name as the Tiled map upon which they are based. For example if the name of the Tiled map is “Dungeon1.json“, the scene should be named “Dungeon1“. The reason being that the MapManager script uses the scene name to load the appropriate map from the ‘...Assets/Resources/Maps’ folder.
+## <a name="_glossary-t"></a> T
+### <a name="_glossary-t-tileset"></a> **Tileset**
+A collection of tiles contained in a single ‘.png’ file. Tilesets are split when importing into Tiled / Unity respectively. Standard tile size for our project is 16 x 16 pixels. No spacing between tiles in the art file. “Blank” or “empty” tiles (a completely transparent area devoid of any pixels in a single tile area) in the tileset are also considered tiles and will be assigned a number ID/index of their own up splitting the Tileset.
+## <a name="_glossary-u"></a> U
+## <a name="_glossary-v"></a> V
+## <a name="_glossary-w"></a> W
+## <a name="_glossary-x"></a> X
+## <a name="_glossary-y"></a> Y
+## <a name="_glossary-z"></a> Z
