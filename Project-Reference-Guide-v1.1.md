@@ -1,5 +1,6 @@
 ![Project Reference Guide v1.1](https://www.dropbox.com/s/8gaqs5lsl30318s/Screen%20Shot%202023-05-22%20at%209.11.10%20PM%20%40%20300ppi.png?raw=1)
 
+<!---
 # Contents
 ## [Getting Started](#1-getting-started)
 ### [Working in Unity](#1a-working-in-unity)
@@ -49,7 +50,7 @@
 ## [Creating A Game Build](#3-creating-a-game-build)
 
 ## [Glossary](#_glossary)
-
+-->
 # <a name="1-getting-started"></a> Getting Started
 ## <a name="1a-working-in-unity"></a> Working in Unity
 ### <a name="1a-navigating-the-interface"></a> Navigating the Interface
