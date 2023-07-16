@@ -7,6 +7,12 @@
 - In an isolated fantasy world with a buried technological past, a guard stumbles upon an ancient existential threat facing their world.
 
 **A few bullet points introducing the main features:**
+- Fast paced timing-based swordplay
+- Large overworld maps with lots of nooks and crannies
+- Rich levels full of secrets
+- Lively towns with interesting NPCs
+- A streamlined but satisfying leveling up system
+- Weapons, abilities and power-ups that are discovered throughout your journey
 
 # Game Description
 ## Characters
