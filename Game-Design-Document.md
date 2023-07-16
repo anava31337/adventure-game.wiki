@@ -66,10 +66,23 @@ The player enters the temple and we find that it is **Dungeon1**, where we will 
 ## Items
 ### Power Ups
 
-**High Jump:** The first main powerup the player receives in the game, found in the very first dungeon in the opening area.
+**High Jump:** The first main powerup the player receives in the game, found in **Dungeon1** in the opening area and becomes the standard jump for the rest of the game. Allows the player to jump 3 tiles. 
+
+**Double Jump:** Is found later, not sure when yet. Gives player the ability to perform an additional jump in mid-air.
 
 ### Consumables
 ### Equipment
+
+**Deputy Sword:** The initial sword the player begins the game with. Equips to right hand. Standard issue sword used by guards working under the Sheriffs. Ordinary sword with no special powers or abilities, deals baseline damage.
+
+**Deputy Shield:** Initial shield the player begins the game with. Equips to left hand. Can be upgraded, provides base defense points and blocks low level enemy collisions if drawn in front of player character.
+
+**Lantern:** Casts an aura of light in a dark area. Equips to left hand so it may be used instead of shield, sacrificing defense for light.
+
+**Mysterious Sword:** Is found in **Dungeon2** in the opening area. Can have upgrades and magical abilities added to it. Replaces the Deputy Sword, deals slightly higher base damage and has upgradeable attack power.
+
+**Whip:** Is found sometime later, after the opening area but not sure when yet. Does damage to enemies and can be used to swing across gaps and chasms.
+
 ### Weapons
 ### Key Items
 
