@@ -64,14 +64,16 @@ The player enters the temple and we find that it is **Dungeon1**, where we will 
 **Scuttler:**  Scuttlers are the descendants of people who became ‘berserked’ long ago. Over time berserked humans were mostly eradicated on the surface world but many had been driven into the deep, dark and unfathomably huge cave and maintenance tunnel systems beneath the bubbles. For thousands of years they have lived and reproduced and writhed in the darkness below the bubbles, evolving and changing genetically to reflect their berserked and deranged state physically as well as mentally. They are blind as their eyes are not needed in the dark but they can hear and smell exceptionally and are very fast when climbing or ‘scuttling’ though dark caves.
 ## Game Mechanics
 ## Items
+
+### Consumables
+
 ### Power Ups
 
 **High Jump:** The first main powerup the player receives in the game, found in **Dungeon1** in the opening area and becomes the standard jump for the rest of the game. Allows the player to jump 3 tiles. 
 
 **Double Jump:** Is found later, not sure when yet. Gives player the ability to perform an additional jump in mid-air.
 
-### Consumables
-### Equipment
+### Weapons & Equipment
 
 **Deputy Sword:** The initial sword the player begins the game with. Equips to right hand. Standard issue sword used by guards working under the Sheriffs. Ordinary sword with no special powers or abilities, deals baseline damage.
 
@@ -83,7 +85,6 @@ The player enters the temple and we find that it is **Dungeon1**, where we will 
 
 **Whip:** Is found sometime later, after the opening area but not sure when yet. Does damage to enemies and can be used to swing across gaps and chasms.
 
-### Weapons
 ### Key Items
 
 # Game Elements
