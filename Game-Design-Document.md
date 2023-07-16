@@ -5,6 +5,9 @@
 
 # Game Description
 ## Characters
+
+**Sheriff of Town1:** I don't have any name or characterization for Sherrif of Town1 yet but I want them to be an interesting character, may base them on an old boss of mine or something since I want to make it feel like you're on the job. -*Ryan*
+
 **Judgelord Boarheart:** Judgelord Boarheart is a Holy Judge of the Church of Balumbawa and one of the nine Judges presiding over the Sheriffs of the various counties of Wudragar. They are the highest political and religious figures in the land, formally called Judgelords. Boarheart believes himself to be the true incarnation of the Boarheart of ancient legend and sees it as his duty and purpose to reform the traditions of the church and the laws of the land in his image. He is ultimately deranged and obsessed with divine power such that he begins to see himself as a prophet of Galungawa and writes an entirely new volume of the Divine Teachings himself. This creates a political divide in the land of Wudragar wherein some people embrace his new teachings and others don’t, even amidst the nine Judgelords. Lord Boarheart and his supporters form a splinter branch of the Church of Balumbawa as well as a new political party to challenge the church’s ancient traditions. He will appear as a late game boss (most likely the final Judgelord) after it's been established that the player's goals do not align with the goals of his new order.
 
 ## Story
