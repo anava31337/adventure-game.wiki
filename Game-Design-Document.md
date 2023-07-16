@@ -13,11 +13,12 @@
 - Lively towns with interesting NPCs
 - A streamlined but satisfying leveling up system
 - Weapons, abilities and power-ups that are discovered throughout your journey
+- Enemies and bosses with detailed background lore
 
 # Game Description
 ## Characters
 
-**Sheriff of Town1:** I don't have any name or characterization for Sherrif of Town1 yet but I want them to be an interesting character, may base them on an old boss of mine or something since I want to make it feel like you're on the job. -*Ryan*
+**Sheriff 1:** I don't have any name or characterization for Sheriff of Town1 yet but I want them to be an interesting character, may base them on an old boss of mine or something since I want to make it feel like you're on the job. -*Ryan*
 
 **Judgelord1** Judgelord of County1. I don't know much about this character yet either. -*Ryan*
 
@@ -31,7 +32,7 @@ There will be a number of townsfolk to talk to and a number of things that may b
 
 Going to the ruined temple will reveal some Deputy guards that tell the player they're not permitted to set foot in the temple and they have to get written authorization from the region's Judgelord to be allowed to enter. **Judgelord1** [don't have any ideas for name or characterization yet] will be found in Town1 in a church or civic building. The Player gets an audience with Judgelord1 and is laughed at and harshly denied access to the old temple on their first day of work (as very few people are allowed access to any ancient structure). This introduces the character Judgelord1 and may also trigger a sudden event in town [haven't worked out all the details] that distracts and leads the player back to the ruined temple where we find that the guards are missing and one is fatally wounded so there's nothing stopping the player from entering. If you talk to the dying guard he tells you the other guards followed something into the temple. 
 
-The player enters the temple and we find that it is **Dungeon1**, where we will find our first boss. Before entering the boss area, the player may talk to another dying guard who says they wounded it but couldn't kill it. When the player discovers the monster it will be some kind of hideous demonic beast that appears wounded in some way and isn't too hard to kill but isn't super easy either. Upon defeating the monster, a path will continue to open up into the dungeon that takes the player into new areas that appear to be undiscovered. At the end of the dungeon the player will find a strange technological altar that imbues them with a **High Jump** ability. This allows the player to jump out of the dungeon and return to the map.
+The player enters the temple and we find that it is **Dungeon1**, where we will find our first boss. Before entering the boss area, the player may talk to another dying guard who says they wounded it but couldn't kill it. The player will follow the path into the dark unseen depths of the dungeon and discover the monster, which will be some kind of hideous demonic beast that appears wounded in some way and isn't too hard to kill but isn't super easy either. Upon defeating the monster, a path will continue to open up into the dungeon that takes the player into new areas that appear to be undiscovered. At the end of the dungeon the player will find a strange technological altar that imbues them with a **High Jump** ability. This allows the player to jump back to the surface of the dungeon level and return to the overworld map.
 
 -
 
@@ -64,6 +65,9 @@ The player enters the temple and we find that it is **Dungeon1**, where we will 
 ## Game Mechanics
 ## Items
 ### Power Ups
+
+**High Jump:** The first main powerup the player receives in the game, found in the very first dungeon in the opening area.
+
 ### Consumables
 ### Equipment
 ### Weapons
