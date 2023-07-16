@@ -7,9 +7,6 @@
 - In an isolated fantasy world with a buried technological past, a guard stumbles upon an ancient existential threat facing their world.
 
 **A few bullet points introducing the main features:**
--
--
--
 
 # Game Description
 ## Characters
