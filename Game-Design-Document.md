@@ -1,15 +1,15 @@
 # Game Overview/Project Description
 
-The executive summary: 
+**The executive summary:** 
 - A fantasy/sci-fi game similar in spirit to Adventure of Link with inspirations drawn from Super Mario World, Metroid and Elden Ring with a focus on exploration, swordplay and action adventure elements.
 
-A very brief description of the theme and setting of the game: 
+**A very brief description of the theme and setting of the game:** 
 - In an isolated fantasy world with a buried technological past, a guard stumbles upon an ancient existential threat facing their world.
 
-A few bullet points introducing the main features:
- -
- -
- -
+**A few bullet points introducing the main features:**
+-
+-
+-
 
 # Game Description
 ## Characters
