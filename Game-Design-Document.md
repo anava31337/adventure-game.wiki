@@ -75,6 +75,18 @@ Once the player works their way through the dark cavern it will open up into a s
 
 **Prunes:** Restores large amount of MP, small amount of HP
 
+**Antitoxin:** Cures *poisoned* status affect
+
+**Medicine:** Cures *sick* status affect
+
+**Bandage:** Cures *bleed* status affect
+
+**Mineral Water:** Cures *heat stroke* status affect
+
+**Fire Water:** Cures *frostbite* status affect
+
+**Snake Oil:** Cures all status affects
+
 ### Drops
 
 **Red Apple:** Restores small amount of HP upon collision. Found on trees, sometimes dropped by enemies.
