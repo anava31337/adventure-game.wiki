@@ -52,7 +52,7 @@ Once the player works their way through the dark cavern it will open up into a s
 ‘Boarheart, scour all of the regions of this world and seek the ruined temples and salvage from their depths what remain of the scrolls of light which contain the Divine Teachings of the Architects of old and with their great wisdom calm the restless spirit of Galungawa and unify the people of Wudragar, lest the land should eventually become death.’
 8. So Boarheart left his farm and embarked across the lands of Wudragar and for sixty-six years searched for the scrolls of light until he had found each of them and learned to understand the words of the Architects inscribed therein and taught them to people who would become his disciples and go unto their own tribes and villages and share with them the revelations of the Architects.
 
--*These are meant to be individualized lore nuggets found and read one at a time as 'scrolls of light' which are ancient altars found in churches or something like that. - Ryan*
+-*These are meant to be individualized lore nuggets found and read one at a time as the church's interpretation of the 'scrolls of light' which are ancient altars found in churches or something like that. They are meant to seem bloviated and biblical as if the church wrote them to sound spooky to make people think it's divine or something. It's still a work in progress too, details can certainly change.  - Ryan*
 
 ## Theme
 ## Gameplay
