@@ -66,6 +66,17 @@ Once the player works their way through the dark cavern it will open up into a s
 **Scuttler:**  Scuttlers are the descendants of people who became ‘berserked’ long ago. Over time berserked humans were mostly eradicated on the surface world but many had been driven into the deep, dark and unfathomably huge cave and maintenance tunnel systems beneath the bubbles. For thousands of years they have lived and reproduced and writhed in the darkness below the bubbles, evolving and changing genetically to reflect their berserked and deranged state physically as well as mentally. They are blind as their eyes are not needed in the dark but they can hear and smell exceptionally and are very fast when climbing or ‘scuttling’ though dark caves.
 ## Game Mechanics
 ## Items
+### Drops
+
+These are one time use items that are dropped or found on the ground and provide a benefit instantly upon collision with the player. They are usually dropped by enemies, trees or boxes and barrels that the player destroys.
+
+**Red Apple:** Restores small amount of HP upon collision. Found on trees, sometimes dropped by enemies.
+
+**Rare Steak:** Restores large amount of HP upon collision. Dropped by large beast / animal type enemies. 
+
+**Goldenberry:** Restores small amount of EN upon collision. Found on small shrubs.
+
+**Blue Shrooms:** Restores small amount of MP upon collision. Found on the ground beneath trees or cliffs.
 
 ### Inventory
 
@@ -89,24 +100,6 @@ These are items that are stored up to a certain quantity and can be used at any 
 
 **Snake Oil:** Cures all status ailments
 
-### Drops
-
-These are one time use items that are dropped or found on the ground and provide a benefit instantly upon collision with the player. They are usually dropped by enemies, trees or boxes and barrels that the player destroys.
-
-**Red Apple:** Restores small amount of HP upon collision. Found on trees, sometimes dropped by enemies.
-
-**Rare Steak:** Restores large amount of HP upon collision. Dropped by large beast / animal type enemies. 
-
-**Goldenberry:** Restores small amount of EN upon collision. Found on small shrubs.
-
-**Blue Shrooms:** Restores small amount of MP upon collision. Found on the ground beneath trees or cliffs.
-
-
-### Magic and Abilities
-
-**High Jump:** The first main powerup the player receives in the game, found in **Dungeon1** in the opening area and becomes the standard jump for the rest of the game. Allows the player to jump 3 tiles. 
-
-**Double Jump:** Is found later, not sure when yet. Gives player the ability to perform an additional jump in mid-air.
 
 ### Weapons & Equipment
 
@@ -121,6 +114,12 @@ These are one time use items that are dropped or found on the ground and provide
 **Whip:** Will be available to purchase in towns / shops outside the opening tutorial area. Does damage to enemies and can be used to swing across gaps and chasms.
 
 **Bow:** Will be available to purchase in towns / shops outside the opening tutorial area.
+
+### Magic and Abilities
+
+**High Jump:** The first main powerup the player receives in the game, found in **Dungeon1** in the opening area and becomes the standard jump for the rest of the game. Allows the player to jump 3 tiles. 
+
+**Double Jump:** Is found later, not sure when yet. Gives player the ability to perform an additional jump in mid-air.
 
 ### Key Items
 
