@@ -65,12 +65,15 @@ The player enters the temple and we find that it is **Dungeon1**, where we will 
 ## Game Mechanics
 ## Items
 
-**
+
 ### Consumables
 
 **Red Apple:** Restores small amount of HP upon collision. Found on trees, sometimes dropped by enemies.
+
 **Rare Steak:** Restores large amount of HP upon collision. Dropped by large beast / animal type enemies. 
+
 **Goldenberry:** Restores small amount of EN upon collision. Found on small shrubs.
+
 **Blue Shrooms:** Restores small amount of MP upon collision. Found on the ground beneath trees or cliffs.
 
 
