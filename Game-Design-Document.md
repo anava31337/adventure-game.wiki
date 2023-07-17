@@ -91,7 +91,7 @@ These are items that are stored up to a certain quantity and can be used at any 
 
 ### Drops
 
-These are one time use items that are dropped on the ground and provide a benefit instantly upon collision with the player. They are usually dropped by enemies, trees or boxes and barrels that the player destroys.
+These are one time use items that are dropped or found on the ground and provide a benefit instantly upon collision with the player. They are usually dropped by enemies, trees or boxes and barrels that the player destroys.
 
 **Red Apple:** Restores small amount of HP upon collision. Found on trees, sometimes dropped by enemies.
 
