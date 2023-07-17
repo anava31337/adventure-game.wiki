@@ -65,9 +65,16 @@ The player enters the temple and we find that it is **Dungeon1**, where we will 
 ## Game Mechanics
 ## Items
 
+**
 ### Consumables
 
-### Power Ups
+**Red Apple:** Restores small amount of HP upon collision. Found on trees, sometimes dropped by enemies.
+**Rare Steak:** Restores large amount of HP upon collision. Dropped by large beast / animal type enemies. 
+**Goldenberry:** Restores small amount of EN upon collision. Found on small shrubs.
+**Blue Shrooms:** Restores small amount of MP upon collision. Found on the ground beneath trees or cliffs.
+
+
+### Magic and Abilities
 
 **High Jump:** The first main powerup the player receives in the game, found in **Dungeon1** in the opening area and becomes the standard jump for the rest of the game. Allows the player to jump 3 tiles. 
 
@@ -83,9 +90,13 @@ The player enters the temple and we find that it is **Dungeon1**, where we will 
 
 **Mysterious Sword:** Is found in Dungeon2 in the opening area. Can have upgrades and magical abilities added to it. Replaces the Deputy Sword, deals slightly higher base damage and has upgradeable attack power. Is actually an ancient multi tool device.
 
-**Whip:** Is found sometime later, after the opening area but not sure when yet. Does damage to enemies and can be used to swing across gaps and chasms.
+**Whip:** Will be available to purchase in towns / shops outside the opening tutorial area. Does damage to enemies and can be used to swing across gaps and chasms.
+
+**Bow:** Will be available to purchase in towns / shops outside the opening tutorial area.
 
 ### Key Items
+
+Quest items given or traded by NPCs, ancient or magical items used to solve puzzles or riddles, possibly actual keys to unlock specific doors, books that contain lore. 
 
 # Game Elements
 # Music/Sound
