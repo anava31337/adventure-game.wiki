@@ -69,9 +69,14 @@ Progression will come in several forms, including:
 - Upgrading HP adds to the total hit point value the character has and increases the size of the red HP meter
 - Upgrading ATK increases base attack stat across all weapons including projectiles and magic
 - Upgrading DEF increases base character defense stat
-- Upgrading EN increases the size of EN meter, thus increasing both short and long-term endurance
+- Upgrading EN increases the size of yellow EN meter, thus increasing both short and long-term endurance
 
-2. There will also be a weapon leveling system where the base attack stat of a given weapon will increase with use. This will allow the player to level up their sword, whip and bow attack stats separately as well as together.
+2. A weapon leveling system calculated separately from the character leveling system that multiplies the base attack stat of the sword and bow individually. For example, killing enemies with the sword will accumulate 'Sword EXP' and will eventually lead to a 'Sword Weapon Level Up' which will multiply damage done only with the sword, whereas killing enemies with the bow will accumulate 'Bow EXP' leading to a 'Bow Weapon Level Up' which will multiply damage done only by the bow. This will hopefully encourage the player to use both their sword and bow often. 
+
+3. The player's blue MP meter, which runs out when using magical attacks or abilities, is the only standard meter that doesn't upgrade with level ups. The MP meter instead upgrades with power up items found in the world called 'Magic Expansions' or something like that. They are actually ancient technological devices that work with the player character's metabolism to create magical energy (which is canonically why eating certain foods can restore MP meter). Magic Expansions may be found anywhere in nooks and crannies of the world on ancient altars and work similarly to Metroid power ups such as energy tanks or missile expansions.
+
+4. Gaining magical abilities such as High Jump or Flame Sword may give the player access to areas that they couldn't previously. This is one way areas or objectives may be gatekept in situations where we want things to be done in a certain order.
+
 
 ### Enemies
 **Adderlily:** A carnivorous vine that contains the ‘berserked’ gene. Some varieties are poisonous.  
