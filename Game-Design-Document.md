@@ -77,7 +77,9 @@ Progression will come in several forms, including:
 
 4. The player's blue MP meter, which runs out when using magical attacks or abilities, is the only standard meter that doesn't upgrade with level ups. The MP meter instead upgrades with power up items found in the world called 'Magic Expansions' (not that, but something better than that). They are actually ancient technological devices that work with the player character's metabolism to create magical energy (which is canonically why eating certain foods can restore MP meter). Magic Expansions may be found anywhere in nooks and crannies of the world on ancient tech altars and function similarly to Metroid power ups such as energy tanks or missile expansions.
 
-5. Gaining physical magical abilities such as High Jump or Flame Sword may give the player access to areas that they couldn't previously. This is one way that areas or objectives may be gatekept in situations where we want things to be done in a certain order. The other way is through NPC interactions that may trigger events or environmental changes.
+5. Gaining physical magical abilities such as High Jump or obtaining items such as the Whip may give the player access to areas that they couldn't get to previously. This is one way that areas or objectives may be gatekept in situations where we want things to be done in a certain order. 
+
+6. NPC interactions may sometimes trigger events or environmental changes. This is another way that areas or objectives may be gatekept at times.
 
 
 ### Enemies
