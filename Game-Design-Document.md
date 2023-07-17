@@ -68,7 +68,7 @@ Once the player works their way through the dark cavern it will open up into a s
 ## Items
 ### Drops
 
-These are one time use items that are dropped or found on the ground and provide a benefit instantly upon collision with the player. They are usually dropped by enemies, trees or boxes and barrels that the player destroys.
+These are one time use items that are dropped or found on the ground and provide a benefit instantly upon collision with the player. They are perishable items usually dropped by enemies, trees or boxes and barrels that the player destroys.
 
 **Red Apple:** Restores small amount of HP upon collision. Found on trees, sometimes dropped by enemies.
 
@@ -80,7 +80,7 @@ These are one time use items that are dropped or found on the ground and provide
 
 ### Inventory
 
-These are items that are stored up to a certain quantity and can be used at any time from the inventory screen. They are usually purchased in shops, given as quest rewards or found in chests or when searching the overworld.
+These are items that are stored up to a certain quantity and can be used at any time from the inventory screen. They are non-perishable items usually purchased in shops, given as quest rewards or found in chests or when searching the overworld.
 
 **Jerky:** Restores large amount of HP, small amount of EN
 
