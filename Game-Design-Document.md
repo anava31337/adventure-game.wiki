@@ -62,9 +62,12 @@ Once the player works their way through the dark cavern it will open up into a s
 
 ### Game Progression
 
-Progression will come in several forms, including an EXP based leveling system where each enemy destroyed gives the player a fixed amount of EXP and the amount of EXP needed to level up increases with each level up. Upon each level up the player will be allowed to choose to upgrade one of four skills: HP, Attack, Defense or Endurance.  
+Progression will come in several forms, including an EXP based leveling system where each enemy destroyed gives the player a fixed amount of EXP and the amount of EXP needed to level up increases with each level up. Upon each level up the player will be allowed to choose to upgrade one of four stats: HP, ATK, DEF, or EN.  
 
-Upgrading HP adds to the total HP value the character has and increases the size of the red HP meter, Attack increases base attack across all weapons including projectiles, Defense increases base character defense and Endurance increases the size of EN meter, thus increasing both short and long-term stamina.
+- Upgrading HP adds to the total hit point value the character has and increases the size of the red HP meter
+- Upgrading ATK increases base attack stat across all weapons including projectiles
+- Defense increases base character defense stat
+- Endurance increases the size of EN meter, thus increasing both short and long-term stamina
 
 ### Enemies
 **Adderlily:** A carnivorous vine that contains the ‘berserked’ gene. Some varieties are poisonous.  
