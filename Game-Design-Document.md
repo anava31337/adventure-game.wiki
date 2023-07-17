@@ -65,8 +65,15 @@ The player enters the temple and we find that it is **Dungeon1**, where we will 
 ## Game Mechanics
 ## Items
 
+### Inventory
 
-### Consumables
+**Jerky:** Restores large amount of HP, small amount of EN
+
+**Pickles:** Restores large amount of EN, small amount of MP
+
+**Prunes:** Restores large amount of MP, small amount of HP
+
+### Drops
 
 **Red Apple:** Restores small amount of HP upon collision. Found on trees, sometimes dropped by enemies.
 
