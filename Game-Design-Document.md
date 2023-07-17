@@ -34,7 +34,9 @@ Going to the ruined temple will reveal some Deputy guards that tell the player t
 
 The player enters the temple and we find that it is **Dungeon1**, where we will find our first boss. Before entering the boss area, the player may talk to another dying guard who says they wounded it but couldn't kill it. The player will follow the path into the dark unseen depths of the dungeon and discover the monster, which will be some kind of hideous demonic beast that appears wounded in some way and isn't too hard to kill but isn't super easy either. Upon defeating the monster, a path will continue to open up into the dungeon that takes the player into new areas that appear to be undiscovered. At the end of the dungeon the player will find a strange technological altar that imbues them with a **High Jump** ability. This allows the player to jump back to the surface of the dungeon level and return to the overworld map.
 
--
+Now that the player has High Jump there are areas in the rocky region to the west that are now accessible that were not before. If you head west into this rocky region there is a cave entrance that will lead you deep into a cavern with lots of gaps and chasms in the pitch darkness, so not only will this cavern make good use of your new High Jump ability, but you’ll also need a lantern to proceed. The lantern can be purchased in Town1 so if the player hasn’t bought it yet somehow then they’ll need to return to Town1 and do so. 
+
+Once the player works their way through the dark cavern it will open up into a second level, Dungeon2, which will be a slightly trickier and more dangerous dungeon than Dungeon1. 
 
 
 **The Divine Texts as interpreted by the Church**
