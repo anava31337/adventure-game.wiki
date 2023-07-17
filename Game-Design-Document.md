@@ -77,12 +77,11 @@ Progression will come in several forms, including:
 
 4. The player's blue MP meter, which runs out when using magical attacks or abilities, is the only standard meter that doesn't upgrade with level ups. The MP meter instead upgrades with power up items found in the world called 'Magic Expansions' (not that, but something better than that). They are actually ancient technological devices that work with the player character's metabolism to create magical energy (which is canonically why eating certain foods can restore MP meter). Magic Expansions may be found anywhere in nooks and crannies of the world on ancient tech altars and function similarly to Metroid power ups such as energy tanks or missile expansions.
 
-5. Gaining physical magical abilities such as High Jump or obtaining items such as the Whip may give the player access to areas that they couldn't get to previously. This is one way that areas or objectives may be gatekept in situations where we want things to be done in a certain order. 
-
-6. NPC interactions may sometimes trigger events or environmental changes. This is another way that areas or objectives may be gatekept at times.
+5. Gaining physical magical abilities such as High Jump or obtaining items such as the Whip may give the player access to new areas. Additionally, defeating certain bosses, solving certain puzzles or riddles, completing certain levels, and engaging with certain NPC interactions are all situations that may trigger events or environmental changes that allow the player to reach previously inaccessible areas. These are the primary methods by which areas or objectives may be gatekept in situations where we want things to be done in a certain order.
 
 
 ### Enemies
+
 **Adderlily:** A carnivorous vine that contains the ‘berserked’ gene. Some varieties are poisonous.  
 
 **Bandit:** Human enemies who come in many varieties. They are wanted by the law or have been deemed heretics and criminals for their misdeeds and untrustworthiness. Their having been ostracized from society gives them no choice but to pursue a life of dastardly crime, making them some of the prime targets for the Deputies. The player will find no shortage of bandits in the land of Wudragar. They may swordfight using movements similar to the player's.
