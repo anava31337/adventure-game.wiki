@@ -38,7 +38,6 @@ Now that the player has High Jump there are areas in the rocky region to the wes
 
 Once the player works their way through the dark cavern it will open up into a second level, Dungeon2, which will be a slightly trickier and more dangerous dungeon than Dungeon1. 
 
----
 
 **The Divine Texts as interpreted by the Church**
 
@@ -56,9 +55,13 @@ Once the player works their way through the dark cavern it will open up into a s
 8. So Boarheart left his farm and embarked across the lands of Wudragar and for sixty-six years searched for the scrolls of light until he had found each of them and learned to understand the words of the Architects inscribed therein and taught them to people who would become his disciples and go unto their own tribes and villages and share with them the revelations of the Architects.
 
 ## Theme
+
 ## Gameplay
+
 ### Objectives
+
 ### Game Progression
+
 ### Enemies
 **Adderlily:** A carnivorous vine that contains the ‘berserked’ gene. Some varieties are poisonous.  
 
@@ -67,8 +70,11 @@ Once the player works their way through the dark cavern it will open up into a s
 **Landlouse:** Landlice are parasitic arthropod type creatures who carry the ‘berserked’ gene. They are small, quick, carnivorous and aggressive in their larval form when they hatch from their eggs which are carried in the bodies of adult landlice. When fully mature, adults develop fertile eggs asexually and then bury their entire head in the ground (like a tick does on skin) and start drinking nutrients straight from the soil. This can kill plants and trees and may sometimes destroy crops or gardens. As it drinks it grows and will more than quadruple in size before its death at which point it will explode into goop and its eggs will drop, hatching quickly and releasing multiple aggressive larva at once.  
 
 **Scuttler:**  Scuttlers are the descendants of people who became ‘berserked’ long ago. Over time berserked humans were mostly eradicated on the surface world but many had been driven into the deep, dark and unfathomably huge cave and maintenance tunnel systems beneath the bubbles. For thousands of years they have lived and reproduced and writhed in the darkness below the bubbles, evolving and changing genetically to reflect their berserked and deranged state physically as well as mentally. They are blind as their eyes are not needed in the dark but they can hear and smell exceptionally and are very fast when climbing or ‘scuttling’ though dark caves.
+
 ## Game Mechanics
+
 ## Items
+
 ### Drops
 
 These are one time use items that are dropped or found on the ground and provide a benefit instantly upon collision with the player. They are perishable items usually dropped by enemies, trees or boxes and barrels that the player destroys.
