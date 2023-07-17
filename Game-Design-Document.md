@@ -38,12 +38,13 @@ Now that the player has High Jump there are areas in the rocky region to the wes
 
 Once the player works their way through the dark cavern it will open up into a second level, Dungeon2, which will be a slightly trickier and more dangerous dungeon than Dungeon1. 
 
+---
 
 **The Divine Texts as interpreted by the Church**
 
 **Divine Text I – Creation of the World**
 
--*These are meant to be individualized lore nuggets found and read one at a time as the church's interpretation of the 'scrolls of light' which are ancient altars found in churches or something like that. They are meant to seem bloviated and biblical as if the church wrote them to sound spooky to make people think it's divine or something. It's still a work in progress too, details can certainly change.  - Ryan*
+*These are meant to be individualized lore nuggets found and read one at a time as the church's interpretation of the 'scrolls of light' which are ancient altars found in churches or something like that. They are meant to seem bloviated and biblical as if the church wrote them to sound spooky to make people think it's divine or something. It's still a work in progress too, details can certainly change.  - Ryan*
 
 1. Once our world was a lawless place in an endless empty plain resting beneath a great void, where dwelt no living thing until the Architects raised a cradle of mountains around the land and built the blue sky. The Architects then called upon the life-giving power of Galungawa and gave the land reason and purpose, and thus our world, Wudragar, the first of the nine worlds, was born.
 2. When they saw that Wudrugar was flourishing, the Architects built eight more worlds in the same fashion and called them Tildarin, Ylgwyl, Gwyndol, Gremdalor, Winri, Tak, Zirzor and Zo; and together the nine worlds comprised the great nation of Faerark and thrived in harmony and abundance; yet still the Architects sought to calm the restless plain beyond. Calling upon the life-giving power of Balumbawa, they gave the endless plain reason and purpose, and they called this place Galgathar.
