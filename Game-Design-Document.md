@@ -39,20 +39,7 @@ Now that the player has High Jump there are areas in the rocky region to the wes
 Once the player works their way through the dark cavern it will open up into a second level, Dungeon2, which will be a slightly trickier and more dangerous dungeon than Dungeon1. 
 
 
-**The Divine Texts as interpreted by the Church**
 
-**Divine Text I – Creation of the World**
-
-*These are meant to be individualized lore nuggets found and read one at a time as the church's interpretation of the 'scrolls of light' which are ancient altars found in churches or something like that. They are meant to seem bloviated and biblical as if the church wrote them to sound spooky to make people think it's divine or something. It's still a work in progress too, details can certainly change.  - Ryan*
-
-1. Once our world was a lawless place in an endless empty plain resting beneath a great void, where dwelt no living thing until the Architects raised a cradle of mountains around the land and built the blue sky. The Architects then called upon the life-giving power of Galungawa and gave the land reason and purpose, and thus our world, Wudragar, the first of the nine worlds, was born.
-2. When they saw that Wudrugar was flourishing, the Architects built eight more worlds in the same fashion and called them Tildarin, Ylgwyl, Gwyndol, Gremdalor, Winri, Tak, Zirzor and Zo; and together the nine worlds comprised the great nation of Faerark and thrived in harmony and abundance; yet still the Architects sought to calm the restless plain beyond. Calling upon the life-giving power of Balumbawa, they gave the endless plain reason and purpose, and they called this place Galgathar.
-3. The Architects saw the living creations of Balumbawa inhabiting the once barren land of Galgathar and they were pleased and intended to build their great kingdom there, but Chaos sent from the void an orb of metal which touched Galgathar with a great fire and sickness that corrupted and angered Balumbawa and turned its creations into demons who sought to unmake the nine worlds of the Architects.
-4. To save the people of Faerark from the demonic forces of Balumbawa, the Architects sealed the Divine Gates at the ends of each of the nine worlds, never to open them again, and the great nation of Faerark was no more and the nine worlds became forever estranged.
-5. The disciples of the Architects righteously followed their Divine Teachings for many generations after the fall of Faerark, and Galungawa rewarded them with abundance and long life until a scourge of blasphemers and heretics rebuked the Divine Teachings and tried foolishly to destroy the scrolls of light which contained them, but the righteous people of Wudragar stood against the heretics with sword and spear and the world came to be ruled by Chaos for a dozen generations until Galungawa became restless and the sky became hostile and the soil infertile.
-7. When an impoverished farmer named Boarheart saw that his field was barren and his animals were starving, he begged Galungawa for mercy and salvation for the embattled soul of Wudragar, and Galungawa was merciful and sent unto Boarheart a blessing in the form of a glorious violet fowl whose immense feathered tail shone with ever shifting colors he had never before seen, and the fowl looked into his bewildered eyes and spoke a language his ears had never before heard yet his mind understood:
-‘Boarheart, scour all of the regions of this world and seek the ruined temples and salvage from their depths what remain of the scrolls of light which contain the Divine Teachings of the Architects of old and with their great wisdom calm the restless spirit of Galungawa and unify the people of Wudragar, lest the land should eventually become death.’
-8. So Boarheart left his farm and embarked across the lands of Wudragar and for sixty-six years searched for the scrolls of light until he had found each of them and learned to understand the words of the Architects inscribed therein and taught them to people who would become his disciples and go unto their own tribes and villages and share with them the revelations of the Architects.
 
 ## Theme
 
