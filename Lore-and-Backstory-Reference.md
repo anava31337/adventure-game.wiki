@@ -41,7 +41,7 @@ The ancients rarely got sick or died of diseases known to modern man. They had l
 
 Because they were educated and long-lived, they were able to maintain and even gradually advance their technology for almost 2,000 years within the safety of the bubbles, but they were never able to claim the outside world and eventually their progress stalled. Many bubbles started developing system failures and people or machines who knew how to solve such problems were becoming scarce or non-existent in some bubbles. As time wore on and resource was consumed, life in the bubbles grew hard. It was at this point that the first of the bubbles started becoming defunct. Ecosystems were starting to fall out of balance in some bubbles and famine resulted. As the bubbles’ ecosystems became increasingly strained, major automated systems began failing in certain bubbles at which point the first of them became defunct, with two more following in rapid succession.
 
-## A History of Wudragar  c.3200X – c.4000X
+## A History of Wudragar  c.3200X – c.6000X
 
 ‘Wudragar’ is the tentative name of the first world we explore in this story and may be referred to as Wudragar or Bubble1 since it is essentially our game's "World 1". 'Wudragar' is the church's name for Bubble1 and the oldest known surviving name for it, though the ancients probably would have called it something different. It is one of only two bubbles that have survived up to the point at which our story takes place.
 	
@@ -56,7 +56,7 @@ Eventually the unified scientific traditions of the Home Bubble gave way complet
 The world inside the Home Bubble had become divided and this division led their small society to splinter into various even smaller factions. For hundreds of years these factions waged disputes and wars on one another, the bubble always dividing into new territories with ever shifting borders. It was at this point that a new power arose, a religion based around a belief system that would gradually become the dominant religion of the people of Wudragar, The Church of Galungawa. 
 
 
-### A History of Religion in Wudragar c.3800X – c.4200X
+### A History of Religion in Wudragar c.3800X – c.6000X
 
 There had been numerous religions over the years based on the ancient writings; some viewed them as holy texts and tried to preserve them while others saw them as the works of devils and witches and tried to destroy them, thus many texts were lost and many were hidden in ancient temples and caves. 
 	
