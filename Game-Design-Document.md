@@ -69,6 +69,8 @@ Once the player works their way through the dark cavern it will open up into a s
 
 ### Inventory
 
+These are items that are stored up to a certain quantity and can be used at any time from the inventory screen:
+
 **Jerky:** Restores large amount of HP, small amount of EN
 
 **Pickles:** Restores large amount of EN, small amount of MP
@@ -88,6 +90,8 @@ Once the player works their way through the dark cavern it will open up into a s
 **Snake Oil:** Cures all status affects
 
 ### Drops
+
+These are one time use items that are dropped on the ground and provide a benefit instantly upon collision with the player:
 
 **Red Apple:** Restores small amount of HP upon collision. Found on trees, sometimes dropped by enemies.
 
