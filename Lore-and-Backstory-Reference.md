@@ -16,7 +16,7 @@ Over the course of millennia, the bubbles gradually deteriorated. Some were dest
 
 **(3200X – 8000X)** As the bubbles aged, they would show wear and tear which would be continually repaired and maintained by advanced automated technological systems operating at every level of the bubbles’ complex infrastructures, but as the technologies themselves aged the bubbles couldn’t properly repair themselves or keep their precariously balanced ecosystems healthy. For thousands of years each bubble became defunct here and there for one reason or another until there were only two left, Wudragar and Ylgwyl. These are the two we will explore in this story.
 
-##Life in the Bubbles in The Forgotten Era     c.1200X – c.3200X
+## Life in the Bubbles in The Forgotten Era     c.1200X – c.3200X
 
 In the forgotten age the ancients built a complex society that spanned the eight interconnected bubbles that remained after the assimilation of Zo. They were a scientific people who operated at a high degree of efficiency and their society was fairly prosperous, peaceful, and comfortable for most people in spite of the looming malevolent force of their own creation locked outside their network of artificial habitats. For centuries citizens could freely travel between the bubbles, exploring their various ecosystems, visiting friends and family in different bubbles and trading goods and resources. The underground train system was the heart and soul of their society, allowing fast, free travel for citizens of every bubble. Life in the bubbles was luxurious and citizens were healthy and long lived.
 	
@@ -24,7 +24,7 @@ The ancients rarely got sick or died of diseases known to modern man. They had l
 
 Because they were educated and long-lived, they were able to maintain and even gradually advance their technology for almost 2,000 years within the safety of the bubbles, but they were never able to claim the outside world and eventually their progress stalled. Many bubbles started developing system failures and people or machines who knew how to solve such problems were becoming scarce or non-existent in some bubbles. As time wore on and resource was consumed, life in the bubbles grew hard. It was at this point that the first of the bubbles started becoming defunct. Ecosystems were starting to fall out of balance in some bubbles and famine resulted. As the bubbles’ ecosystems became increasingly strained, major automated systems began failing in certain bubbles at which point the first of them became defunct, with two more following in rapid succession.
 
-##History of the Home Bubble in The Era of Great Despair       c.3200X – c.4000X
+## History of the Home Bubble in The Era of Great Despair       c.3200X – c.4000X
 
 ‘Wudragar’ is the tentative name of the first world we explore in this story and may be referred to as Wudragar or Bubble1 since it is essentially our game's "World 1". 'Wudragar' is the church's name for Bubble1 and the oldest known surviving name for it, though the ancients probably would have called it something different. It is one of only two bubbles that have survived up to the point at which our story takes place.
 	
@@ -39,7 +39,7 @@ Eventually the unified scientific traditions of the Home Bubble gave way complet
 The world inside the Home Bubble had become divided and this division led their small society to splinter into various even smaller factions. For hundreds of years these factions waged disputes and wars on one another, the bubble always dividing into new territories with ever shifting borders. It was at this point that a new power arose, a religion based around a belief system that would gradually become the dominant religion of the people of Wudragar, The Church of Galungawa. 
 
 
-##A History of Religion in Wudragar c.3800X – c.4200X
+## A History of Religion in Wudragar c.3800X – c.4200X
 
 There had been numerous religions over the years based on the ancient writings; some viewed them as holy texts and tried to preserve them while others saw them as the works of devils and witches and tried to destroy them, thus many texts were lost and many were hidden in ancient temples and caves. 
 	
