@@ -77,17 +77,17 @@ These are items that are stored up to a certain quantity and can be used at any 
 
 **Prunes:** Restores large amount of MP, small amount of HP
 
-**Antitoxin:** Cures *poisoned* status affect
+**Antitoxin:** Cures *poisoned* status ailment
 
-**Medicine:** Cures *sick* status affect
+**Medicine:** Cures *sick* status ailment
 
-**Bandage:** Cures *bleed* status affect
+**Bandage:** Cures *bleed* status ailment
 
-**Mineral Water:** Cures *heat stroke* status affect
+**Mineral Water:** Cures *heatstroke* status ailment
 
-**Fire Water:** Cures *frostbite* status affect
+**Fire Water:** Cures *frostbite* status ailment
 
-**Snake Oil:** Cures all status affects
+**Snake Oil:** Cures all status ailments
 
 ### Drops
 
