@@ -59,12 +59,12 @@ First we will begin by familiarizing ourselves with Unity’s interface. Below i
 <img src="https://www.dropbox.com/scl/fi/jfuev8db4r6gdzimcvacl/ProjectReferenceGuide-v1.1-Fig1.1.png?rlkey=jmd5sla54o0u75ti5piws7vu1&amp;raw=1" usemap="#image-map">
 
 <map name="image-map">
-    <area target="" alt="Scene" title="Scene" href="<a name=&quot;1a-scene&quot;></a>" coords="0,0,121,43" shape="rect">
-    <area target="" alt="Hierarchy" title="Hierarchy" href="<a name=&quot;1a-hierarchy&quot;></a>" coords="4,656,152,712" shape="rect">
-    <area target="" alt="Project" title="Project" href="<a name=&quot;1a-project&quot;></a>" coords="187,656,326,712" shape="rect">
-    <area target="" alt="Game" title="Game" href="<a name=&quot;1a-game&quot;></a>" coords="445,46,317,0" shape="rect">
-    <area target="" alt="Inspector" title="Inspector" href="<a name=&quot;1a-inspector&quot;></a>" coords="872,42,705,0" shape="rect">
-    <area target="" alt="Components" title="Components" href="<a name=&quot;1a-components&quot;></a> Components" coords="705,655,920,712" shape="rect">
+    <area target="" alt="Scene" title="Scene" href="<a name=1a-scene></a>" coords="0,0,121,43" shape="rect">
+    <area target="" alt="Hierarchy" title="Hierarchy" href="<a name=1a-hierarchy></a>" coords="4,656,152,712" shape="rect">
+    <area target="" alt="Project" title="Project" href="<a name=1a-project></a>" coords="187,656,326,712" shape="rect">
+    <area target="" alt="Game" title="Game" href="<a name=;1a-game></a>" coords="445,46,317,0" shape="rect">
+    <area target="" alt="Inspector" title="Inspector" href="<a name=1a-inspector></a>" coords="872,42,705,0" shape="rect">
+    <area target="" alt="Components" title="Components" href="<a name=1a-components;></a> Components" coords="705,655,920,712" shape="rect">
     <area target="" alt="Status Bar" title="Status Bar" href="" coords="147,1,314,46" shape="rect">
     <area target="" alt="Animator/Animations" title="Animator/Animations" href="" coords="57,133,351,187" shape="rect">
 </map>
