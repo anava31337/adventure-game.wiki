@@ -1,1 +1,0 @@
-I made this footer by accident and couldn't figure out how to remove it. - Ryan
