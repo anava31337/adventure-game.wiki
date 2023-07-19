@@ -261,7 +261,7 @@ Unity defines a GameObject as a â€œBase class for all entities in Unity Scenes.â
 [//]: # (## <a name="_glossary-n"></a> N)
 [//]: # (## <a name="_glossary-o"></a> O)
 ## <a name="_glossary-p"></a> P
-### <a name="_glossary-p-Prefab"></a> **Prefab**
+### <a name="_glossary-p-prefab"></a> **Prefab**
 A Prefab is an extension of a [_**GameObject**_](#_glossary-g-gameobject) that has been saved as a predefined, specific instance of that GameObject. In our project, almost everything will have a Prefab, besides tiles. Essentially anything that interacts with the player or the world. The Player, NPCs, Enemies, Items, etc., will all have a corresponding Prefab that has all the of the appropriate functionality for the [_**GameObject**_](#_glossary-g-gameobject) saved so that it can be loaded into the world in a specific way.
 
 [//]: # (## <a name="_glossary-q"></a> Q)
