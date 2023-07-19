@@ -56,26 +56,17 @@
 ### <a name="1a-navigating-the-interface"></a> Navigating the Interface
 First we will begin by familiarizing ourselves with Unity’s interface. Below is a screenshot of a standard ‘TEST‘ [_**Scene**_](#_glossary-s-scene), along with some labeled elements.
 
-[![Image](https://www.dropbox.com/scl/fi/jfuev8db4r6gdzimcvacl/ProjectReferenceGuide-v1.1-Fig1.1.png?rlkey=jmd5sla54o0u75ti5piws7vu1&raw=1)](#image-map)
+![Image](https://www.dropbox.com/scl/fi/jfuev8db4r6gdzimcvacl/ProjectReferenceGuide-v1.1-Fig1.1.png?rlkey=jmd5sla54o0u75ti5piws7vu1&raw=1)
 
-<map name="image-map">
-    <a name="#1a-scene"></a>
-    <area target="" alt="Scene" title="Scene" href="#1a-scene" coords="0,0,121,43" shape="rect">
-    <a name="#1a-hierarchy"></a>
-    <area target="" alt="Hierarchy" title="Hierarchy" href="#1a-hierarchy" coords="4,656,152,712" shape="rect">
-    <a name="#1a-project"></a>
-    <area target="" alt="Project" title="Project" href="#1a-project" coords="187,656,326,712" shape="rect">
-    <a name="#1a-game"></a>
-    <area target="" alt="Game" title="Game" href="#1a-game" coords="445,46,317,0" shape="rect">
-    <a name="#1a-inspector"></a>
-    <area target="" alt="Inspector" title="Inspector" href="#1a-inspector" coords="872,42,705,0" shape="rect">
-    <a name="1a-components"></a>
-    <area target="" alt="Components" title="Components" href="#1a-components" coords="705,655,920,712" shape="rect">
-    <area target="" alt="Status Bar" title="Status Bar" href="" coords="147,1,314,46" shape="rect">
-    <area target="" alt="Animator/Animations" title="Animator/Animations" href="" coords="57,133,351,187" shape="rect">
-</map>
-
-These are the most basic and important elements of navigating the interface. Almost everything takes places in one of these windows/tabs.
+These are the most basic and important elements of navigating the interface. Almost everything takes places in one of these windows/tabs. Click on the links below to navigate to the corresponding sections:
+- [Scene](#1a-scene)
+- [Hierarchy](#1a-hierarchy)
+- [Project](#1a-project)
+- [Game](#1a-game)
+- [Inspector](#1a-inspector)
+- [Components](#1a-components)
+- Status Bar
+- Animator/Animations
 
 ### <a name="1a-scene"></a> Scene
 [_**Scene**_](#_glossary-s-scene) view is where we can move and manipulate [_**GameObject(s)**_](#_glossary-g-gameobject) in the physical space of the ‘Game World’. Almost everything in Unity is considered a [_**GameObject**_](#_glossary-g-gameobject). If it’s in the game, chances are it is derived from a [_**GameObject**_](#_glossary-g-gameobject). They are essentially the building blocks of making games in Unity. A [_**Prefab(s)**_](#_glossary-p-prefab) is very similar, except that it has been predefined by the user to always behave in a specific way or perform a specific function. [_**GameObject(s)**_](#_glossary-g-gameobject) and [_**Prefab(s)**_](#_glossary-p-prefab) can be dragged and dropped from the [_**Project**_](#1a-project) tab directly into the [_**Scene**_](#_glossary-s-scene) view/Game World.
