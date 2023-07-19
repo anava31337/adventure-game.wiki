@@ -59,15 +59,15 @@ First we will begin by familiarizing ourselves with Unity’s interface. Below i
 [![Image](https://www.dropbox.com/scl/fi/jfuev8db4r6gdzimcvacl/ProjectReferenceGuide-v1.1-Fig1.1.png?rlkey=jmd5sla54o0u75ti5piws7vu1&raw=1)](#image-map)
 
 <map name="image-map">
-    <a name="1a-scene"></a>
+    <a name="#1a-scene"></a>
     <area target="" alt="Scene" title="Scene" href="#1a-scene" coords="0,0,121,43" shape="rect">
-    <a name="1a-hierarchy"></a>
+    <a name="#1a-hierarchy"></a>
     <area target="" alt="Hierarchy" title="Hierarchy" href="#1a-hierarchy" coords="4,656,152,712" shape="rect">
-    <a name="1a-project"></a>
+    <a name="#1a-project"></a>
     <area target="" alt="Project" title="Project" href="#1a-project" coords="187,656,326,712" shape="rect">
-    <a name="1a-game"></a>
+    <a name="#1a-game"></a>
     <area target="" alt="Game" title="Game" href="#1a-game" coords="445,46,317,0" shape="rect">
-    <a name="1a-inspector"></a>
+    <a name="#1a-inspector"></a>
     <area target="" alt="Inspector" title="Inspector" href="#1a-inspector" coords="872,42,705,0" shape="rect">
     <a name="1a-components"></a>
     <area target="" alt="Components" title="Components" href="#1a-components" coords="705,655,920,712" shape="rect">
