@@ -60,8 +60,8 @@ First we will begin by familiarizing ourselves with Unity’s interface. Below i
 
 <map name="image-map">
     <area target="" alt="Scene" title="Scene" href="#1a-scene" coords="0,0,121,43" shape="rect">
-    <area target="" alt="Hierarchy" title="Hierarchy" href="#1a-hierarchy></a>" coords="4,656,152,712" shape="rect">
-    <area target="" alt="Project" title="Project" href="#1a-project></a>" coords="187,656,326,712" shape="rect">
+    <area target="" alt="Hierarchy" title="Hierarchy" href="#1a-hierarchy" coords="4,656,152,712" shape="rect">
+    <area target="" alt="Project" title="Project" href="#1a-project" coords="187,656,326,712" shape="rect">
     <area target="" alt="Game" title="Game" href="<a name=&quot;1a-game&quot;></a>" coords="445,46,317,0" shape="rect">
     <area target="" alt="Inspector" title="Inspector" href="<a name=&quot;1a-inspector&quot;></a>" coords="872,42,705,0" shape="rect">
     <area target="" alt="Components" title="Components" href="<a name=&quot;1a-components&quot;></a> Components" coords="705,655,920,712" shape="rect">
