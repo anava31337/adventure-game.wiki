@@ -79,6 +79,20 @@ Progression will come in several forms, including:
 
 ## Game Mechanics
 
+## Navigating the World
+
+The game will have an overworld map that functions as a hub world to go between levels. The player will walk around on the map in a simple top-down 8-directional setup that won't require any real physics. There will be a number of interesting features visible on the map. The player will have the ability to press a button to choose to interface with or 'search' map nodes. More eye-catching and individualized land features might generally indicate larger or more intricate levels while simple repetitive features may indicate nothing at all. Interacting with map nodes may trigger any of the following events:
+
+1. The player is prompted to enter a side-scrolling level (dungeon, cave, town, etc.)
+2. The player is shown a text prompt or NPC interaction right on the map
+3. The player finds an item
+4. Nothing is found 
+5. Perhaps a small sound (like a little 'tch tch') to indicate that a 'search' has taken place. 
+
+There may also sometimes be a boss enemy on the map that can teleport the player into a combat side-scrolling level upon collision. These enemies would be very specifically placed and mostly stationary unless approached at which point they may give chase but give up quickly if the player leaves their range, giving the player a fair shake at avoiding these battles. These enemies would NOT be random pop-up battles, and there will be NO random pop-up enemies in this game.
+
+I want to simulate the idea of the hardship of travel while the player traverses the overworld. The EN meter will be a yellow meter that gradually drops as the player walks around the overworld. If the player isn't moving then time 'stands still' and the EN meter doesn't drop, but for every unit of distance the player travels, a respective amount of EN is lost. When the player enters a side-scrolling level, how full the EN meter is will determine the duration of their combat stamina. 
+
 ## Items
 
 ### Drops
