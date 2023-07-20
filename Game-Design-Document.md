@@ -83,15 +83,21 @@ Progression will come in several forms, including:
 
 ### Drops
 
-These are one time use items that are dropped or found on the ground and provide a benefit instantly upon collision with the player. They are perishable items usually dropped by enemies, trees or boxes and barrels that the player destroys.
+These are one time use items that are dropped or found on the ground and provide a benefit instantly upon collision with the player. They are perishable items usually dropped by enemies, trees or boxes and barrels that the player destroys. They are color coded such that red items restore HP, yellow items restore EN and blue items restore MP. Non-primary colored items (orange, purple, green) will replenish multiple meters.
+
+***Red Items***
 
 **Red Apple:** Restores small amount of HP upon collision. Found on trees, sometimes dropped by enemies.
 
 **Rare Steak:** Restores large amount of HP upon collision. Dropped by large beast / animal type enemies. 
 
+**Orange Carrot:** Restores medium amount of HP and EN upon collision. Found on the ground.
+
 **Goldenberry:** Restores small amount of EN upon collision. Found on small shrubs.
 
 **Blue Shrooms:** Restores small amount of MP upon collision. Found on the ground beneath trees or cliffs.
+
+**Purple Plum:** Restores small amount
 
 ### Inventory
 
