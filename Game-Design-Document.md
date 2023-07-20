@@ -91,11 +91,22 @@ These are one time use items that are dropped or found on the ground and provide
 
 **Rare Steak:** Restores large amount of HP upon collision. Dropped by large beast / animal type enemies. 
 
-**Orange Carrot:** Restores medium amount of HP and EN upon collision. Found on the ground.
+***Yellow Items***
+
+**Yellow Apple:** Restores small amount of EN upon collision. Found on trees, sometimes dropped by enenmies.
 
 **Goldenberry:** Restores small amount of EN upon collision. Found on small shrubs.
 
+***Blue Items***
+
+**Blueberry:** Restores small amount of MP upon collision. Found on small shrubs. Sometimes dropped by enemies.
+
 **Blue Shrooms:** Restores small amount of MP upon collision. Found on the ground beneath trees or cliffs.
+
+***Orange Items***
+
+**Orange Carrot:** Restores medium amount of HP and EN upon collision. Found on the ground.
+
 
 **Purple Plum:** Restores small amount
 
