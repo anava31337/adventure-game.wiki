@@ -98,7 +98,7 @@ I want to simulate the idea of the hardship of travel while the player traverses
 
 ### Drops
 
-These are one time use items that are dropped or found on the ground and provide a benefit instantly upon collision with the player. They are perishable items usually dropped by enemies, trees or boxes and barrels that the player destroys. They are color coded such that red items restore HP, yellow items restore EN and blue items restore MP. Non-primary colored items (orange, purple, green) will replenish multiple meters.
+These are one time use items that are dropped or found on the ground and provide a benefit instantly upon collision with the player. They are perishable items usually dropped by enemies, trees or boxes and barrels that the player destroys. They may also appear when searching the overworld. They are color coded such that red items restore HP, yellow items restore EN and blue items restore MP. Non-primary colored items (orange, purple, green) will replenish multiple meters.
 
 **Red Apple:** Restores small amount of HP upon collision. Found on trees, sometimes dropped by enemies.
 
