@@ -159,7 +159,7 @@ These are items that are stored up to a certain quantity and can be used at any 
 
 **High Jump:** The first main powerup the player receives in the game, found in **Dungeon1** in the opening area and becomes the standard jump for the rest of the game. Allows the player to jump 3 tiles. 
 
-**Double Jump:** Is found later, not sure when yet. Gives player the ability to perform an additional jump in mid-air.
+**Double Jump:** Is found later, not sure when yet but most likely after the tutorial. Gives player the ability to perform an additional jump in mid-air.
 
 ### Key Items
 
