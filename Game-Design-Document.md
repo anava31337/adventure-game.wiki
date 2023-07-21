@@ -81,7 +81,7 @@ Progression will come in several forms, including:
 
 ## Game Mechanics
 
-### The Game-world
+### The Game Environment
 
 The game will have an overworld map that functions as a hub world to go between levels. The player will walk around on the map in a simple top-down 8-directional setup that won't require any real physics. There will be a number of interesting features visible on the map. The player will have the ability to press a button to choose to interface with or 'search' map nodes. More eye-catching and individualized land features might generally indicate larger or more intricate levels while simple repetitive features may indicate nothing at all. Interacting with different map nodes by pressing the 'search' button may trigger any of the following events:
 
