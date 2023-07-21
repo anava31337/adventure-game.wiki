@@ -104,7 +104,7 @@ These are one time use items that are dropped or found on the ground and provide
 
 **Rare Steak:** Restores large amount of HP upon collision. Dropped by large beast / animal type enemies. 
 
-**Yellow Apple:** Restores small amount of EN upon collision. Found on trees, sometimes dropped by enenmies.
+**Yellow Apple:** Restores small amount of EN upon collision. Found on trees, sometimes dropped by enemies.
 
 **Goldenberry:** Restores small amount of EN upon collision. Found on small shrubs.
 
