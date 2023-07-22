@@ -173,7 +173,7 @@ Quest items given or traded by NPCs, ancient or magical items used to solve puzz
 
 Canonically, *Spirits of Ylgwyl* is considered offensive heretical material by the Church of Galungawa and has been recently publicly banned. The trading cards were created by an NPC named [NAME] who has gone into hiding as he has been labeled a heretic and is wanted by the church. Because of the church’s condemnation of *Spirits of Ylgwyl* there is a bit of a Satanic Panic surrounding the cards with many NPCs seeing them as a bad thing. Nevertheless, many NPCs still collect them, trade them and may buy or sell them.
 
-If the player completes certain quests and defeats certain bosses they may be able to ‘reform’ the church and get the cards unbanned and lift the bounty on the NPC that created them which may unlock a number of rare cards and may ultimately allow the player to meet the NPC that created *Spirits of Ylgwyl*, learning his story and unlocking a final super rare card.
+If the player completes certain quests and defeats certain bosses they may be able to ‘reform’ the church and get the cards unbanned and lift the bounty on the NPC that created them which may unlock a number of rare cards and may ultimately allow the player to meet the NPC that created *Spirits of Ylgwyl*, learning his story and unlocking a final super rare card. It might also be possible for the player to turn this NPC into the church and collect the bounty themselves but that might shut off certain cards from being collectable.
 
 This trading card system will provide a lot of semi-generalized collectables that provide unique interactions and trade opportunities with NPCs all over the world to give the player more ways to connect with NPCs and discover their personalities.
 
