@@ -104,33 +104,45 @@ I want to simulate the idea of the hardship of travel while the player traverses
 
 These are one time use items that are dropped or found on the ground and provide a benefit instantly upon collision with the player. They are perishable items usually dropped by enemies, trees or boxes and barrels that the player destroys. They may also appear when searching the overworld. They are color coded such that red items restore HP, yellow items restore EN and blue items restore MP. Non-primary colored items (orange, purple, green) will replenish multiple meters.
 
-**Red Apple:** Restores small amount of HP upon collision. Found on trees, sometimes dropped by enemies.
+**Red Apple:** Restores small-medium amount of HP upon collision. Found on trees, sometimes dropped by enemies.
 
 **Rare Steak:** Restores large amount of HP upon collision. Dropped by large beast / animal type enemies. 
 
-**Yellow Apple:** Restores small amount of EN upon collision. Found on trees, sometimes dropped by enemies.
+**Red Lobster:** Restores large amount of HP upon collision. Dropped by enemies or found in watery areas.
+
+**Yellow Apple:** Restores small-medium amount of EN upon collision. Found on trees, sometimes dropped by enemies.
 
 **Goldenberry:** Restores small amount of EN upon collision. Found on small shrubs.
 
 **Blueberry:** Restores small amount of MP upon collision. Found on small shrubs. Sometimes dropped by enemies.
 
-**Blue Shrooms:** Restores small amount of MP upon collision. Found on the ground beneath trees or cliffs.
+**Blue Shrooms:** Restores small-medium amount of MP upon collision. Found on the ground beneath trees or cliffs.
 
-**Orange Carrot:** Restores small amount of HP and EN upon collision. Found on the ground.
+**Blue Lobster:** Restores large amount of MP upon collision. Dropped by enemies or found in watery areas.
 
-**Green Apple:** Restores small amount of EN and MP upon collision. Found on trees, sometimes dropped by enemies.
+**Orange Carrot:** Restores small-medium amount of HP and EN upon collision. Found on the ground.
 
-**Purple Plum:** Restores small amount of MP and HP. Found on shrubs, sometimes dropped by enemies.
+**Green Apple:** Restores small-medium amount of EN and MP upon collision. Found on trees, sometimes dropped by enemies.
+
+**Purple Plum:** Restores small-medium amount of MP and HP. Found on shrubs, sometimes dropped by enemies.
+
+
 
 ### Inventory
 
 These are items that are stored up to a certain quantity and can be used at any time from the inventory screen. They are non-perishable items usually purchased in shops, given as quest rewards or found in chests or when searching the overworld.
 
-**Jerky:** Restores large amount of HP, small amount of EN
+**Jerky:** Restores small-medium amount of HP, EN, MP (brown)
 
-**Pickles:** Restores large amount of EN, small amount of MP
+**Dry Bread:** Restores small amount of HP, EN and MP (brown)
 
-**Prunes:** Restores large amount of MP, small amount of HP
+**Pickled Beets:** Restores medium amount of HP (red)
+
+**Pickles:** Restores medium amount of EN, small amount of MP (yellow-green)
+
+**Plum Preserves:** Restores medium amount of MP, small amount of HP (purple)
+
+**Green Olives:** Restores small-medium amount of EN, MP (green)
 
 **Antitoxin:** Cures *poisoned* status ailment
 
