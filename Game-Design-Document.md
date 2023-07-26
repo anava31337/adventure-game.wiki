@@ -122,6 +122,8 @@ These are one time use items that are dropped or found on the ground and provide
 
 **Orange Carrot:** Restores small-medium amount of HP and EN upon collision. Found on the ground.
 
+**Orange Yam:** Restores medium amount of HP and EN upon collision. Found on the ground.
+
 **Green Apple:** Restores small-medium amount of EN and MP upon collision. Found on trees, sometimes dropped by enemies.
 
 **Purple Plum:** Restores small-medium amount of MP and HP. Found on shrubs, sometimes dropped by enemies.
