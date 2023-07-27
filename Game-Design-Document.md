@@ -59,9 +59,9 @@ Once the player works their way through the dark cavern it will open up into a s
 
 **Trading Card Quests:** 
 
-- Any side quest involving a collectible trading card. In the land of Wudragar there is a line of collectable trading cards *tentatively* titled *Spirits of Ylgwyl* that’s extremely popular among children, nerds, merchants and collectors. There would ideally be a healthy number of these cards to collect throughout the game, some of them being extremely common and others being extremely rare. These cards could be traded with NPCs who are fellow collectors. These simple trade opportunities might exist all over the world with some rare cards only being obtainable through specific quests or trade sequences. 
+- Any side quest involving a collectible trading card. In the land of Wudragar there is a line of collectable trading cards *tentatively* titled *Spirits of Ylgwyl* that’s extremely popular among children, nerds, merchants and collectors. There are a total of 81 unique cards to collect throughout the game, some of them being extremely common and others being extremely rare. These cards could be traded with NPCs who are fellow collectors. These simple trade opportunities might exist all over the world with some rare cards only being obtainable through specific quests or trade sequences. 
 
-- **Trading Card Story Quest:** Canonically, *Spirits of Ylgwyl* is considered offensive heretical material by the Church of Galungawa and has been recently publicly banned. The trading cards were created by an NPC named Trading Card Guy who has gone into hiding as he has been labeled a heretic and is wanted by the church. Because of the church’s condemnation of *Spirits of Ylgwyl* there is a bit of a Satanic Panic surrounding the cards with many NPCs seeing them as a bad thing. Nevertheless, many NPCs still collect them, trade them and may buy or sell them. If the player completes certain quests and defeats certain bosses they may be able to ‘reform’ the church and get the cards unbanned and lift the bounty on Trading Card Guy which may unlock a number of rare cards and may ultimately allow the player to meet the NPC that created *Spirits of Ylgwyl*, learning his story and unlocking a final super rare card. It might also be possible for the player to arrest Trading Card Guy and turn him into the church and collect the bounty themselves but that might shut off certain card quests and certain cards from being collectable.
+- **Trading Card Story Quest:** Canonically, *Spirits of Ylgwyl* is considered offensive heretical material by the Church of Galungawa and has been recently publicly banned. The trading cards were created by an NPC named Trading Card Guy who has gone into hiding as he has been labeled a heretic and is wanted by the church. Because of the church’s condemnation of *Spirits of Ylgwyl* there is a bit of a Satanic Panic surrounding the cards with many NPCs seeing them as a bad thing. Nevertheless, many NPCs still collect them, trade them and may buy or sell them. If the player completes certain quests and defeats certain bosses they may be able to ‘reform’ the church and get the cards unbanned and lift the bounty on Trading Card Guy which may unlock a number of rare cards and may reveal Trading Card Guy's full story, unlocking a final super rare card. It might also be possible for the player to arrest Trading Card Guy and turn him into the church and collect the bounty themselves but that would shut off access to the final rare card and any other rewards or quests that may come from Trading Card Guy.
 
 ### Game Progression
 
@@ -199,9 +199,11 @@ These are items that are stored up to a certain quantity and can be used at any 
 
 Items given or traded by NPCs, ancient or magical items used to solve puzzles or riddles, possibly actual keys to unlock specific doors, (possibly) books that contain lore, collectable trading cards. 
 
-- **Sealed Jar:** Quest item peetaining to 'Old Friends' side quest
+- **Sealed Jar:** Quest item pertaining to 'Old Friends' side quest
 
 - **Collectable Trading Cards:** This trading card system will provide a lot of semi-generalized collectables that provide unique interactions and trade opportunities with NPCs all over the world to give the player more ways to connect with NPCs and discover their personalities.
+
+- **Trading Card Book:** An inventory item given to the player upon receiving their first trading card. The Trading Card Book will show up in the inventory as a key item. When clicked on it will expand into a 9 x 9 grid with spaces for 81 unique cards. Duplicate cards can be stacked up to 16 like any other inventory item.
  
 # Game Elements
 # Music/Sound
