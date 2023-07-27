@@ -197,15 +197,21 @@ These are items that are stored up to a certain quantity and can be used at any 
 
 Items given or traded by NPCs, ancient or magical items used to solve puzzles or riddles, possibly actual keys to unlock specific doors, (possibly) books that contain lore, collectable trading cards. 
 
-**Quest Items:** 
+**Quest Items** 
 
 - **Sealed Jar:** Quest item pertaining to 'Old Friends' side quest
 
-- **Collectable Trading Cards:** This trading card system will provide a lot of semi-generalized collectables that provide unique interactions and trade opportunities with NPCs all over the world to give the player more ways to connect with NPCs and discover their personalities.
-
 - **Trading Card Book:** An inventory item given to the player upon receiving their first trading card. The Trading Card Book will show up in the inventory as a key item. When clicked on it will expand into a 9 x 9 grid with spaces for 81 unique cards. Duplicate cards can be stacked up to 16 like any other inventory item.
- 
-# Game Elements
+
+**Collectable Trading Cards** 
+
+This trading card system will provide a lot of semi-generalized collectables that provide unique interactions and trade opportunities with NPCs all over the world to give the player more ways to connect with NPCs and discover their personalities.
+
+- Woodragoon (Plant type Dragoon Spirit)
+- Thundragoon (Electric type Dragoon Spirit)
+- Hydragoon (Water type Dragoon Spirit)
+
+ # Game Elements
 # Music/Sound
 # Technical Description
 Initially, the game will release as a digital PC/Mac standalone version available through common retailers such as Steam, GOG, etc.,.
