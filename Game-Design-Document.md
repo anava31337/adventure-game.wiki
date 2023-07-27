@@ -22,7 +22,7 @@
 
 **Farmer 1:** A Farmer NPC that lives in the first area.
 
-**Old Friend 1:** An NPC that will be found on his deathbed by the player who will mention an old friend of his that he wishes he could have one last interaction with.
+**Old Friend 1:** An NPC found on his deathbed who will mention an old friend of his that he wishes he could have one last interaction with.
 
 **Old Friend 2:** An NPC that will be found by the player lying in a meadow waiting to be taken by the earth. He will tell the player that living is inherently selfish and for him to exist other things must die, so the only path to true selflessness is to lie right here in the forest floor until he dies and is recycled by the forest.
 
