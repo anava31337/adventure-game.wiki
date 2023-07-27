@@ -209,9 +209,11 @@ Items given or traded by NPCs, ancient or magical items used to solve puzzles or
 
 This trading card system will provide a lot of semi-generalized collectables that provide unique interactions and trade opportunities with NPCs all over the world to give the player more ways to connect with NPCs and discover their personalities.
 
-- Woodragoon (Plant type Dragoon Spirit)
-- Thundragoon (Electric type Dragoon Spirit)
-- Hydragoon (Water type Dragoon Spirit)
+- Woodragoon (Green plant type Dragoon Spirit)
+- Grumbleseed (Green plant type Imp Spirit)
+- Thundragoon (Yellow electric type Dragoon Spirit)
+- Hydragoon (Blue water type Dragoon Spirit)
+- Phaedragoon (Pink magic type Dragoon Spirit)
 
  # Game Elements
 # Music/Sound
