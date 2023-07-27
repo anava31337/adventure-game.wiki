@@ -195,9 +195,9 @@ These are items that are stored up to a certain quantity and can be used at any 
 
 ### Key Items
 
-**Quest Items:** 
-
 Items given or traded by NPCs, ancient or magical items used to solve puzzles or riddles, possibly actual keys to unlock specific doors, (possibly) books that contain lore, collectable trading cards. 
+
+**Quest Items:** 
 
 - **Sealed Jar:** Quest item pertaining to 'Old Friends' side quest
 
