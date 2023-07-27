@@ -57,7 +57,7 @@ Once the player works their way through the dark cavern it will open up into a s
 
 - **Old Friends:** This side quest will involve two NPCs who are old friends. Old Friend 1 is on his deathbed and would very much like to have one final interaction with the other. Old Friend 2 is healthy but is lying on the ground with the intent to selflessly die and give himself back to the forest. It may be implied or stated that neither one is aware of the other's situation as they haven't seen each other in a very long time. If the player speaks to Old Friend 1 he will state that he wishes he could see Old Friend 2 again because he has something he'd very much like to give him. The player will then be given the *Sealed Jar* key item, which is an apparently empty jar that is sealed tightly. The player will be told by Old Friend 1 not to open the jar as its contents are for Old Friend 2 only. At this point Old Friend 1 will die, later becoming a skeleton. If the player speaks to Old Friend 2 after obtaining the Sealed Jar, the player may be prompted to mention the jar which will trigger a dialogue where Old Friend 2 expresses sadness at the loss of his dear friend and is given the jar which he will open and react in disgust at the putrid smell that has escaped the jar. This will trigger a paradigm shift in Old Friend 2 and he will stand up and blink and look around and decide that he now wants to live and that he has come around to believing that he can do more good with his life than his death. Old Friend 2 might now give the player a reward or a new quest. Should the player miss this side quest then after a certain threshold in the game both Old Friends will be dead separately and the quest and its rewards will become inaccessible and Old Friend 1 will already be a skeleton and Old Friend 2 will be a tree.
 
-**Trading Card Quests:** 
+**Trading Card Quests** 
 
 - Any side quest involving a collectible trading card. In the land of Wudragar there is a line of collectable trading cards *tentatively* titled *Spirits of Ylgwyl* that’s extremely popular among children, nerds, merchants and collectors. There are a total of 81 unique cards to collect throughout the game, some of them being extremely common and others being extremely rare. These cards could be traded with NPCs who are fellow collectors. These simple trade opportunities might exist all over the world with some rare cards only being obtainable through specific quests or trade sequences. 
 
@@ -197,13 +197,13 @@ These are items that are stored up to a certain quantity and can be used at any 
 
 Items given or traded by NPCs, ancient or magical items used to solve puzzles or riddles, possibly actual keys to unlock specific doors, (possibly) books that contain lore, collectable trading cards. 
 
-**Quest Items** 
+**Quest Items:** 
 
 - **Sealed Jar:** Quest item pertaining to 'Old Friends' side quest
 
 - **Trading Card Book:** An inventory item given to the player upon receiving their first trading card. The Trading Card Book will show up in the inventory as a key item. When clicked on it will expand into a 9 x 9 grid with spaces for 81 unique cards. Duplicate cards can be stacked up to 16 like any other inventory item.
 
-**Collectable Trading Cards** 
+**Collectable Trading Cards:** 
 
 This trading card system will provide a lot of semi-generalized collectables that provide unique interactions and trade opportunities with NPCs all over the world to give the player more ways to connect with NPCs and discover their personalities.
 
