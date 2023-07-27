@@ -146,7 +146,7 @@ These are one time use items that are dropped or found on the ground and provide
 
 ### Inventory
 
-These are items that are stored up to a certain quantity and can be used at any time from the inventory screen. They are non-perishable items usually purchased in shops, given as quest rewards or found in chests or when searching the overworld.
+These are items that are stored up to a certain quantity and can be used at any time from the inventory screen. They are non-perishable items usually purchased in shops, given as quest rewards or found in chests or when searching the overworld. Color coding applies to these items as well.
 
 **Jerky:** Restores small-medium amount of HP, EN, MP (brown)
 
