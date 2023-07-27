@@ -22,6 +22,10 @@
 
 **Farmer 1:** A Farmer NPC that lives in the first area.
 
+**Old Friend 1:** An NPC that will be found on his deathbed by the player who will mention an old friend of his that he wishes he could have one last interaction with.
+
+**Old Friend 2:** An NPC that will be found by the player lying in a meadow waiting to be taken by the earth. He will tell the player that living is inherently selfish and for him to exist other things must die, so the only path to true selflessness is to lie right here in the forest floor until he dies and is recycled by the forest.
+
 **Judgelord 1:** Judgelord of County 1. I don't know much about this character yet either. -*Ryan*
 
 **Judgelord Boarheart:** Judgelord Boarheart is a Holy Judge of the Church of Galungawa and one of the nine Judges presiding over the Sheriffs of the various counties of Wudragar. They are the highest political and religious figures in the land, formally called Judgelords. Boarheart believes himself to be the true incarnation of the Boarheart of ancient legend and sees it as his duty and purpose to reform the traditions of the church and the laws of the land in his image. He is ultimately deranged and obsessed with divine power such that he begins to see himself as a prophet of Galungawa and writes an entirely new volume of the Divine Teachings himself. This creates a political divide in the land of Wudragar wherein some people embrace his new teachings and others don’t, even amidst the nine Judgelords. Lord Boarheart and his supporters form a splinter branch of the Church of Galungawa as well as a new political party to challenge the church’s ancient traditions. He will appear as a late game boss (most likely the final Judgelord) after it's been established that the player's goals do not align with the goals of his new order.
@@ -48,6 +52,14 @@ Once the player works their way through the dark cavern it will open up into a s
 ## Gameplay
 
 ### Objectives
+
+**Side Quests**
+
+- **Old Friends:** This side quest will involve two NPCs who are old friends. Old Friend 1 is on his deathbed and would very much like to have one final interaction with the other. Old Friend 2 is healthy but is lying on the ground with the intent to selflessly die and give himself back to the forest. It may be implied or stated that neither one is aware of the other's situation as they haven't seen each other in a very long time. If the player speaks to Old Friend 1 he will state that he wishes he could see Old Friend 2 again because he has something he'd very much like to give him. The player will then be given the *Sealed Jar* key item, which is an apparently empty jar that is sealed tightly. The player will be told by Old Friend 1 not to open the jar as its contents are for Old Friend 2 only. If the player speaks to Old Friend 2 after obtaining the Sealed Jar, the player may be prompted to mention the jar which will trigger a dialogue where Old Friend 2 expresses sadness at the loss of his dear friend and is given the jar which he will open and react in disgust at the putrid smell that has escaped the jar. This will trigger a paradigm shift in Old Friend 2 and he will stand up and blink and look around and decide that he now wants to live and that he has come around to believing that he can do more good with his life that his death. Old Friend 2 might now give the player a new quest. 
+
+Should the player miss this side quest then after a certain threshold in the game both Old Friends will be dead separately and the quest and its rewards will become inaccessible and Old Friend 1 will be a skeleton and Old Friend 2 will be a tree.
+
+**Trading Card Quests:**
 
 ### Game Progression
 
