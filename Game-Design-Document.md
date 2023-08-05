@@ -114,6 +114,16 @@ There may also sometimes be a boss enemy on the map that can teleport the player
 
 I want to simulate the idea of the hardship of travel while the player traverses the overworld. The EN meter will be a yellow meter that drops very gradually as the player walks around the overworld. While in the overworld the EN meter represents the 'Travel Endurance' of the player character. If the player isn't moving then time 'stands still' and the EN meter doesn't drop, but for every unit of distance the player travels, a respective amount of EN is lost. When the player enters a side-scrolling level, the EN meter effectively becomes the 'Combat Endurance' meter where it behaves as a much snappier, lighter yellow meter that drops and recovers quickly when the player performs attacks. The more Travel Endurance the player has when they search an overworld map node, the more Combat Endurance they will have upon entering that level. As the EN meter is restored by consumables or permanently upgraded by level-ups, both Travel and Combat Endurance are extended respectively as they are both represented by the EN meter. If the Combat Endurance meter hits the bottom of the EN meter the player will become fatigued, lengthening attack recovery time and forcing the player to wait for the Combat Endurance meter to recharge fully before returning to normal. The Combat Endurance meter will turn a dull color while it is recharging and is 'fully recharged' when it reaches the top of the EN bar, turning fully light yellow again. A yellow, green or orange item must be consumed or the player must rest at an inn or campsite to restore the EN meter to its maximum, thus restoring both Combat and Travel Endurance to their maximum.
 
+### Saving the Game
+
+To save the game the player must stop and sleep somewhere. This is usually done at inns or campsites but may also be done in certain special locations as well. 
+
+- **Campsites:** Campsites are stationed by church guards similar to the player character and are official military stops. They are small side-scrolling areas that will have tents where the player may sleep for free, which saves the game and restores the player's EN meter. They may also have a shop with Foods and Cures as well as a taxi service that can be used as a form of fast travel to get between campsites for a fee. 
+
+- **Inns:** Inns are found in towns and cities and allow the player to sleep in a comfortable bed for a price, which saves the game and restores ALL meters.
+
+- **Special Locations:** These places are unique locations where the player may sleep and save the game. They may be an NPC's house or any other odd or unique location where we may allow the player to save the game.
+
 ## Items
 
 ### Drops
