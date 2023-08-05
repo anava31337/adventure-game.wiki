@@ -190,7 +190,7 @@ These are items that are stored up to a certain quantity and can be used at any 
 
 - **Mysterious Sword:** Is found in Dungeon2 in the opening area. Can have upgrades and magical abilities added to it. Replaces the Deputy Sword, deals slightly higher base damage and has upgradeable attack power. Is actually an ancient multi tool device.
 
-- **Whip:** Will be available to purchase in towns / shops outside the opening tutorial area. Does damage to enemies and can be used to swing across gaps and chasms.
+- **Whip:** Will be available to purchase in towns / shops outside the opening tutorial area. Does damage to enemies, may stun some enemies, and can be used to swing across gaps and chasms.
 
 - **Bow:** Will be available to purchase in towns / shops outside the opening tutorial area.
 
@@ -198,11 +198,13 @@ These are items that are stored up to a certain quantity and can be used at any 
 
 Magic Powers are found as one-of-a-kind power ups in the world. They are acquired at ancient magic tech altars and imbue the Mysterious Sword with offensive abilities that can be toggled on or off and consume MP when used.
 
-- **Fire Slash:** Imbues slash attack with a short range projectile flame spread that inflicts fire damage.
+- **Fire Slash:** Imbues slash attack with a short range projectile flame spread that inflicts burn damage.
+
+- **Volley Slash:** Imbues slash with projectile magic essence that will fall back toward the direction from which it was fired after reaching its max distance. If struck again and again by the player the magic essence will continue to volley, potentially doing damage to enemies until the player misses (unless indefinite volleying proves to be OP or something, then it may reach some maximum number of volleys and despawn).
 
 ### Abilities
 
-Abilities are found as one-of-a-kind power ups in the world. They are acquired at ancient magic tech altars but do not consume MP.
+Abilities are found as one-of-a-kind power up items in the world. They are acquired at ancient magic tech altars but do not consume MP when used.
 
 - **High Jump:** The first main powerup the player receives in the game, found in **Dungeon1** in the opening area and becomes the standard jump for the rest of the game. Allows the player to jump 3 tiles. 
 
