@@ -118,7 +118,7 @@ I want to simulate the idea of the hardship of travel while the player traverses
 
 To save the game the player must stop and sleep somewhere. This is usually done at inns or campsites but may also be done in certain special locations as well. 
 
-- **Campsites:** Campsites are stationed by church guards similar to the player character and are official military stops. They are small side-scrolling areas that will have tents where the player may sleep for free, which saves the game and restores the player's EN meter. They may also have a shop with Foods and Cures as well as a taxi service that can be used as a form of fast travel to get between campsites for a fee. 
+- **Campsites:** Campsites are stationed by church guards similar to the player character and are official military stops. They are small side-scrolling areas found in levels or entered via an overworld node that will have tents where the player may sleep for free, which saves the game and restores the player's EN meter. Campsites may also have a shop with Foods and Cures and a taxi service that can be used as a form of fast travel to get between campsites (for a fee). Sleeping at campsites may also give the player the option to explore levels at night if a night permit is purchased at that level's campsite shop.
 
 - **Inns:** Inns are found in towns and cities and allow the player to sleep in a comfortable bed for a price, which saves the game and restores ALL meters.
 
