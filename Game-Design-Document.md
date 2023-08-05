@@ -182,35 +182,35 @@ These are items that are stored up to a certain quantity and can be used at any 
 
 ### Weapons & Equipment
 
-**Deputy Sword:** The initial sword the player begins the game with. Equips to right hand. Standard issue sword used by guards working under the Sheriffs. Ordinary sword with no special powers or abilities, deals baseline damage.
+- **Deputy Sword:** The initial sword the player begins the game with. Equips to right hand. Standard issue sword used by guards working under the Sheriffs. Ordinary sword with no special powers or abilities, deals baseline damage.
 
-**Deputy Shield:** Initial shield the player begins the game with. Equips to left hand. Can be upgraded, provides base defense points and blocks low level enemy collisions if raised in front of player character.
+- **Deputy Shield:** Initial shield the player begins the game with. Equips to left hand. Can be upgraded, provides base defense points and blocks low level enemy collisions if raised in front of player character.
 
-**Lantern:** Casts an aura of light around player in a dark area. Can be raised in the same manner as the shield to project a narrower beam of light out in front of player. Equips to left hand so it may be used instead of shield, sacrificing defense for light. May be purchased in Town1, will be needed to navigate dark caves safely.
+- **Lantern:** Casts an aura of light around player in a dark area. Can be raised in the same manner as the shield to project a narrower beam of light out in front of player. Equips to left hand so it may be used instead of shield, sacrificing defense for light. May be purchased in Town1, will be needed to navigate dark caves safely.
 
-**Mysterious Sword:** Is found in Dungeon2 in the opening area. Can have upgrades and magical abilities added to it. Replaces the Deputy Sword, deals slightly higher base damage and has upgradeable attack power. Is actually an ancient multi tool device.
+- **Mysterious Sword:** Is found in Dungeon2 in the opening area. Can have upgrades and magical abilities added to it. Replaces the Deputy Sword, deals slightly higher base damage and has upgradeable attack power. Is actually an ancient multi tool device.
 
-**Whip:** Will be available to purchase in towns / shops outside the opening tutorial area. Does damage to enemies and can be used to swing across gaps and chasms.
+- **Whip:** Will be available to purchase in towns / shops outside the opening tutorial area. Does damage to enemies and can be used to swing across gaps and chasms.
 
-**Bow:** Will be available to purchase in towns / shops outside the opening tutorial area.
+- **Bow:** Will be available to purchase in towns / shops outside the opening tutorial area.
 
-### Magic
+### Magic Powers
 
-Magic powers are found as one-of-a-kind power ups in the world. They are acquired at ancient magic tech altars and imbue the Mysterious Sword with offensive abilities that can be toggled on or off and consume MP when used.
+Magic Powers are found as one-of-a-kind power ups in the world. They are acquired at ancient magic tech altars and imbue the Mysterious Sword with offensive abilities that can be toggled on or off and consume MP when used.
 
-**Fire Slash:** Imbues slash attack with a short range projectile flame spread that inflicts fire damage.
+- **Fire Slash:** Imbues slash attack with a short range projectile flame spread that inflicts fire damage.
 
 ### Abilities
 
 Abilities are found as one-of-a-kind power ups in the world. They are acquired at ancient magic tech altars but do not consume MP.
 
-**High Jump:** The first main powerup the player receives in the game, found in **Dungeon1** in the opening area and becomes the standard jump for the rest of the game. Allows the player to jump 3 tiles. 
+- **High Jump:** The first main powerup the player receives in the game, found in **Dungeon1** in the opening area and becomes the standard jump for the rest of the game. Allows the player to jump 3 tiles. 
 
-**Double Jump:** Is found later, not sure when yet but most likely after the tutorial. Gives player the ability to perform an additional jump in mid-air.
+- **Double Jump:** Is found later, not sure when yet but most likely after the tutorial. Gives player the ability to perform an additional jump in mid-air.
 
-**Destruct:** Imbues the Mysterious Sword with the power to break certain blocks.
+- **Destruct:** Imbues the Mysterious Sword with the power to break certain blocks. Most likely found post-tutorial.
 
-**Super-Destruct:** Imbues the Mysterious Sword with the power to break certain ancient magic tech blocks.
+- **Super-Destruct:** Imbues the Mysterious Sword with the power to break certain ancient magic tech blocks. Found post-tutorial.
 
 ### Key Items
 
