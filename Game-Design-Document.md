@@ -194,11 +194,23 @@ These are items that are stored up to a certain quantity and can be used at any 
 
 **Bow:** Will be available to purchase in towns / shops outside the opening tutorial area.
 
-### Magic and Abilities
+### Magic
+
+Magic powers are found as one-of-a-kind power ups in the world. They are acquired at ancient magic tech altars and imbue the Mysterious Sword with offensive abilities that can be toggled on or off and consume MP when used.
+
+**Fire Slash:** Imbues slash attack with a short range projectile flame spread that inflicts fire damage.
+
+### Abilities
+
+Abilities are found as one-of-a-kind power ups in the world. They are acquired at ancient magic tech altars but do not consume MP.
 
 **High Jump:** The first main powerup the player receives in the game, found in **Dungeon1** in the opening area and becomes the standard jump for the rest of the game. Allows the player to jump 3 tiles. 
 
 **Double Jump:** Is found later, not sure when yet but most likely after the tutorial. Gives player the ability to perform an additional jump in mid-air.
+
+**Destruct:** Imbues the Mysterious Sword with the power to break certain blocks.
+
+**Super-Destruct:** Imbues the Mysterious Sword with the power to break certain ancient magic tech blocks.
 
 ### Key Items
 
