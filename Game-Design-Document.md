@@ -152,33 +152,33 @@ These are items that are stored up to a certain quantity and can be used at any 
 
 **Foods**
 
-**Jerky:** Restores small-medium amount of HP, EN, MP (brown)
+- **Jerky:** Restores small-medium amount of HP, EN, MP (brown)
 
-**Dry Bread:** Restores small amount of HP, EN and MP (brown)
+- **Dry Bread:** Restores small amount of HP, EN and MP (brown)
 
-**Pickled Beets:** Restores medium amount of HP (red)
+- **Pickled Beets:** Restores medium amount of HP (red)
 
-**Pickles:** Restores medium amount of EN, small amount of MP (yellow-green)
+- **Pickles:** Restores medium amount of EN, small amount of MP (yellow-green)
 
-**Plum Preserves:** Restores medium amount of MP, small amount of HP (purple)
+- **Plum Preserves:** Restores medium amount of MP, small amount of HP (purple)
 
-**Green Olives:** Restores small-medium amount of EN, MP (green)
+- **Green Olives:** Restores small-medium amount of EN, MP (green)
 
 **Cures**
 
-**Antitoxin:** Cures *poisoned* status ailment
+- **Antitoxin:** Cures *poisoned* status ailment
 
-**Medicine:** Cures *sick* status ailment
+- **Medicine:** Cures *sick* status ailment
 
-**Bandage:** Cures *bleed* status ailment
+- **Bandage:** Cures *bleed* status ailment
 
-**Icebalm:** Cures *burn* status ailment
+- **Icebalm:** Cures *burn* status ailment
 
-**Mineral Water:** Cures *heatstroke* status ailment
+- **Mineral Water:** Cures *heatstroke* status ailment
 
-**Fire Water:** Cures *frostbite* status ailment
+- **Fire Water:** Cures *frostbite* status ailment
 
-**Snake Oil:** Cures all status ailments
+- **Snake Oil:** Cures all status ailments
 
 ### Weapons & Equipment
 
