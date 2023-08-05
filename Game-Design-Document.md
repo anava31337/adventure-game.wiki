@@ -150,6 +150,8 @@ These are one time use items that are dropped or found on the ground and provide
 
 These are items that are stored up to a certain quantity and can be used at any time from the inventory screen. They are non-perishable items usually purchased in shops, given as quest rewards or found in chests or when searching the overworld. Color coding applies to these items as well.
 
+**Foods**
+
 **Jerky:** Restores small-medium amount of HP, EN, MP (brown)
 
 **Dry Bread:** Restores small amount of HP, EN and MP (brown)
@@ -161,6 +163,8 @@ These are items that are stored up to a certain quantity and can be used at any 
 **Plum Preserves:** Restores medium amount of MP, small amount of HP (purple)
 
 **Green Olives:** Restores small-medium amount of EN, MP (green)
+
+**Cures**
 
 **Antitoxin:** Cures *poisoned* status ailment
 
