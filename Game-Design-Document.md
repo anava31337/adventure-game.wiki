@@ -168,12 +168,13 @@ These are items that are stored up to a certain quantity and can be used at any 
 
 **Bandage:** Cures *bleed* status ailment
 
+**Icebalm:** Cures *burn* status ailment
+
 **Mineral Water:** Cures *heatstroke* status ailment
 
 **Fire Water:** Cures *frostbite* status ailment
 
 **Snake Oil:** Cures all status ailments
-
 
 ### Weapons & Equipment
 
