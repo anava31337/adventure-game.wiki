@@ -128,7 +128,7 @@ There may also sometimes be a boss enemy on the map that can teleport the player
 
 - **Prairies:** Prairies are standard grassy green stages that may be hostile or semi-hostile, usually entered via a grassy node on the overworld map. Prairies usually aren't terribly dangerous at first but may be home to some lower level enemies and animals. Sometimes NPCs and Structures may even be found in prairie stages. They may also contain entrances to hidden caves, dungeons and other types of more dangerous stages.
 
-- **Lairs:** Lairs are one-shot stages that disappear upon completion. They may come in a few varieties such as bandit hideouts or monster nests. When the player presses the Action Button to search a lair map node they will instantly teleported into the stage with no confirmation prompt. Lairs are crawling with enemies and contain a boss or mini-boss.
+- **Lairs:** Lairs are one-shot stages that disappear upon completion. They may come in a few varieties such as bandit hideouts or monster nests. When the player presses the Action Button to search a lair map node they will be instantly teleported into the stage with no confirmation prompt. Lairs are crawling with enemies and contain a boss or mini-boss.
 
 - **Boss Stages:** Boss Stages are a unique type of small stage where the player will fight a mini-boss or boss. Usually found at the end of a Dungeon or Lair.
 
