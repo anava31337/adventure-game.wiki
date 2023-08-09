@@ -71,7 +71,7 @@ Progression will come in several forms, including:
 
 1. an EXP based leveling system where each enemy destroyed gives the player a fixed amount of EXP and the amount of EXP needed to level up increases with each level up. Upon each level up the player will be allowed to choose to upgrade one of four stats: HP, ATK, DEF, or EN.  
 
-- Upgrading HP adds to the total hit point value the character has
+- Upgrading HP adds to the maximum hit point value the character has
 - Upgrading ATK increases base attack stat across all weapons including projectiles and magic
 - Upgrading DEF increases base character defense stat
 - Upgrading EN increases Endurance and Stamina
