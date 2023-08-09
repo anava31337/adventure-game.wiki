@@ -132,7 +132,7 @@ There may also sometimes be a boss enemy on the map that can teleport the player
 
 - **Boss Stages:** Boss Stages are a unique type of small stage where the player will fight a mini-boss or boss. Usually found at the end of a Dungeon or Lair.
 
-- **Overworld Boss Stages:** An Overworld Boss Stage is a rare type of Boss Stage that appears as an mobile enemy sprite on the overworld map. Overworld Bosses will guard one map node and have a small range of sight and movement wherein they will give chase if the player enters said range but will give up quickly and return to their designated node if the player gets out of their range. They will instantly teleport the player into the Boss Stage UPON COLLISION with said sprite, which is why they may be avoided with some being easier to avoid than others. 
+- **Overworld Boss Stages:** An Overworld Boss Stage is a rare type of Boss Stage that appears as a mobile enemy sprite on the overworld map. Overworld Bosses will guard one map node and have a small range of sight and movement wherein they will give chase if the player enters said range but will give up quickly and return to their designated node if the player gets out of their range. They will instantly teleport the player into the Boss Stage UPON COLLISION with said sprite, which is why they may be avoided with some being easier to avoid than others. 
 
 
 ### The EN Meter, Endurance and Stamina
