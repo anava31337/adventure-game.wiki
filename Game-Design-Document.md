@@ -99,10 +99,10 @@ Progression will come in several forms, including:
 
 ### The Game Environment
 
-The game will have an overworld map that functions as a hub world to go between levels. The player will walk around on the map in a simple top-down 8-directional setup that won't require any real physics. There will be a number of interesting features visible on the map. The player will have the ability to press the Action Button to choose to interface with or 'Search' map nodes. More eye-catching and individualized land features might generally indicate larger or more intricate levels while simple repetitive features may indicate nothing at all. Interacting with different map nodes by pressing the Action Button while colliding with said node may trigger any of the following events:
+The game will have an overworld map that functions as a hub world to go between levels. The player will walk around on the map in a simple top-down 8-directional setup that won't require any real physics. There will be a number of interesting features visible on the map. The player will have the ability to press the Action Button to choose to interface with or 'Search' map nodes. More eye-catching and individualized land features might generally indicate larger or more intricate stages while simple repetitive features may indicate nothing at all. Interacting with different map nodes by pressing the Action Button while colliding with said node may trigger any of the following events:
 
 1. The player is prompted to enter a side-scrolling stage (dungeon, cave, town, etc.)
-2. The player is teleported into a combat side-scrolling level (enemy encounter)
+2. The player is teleported into a combat side-scrolling stage (enemy encounter)
 3. The player is shown a text prompt or NPC interaction right there on the map
 4. The player finds an item
 5. Nothing is found 
