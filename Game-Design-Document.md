@@ -71,10 +71,10 @@ Progression will come in several forms, including:
 
 1. an EXP based leveling system where each enemy destroyed gives the player a fixed amount of EXP and the amount of EXP needed to level up increases with each level up. Upon each level up the player will be allowed to choose to upgrade one of four stats: HP, ATK, DEF, or EN.  
 
-- Upgrading HP adds to the total hit point value the character has and increases the size of the red HP meter
+- Upgrading HP adds to the total hit point value the character has
 - Upgrading ATK increases base attack stat across all weapons including projectiles and magic
 - Upgrading DEF increases base character defense stat
-- Upgrading EN increases the size of yellow EN meter, thus increasing both short and long-term endurance
+- Upgrading EN increases Endurance and Stamina
 
 2. A weapon leveling system calculated separately from the character leveling system that multiplies the base attack stat of the sword and bow individually. For example, killing enemies with the sword will accumulate 'Sword EXP' and will eventually lead to a 'Sword Weapon Level Up' which will multiply damage done only with the sword, whereas killing enemies with the bow will accumulate 'Bow EXP' leading to a 'Bow Weapon Level Up' which will multiply damage done only by the bow. This will hopefully encourage the player to use both their sword and bow often. 
 
@@ -99,9 +99,9 @@ Progression will come in several forms, including:
 
 ### The Game Environment
 
-The game will have an overworld map that functions as a hub world to go between levels. The player will walk around on the map in a simple top-down 8-directional setup that won't require any real physics. There will be a number of interesting features visible on the map. The player will have the ability to press a button to choose to interface with or 'search' map nodes. More eye-catching and individualized land features might generally indicate larger or more intricate levels while simple repetitive features may indicate nothing at all. Interacting with different map nodes by pressing the 'search' button may trigger any of the following events:
+The game will have an overworld map that functions as a hub world to go between levels. The player will walk around on the map in a simple top-down 8-directional setup that won't require any real physics. There will be a number of interesting features visible on the map. The player will have the ability to press the Action Button to choose to interface with or 'Search' map nodes. More eye-catching and individualized land features might generally indicate larger or more intricate levels while simple repetitive features may indicate nothing at all. Interacting with different map nodes by pressing the Action Button while colliding with said node may trigger any of the following events:
 
-1. The player is prompted to enter a side-scrolling level (dungeon, cave, town, etc.)
+1. The player is prompted to enter a side-scrolling stage (dungeon, cave, town, etc.)
 2. The player is teleported into a combat side-scrolling level (enemy encounter)
 3. The player is shown a text prompt or NPC interaction right there on the map
 4. The player finds an item
@@ -109,6 +109,27 @@ The game will have an overworld map that functions as a hub world to go between 
 6. Perhaps a small sound (like a little 'tch tch') to indicate that a 'search' has taken place. 
 
 There may also sometimes be a boss enemy on the map that can teleport the player into a combat side-scrolling level upon collision. These enemies would be very specifically placed and mostly stationary unless approached at which point they may give chase but give up quickly if the player leaves their range, giving the player a fair shake at avoiding these battles. These enemies are NOT random pop-up battles, and there are NO pop-up enemies in this game except for those which are not random and are the result of an elective button press or which make sure to give the player fair chase.
+
+### Non-Hostile Side-Scrolling Stages
+
+- **Towns:** Towns are non-hostile stages found in the overworld. Towns may be made up of multiple map nodes and may be entered at different nodes which will cause the player to be spawned in different areas of town. For example searching the westernmost map node in Town 1 will spawn the player in Town 1 West (town1W), whereas searching the easternmost map node would spawn the player in Town 1 East (town1E), and likewise entering one of the middle nodes would put the player in Town 1 Central (town1C). Towns contain a variety of NPCs and structures. A structure may be entered by interacting with its door.
+
+- **Structures:** Structures include houses and other non-hostile buildings. They have a unique interior perspective differing from other stages and may have multiple rooms, basements and backyards. Some structures may even contain secret entrances to dungeons or caves.
+
+- **Campsites:** Campsites are stationed by church guards and are official military stops. They are small non-hostile areas found in almost all stage types or entered via an overworld node. Campsites contain tents where the player may sleep for free, which saves the game and restores the player's EN meter. Campsites may also have a shop with Foods and Cures and a taxi service that can be used as a form of fast travel to get between campsites (for a fee).
+
+### Hostile Side-Scrolling Stages
+
+- **Dungeons:** Dungeons are stages with an ancient architectural aesthetic and a mini-boss or boss at the end. They may contain riddles, puzzles, or labyrinth features and may also be home to numerous enemies. There will usually be some item, ability or power-up to be found inside of a dungeon.
+
+- **Caves:** Caves are stages with a natural cave or cavern aesthetic and a theme of darkness. The player will need a lantern to navigate caves and cave gameplay will be centered around utilizing the lantern to spot enemies, chasms and treasures. Caves may have multiple entrances and exits, sometimes connecting areas of the overworld map. Caves may be full of all manor of ancient treasures and some are deeply explorable.
+
+- **Forests:** Forests stages are entered by searching a forested node on the overworld map. They are wild, often dark, sometimes eerie stages populated by numerous animals and enemies. The trees may hide all sorts of resources and secrets.
+
+- **Prairies:** Prairies are standard grassy green stages that may be hostile or semi-hostile, usually entered via a grassy node on the overworld map. Prairies usually aren't terribly dangerous but may be home to some lower level enemies and animals. Sometimes NPCs may even be found in prairie stages. They may also contain entrances to hidden caves, dungeons and other types of more dangerous stages.
+
+- **Lairs:** Lairs are one-shot stages that disappear upon completion. They are crawling with enemies and usually have a boss or mini-boss.
+
 
 ### The EN Meter, Endurance and Stamina
 
