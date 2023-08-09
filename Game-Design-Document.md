@@ -116,7 +116,7 @@ There may also sometimes be a boss enemy on the map that can teleport the player
 
 - **Structures:** Structures include houses and other non-hostile buildings. They have a unique interior perspective differing from other stages and may have multiple rooms, basements and backyards. Some structures may even contain secret entrances to dungeons or caves.
 
-- **Campsites:** Campsites are stationed by church guards and are official military stops. They are small non-hostile areas found in almost all stage types or entered via an overworld node. Campsites contain tents where the player may sleep for free, which saves the game and restores the player's EN meter. Campsites may also have a shop with Foods and Cures and a taxi service that can be used as a form of fast travel to get between campsites (for a fee).
+- **Campsites:** Campsites are stationed by church guards and are official military stops. They are small non-hostile areas found within other larger stages or entered from the map via an overworld node. Campsites contain tents where the player may sleep for free, which saves the game and restores the player's EN meter. Campsites may also have a shop with Foods and Cures and a taxi service that can be used as a form of fast travel to get between campsites (for a fee).
 
 ### Hostile Side-Scrolling Stages
 
