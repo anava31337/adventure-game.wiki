@@ -99,10 +99,10 @@ Progression will come in several forms, including:
 
 ### The Overworld Map
 
-The game will have an overworld map that functions as a hub world to go between levels. The player will walk around on the map in a simple top-down 8-directional setup that won't require any real physics. There will be a number of interesting features visible on the map. The player will have the ability to press the Action Button to choose to interface with or 'Search' map nodes. More eye-catching and individualized land features might generally indicate larger or more intricate stages while simple repetitive features may indicate nothing at all. Interacting with different map nodes by pressing the Action Button while colliding with said node may trigger any of the following events:
+The game will have an overworld map that functions as a hub world to go between side-scrolling stages. The player will walk around on the map in a simple top-down 8-directional setup that won't require any real physics. There will be a number of interesting features visible on the map. The player will have the ability to press the Action Button to choose to interface with or 'Search' map nodes. More eye-catching and individualized land features might generally indicate larger or more intricate stages while simple repetitive features may indicate nothing at all. Interacting with different map nodes by pressing the Action Button while colliding with said node may trigger any of the following events:
 
 1. The player is prompted to enter a side-scrolling stage (dungeon, cave, town, etc.)
-2. The player is teleported into a combat side-scrolling stage (enemy encounter)
+2. The player is teleported into a combat side-scrolling stage (lairs)
 3. The player is shown a text prompt or NPC interaction right there on the map
 4. The player finds an item
 5. Nothing is found 
@@ -122,13 +122,17 @@ There may also sometimes be a boss enemy on the map that can teleport the player
 
 - **Dungeons:** Dungeons are stages with an ancient architectural aesthetic and a mini-boss or boss at the end. They may contain riddles, puzzles, or labyrinth features and may also be home to numerous enemies. There will usually be some item, ability or power-up to be found inside of a dungeon.
 
-- **Caves:** Caves are stages with a natural cave or cavern aesthetic and a theme of darkness. The player will need a lantern to navigate caves and cave gameplay will be centered around utilizing the lantern to spot enemies, chasms and treasures. Caves may have multiple entrances and exits, sometimes connecting areas of the overworld map. Caves may be full of all manor of ancient treasures and some are deeply explorable.
+- **Caves:** Caves are stages with a natural cave or cavern aesthetic and a theme of darkness. The player will need a lantern to navigate caves and cave gameplay will be centered around utilizing the lantern to spot escape routes, enemies, chasms and treasures. Caves may have multiple entrances and exits, sometimes interconnecting areas of the overworld map. Some caves are deeply explorable and may be full of ancient treasures.
 
-- **Forests:** Forests stages are entered by searching a forested node on the overworld map. They are wild, often dark, sometimes eerie stages populated by numerous animals and enemies. The trees may hide all sorts of resources and secrets.
+- **Forests:** Forest stages are entered by searching a forested node on the overworld map. They are wild, often dark, sometimes eerie stages populated by numerous animals and enemies. The trees may hide all sorts of resources and secrets.
 
-- **Prairies:** Prairies are standard grassy green stages that may be hostile or semi-hostile, usually entered via a grassy node on the overworld map. Prairies usually aren't terribly dangerous but may be home to some lower level enemies and animals. Sometimes NPCs may even be found in prairie stages. They may also contain entrances to hidden caves, dungeons and other types of more dangerous stages.
+- **Prairies:** Prairies are standard grassy green stages that may be hostile or semi-hostile, usually entered via a grassy node on the overworld map. Prairies usually aren't terribly dangerous at first but may be home to some lower level enemies and animals. Sometimes NPCs and Structures may even be found in prairie stages. They may also contain entrances to hidden caves, dungeons and other types of more dangerous stages.
 
-- **Lairs:** Lairs are one-shot stages that disappear upon completion. They are crawling with enemies and usually have a boss or mini-boss.
+- **Lairs:** Lairs are one-shot stages that disappear upon completion. They may come in a few varieties such as bandit hideouts or monster nests. When the player presses the Action Button to search a lair map node they will instantly teleported into the stage with no confirmation prompt. Lairs are crawling with enemies and contain a boss or mini-boss.
+
+- **Boss Stages:** Boss Stages are a unique type of small stage where the player will fight a mini-boss or boss. Usually found at the end of a Dungeon or Lair.
+
+- **Overworld Boss Stages:** An Overworld Boss Stage is a rare type of Boss Stage that appears as an mobile enemy sprite on the overworld map. Overworld Bosses will guard one map node and have a small range of sight and movement wherein they will give chase if the player enters said range but will give up quickly and return to their designated node if the player gets out of their range. They will instantly teleport the player into the Boss Stage UPON COLLISION with said sprite, which is why they may be avoided with some being easier to avoid than others. 
 
 
 ### The EN Meter, Endurance and Stamina
