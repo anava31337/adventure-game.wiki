@@ -122,11 +122,11 @@ There may also sometimes be a boss enemy on the map that can teleport the player
 
 - **Dungeons:** Dungeons are stages with an ancient architectural aesthetic and a mini-boss or boss at the end. They may contain riddles, puzzles, or labyrinth features and may also be home to numerous enemies. There will usually be some item, ability or power-up to be found inside of a dungeon.
 
-- **Caves:** Caves are stages with a natural cave or cavern aesthetic and a theme of darkness. The player will need a lantern to navigate caves and cave gameplay will be centered around utilizing the lantern to spot escape routes, enemies, chasms and treasures. Caves may have multiple entrances and exits, sometimes interconnecting areas of the overworld map. Some caves are deeply explorable and may be full of ancient treasures.
+- **Caves:** Caves are stages with a theme of darkness. The player will need a lantern to navigate caves, with cave stages being centered around utilizing the lantern to spot escape routes, enemies, chasms and treasures. Caves may have multiple entrances and exits, sometimes interconnecting areas of the overworld map. Some caves are deeply explorable and may be full of ancient treasures or even secret dungeon entrances.
 
-- **Forests:** Forest stages are entered by searching a forested node on the overworld map. They are wild, often dark, sometimes eerie stages populated by numerous animals and enemies. The trees may hide all sorts of resources and secrets.
+- **Forests:** When searching certain forested nodes on the overworld map, the player may be prompted to enter a forest level. They are wild, sometimes dark stages populated by numerous animals and enemies. Some forest stages may be eerie and spooky while others are pretty and whimsical. The trees may hide all sorts of resources and secrets.
 
-- **Prairies:** Prairies are standard grassy green stages that may be hostile or semi-hostile, usually entered via a grassy node on the overworld map. Prairies usually aren't terribly dangerous at first but may be home to some lower level enemies and animals. Sometimes NPCs and Structures may even be found in prairie stages. They may also contain entrances to hidden caves, dungeons and other types of more dangerous stages.
+- **Prairies:** Prairies are standard grassy green stages that may be hostile or semi-hostile. They usually contain a variety of low to mid level enemies. Sometimes NPCs and Structures may be found in prairie stages. They may also contain entrances to hidden caves, dungeons and other types of more dangerous stages.
 
 - **Lairs:** Lairs are one-shot stages that disappear upon completion. They may come in a few varieties such as bandit hideouts or monster nests. When the player presses the Action Button to search a lair map node they will be instantly teleported into the stage with no confirmation prompt. Lairs are crawling with enemies and contain a boss or mini-boss.
 
