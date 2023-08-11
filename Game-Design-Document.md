@@ -197,13 +197,17 @@ These are items that are stored up to a certain quantity and can be used at any 
 
 - **Dry Bread:** Restores small amount of HP, EN and MP (brown)
 
-- **Pickled Beets:** Restores medium amount of HP (red)
+- **Pickled Beets:** Restores HP (red)
 
-- **Pickles:** Restores medium amount of EN, small amount of MP (yellow-green)
+- **Plum Preserves:** Restores MP, HP (purple)
 
-- **Plum Preserves:** Restores medium amount of MP, small amount of HP (purple)
+- **Blueberry Jam:** Restores MP (blue)
 
-- **Green Olives:** Restores small-medium amount of EN, MP (green)
+- **Pickles:** Restores EN, MP (green)
+
+- **Golden Honey:** Restores EN (yellow)
+
+- **Pumpkin Marmalade:** Restores HP, EN (orange)
 
 **Cures**
 
