@@ -209,11 +209,11 @@ These are items that are stored up to a certain quantity and can be used at any 
 
 **Cures**
 
+- **Bandage:** Cures *bleed* status ailment
+
 - **Antitoxin:** Cures *poisoned* status ailment
 
 - **Medicine:** Cures *sick* status ailment
-
-- **Bandage:** Cures *bleed* status ailment
 
 - **Icebalm:** Cures *burn* status ailment
 
