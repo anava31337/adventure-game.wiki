@@ -193,9 +193,7 @@ These are items that are stored up to a certain quantity and can be used at any 
 
 **Foods**
 
-- **Jerky:** Restores small-medium amount of HP, EN, MP (brown)
-
-- **Dry Bread:** Restores small amount of HP, EN and MP (brown)
+- **Jerky:** Restores HP, EN, MP (brown)
 
 - **Pickled Beets:** Restores HP (red)
 
