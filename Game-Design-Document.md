@@ -290,12 +290,13 @@ The game will have a very basic character creator when the player starts a new g
 
 ## Options Menu
 
-### Accessibility Options
-
 It would be ideal if the game has a decent variety of accessibility options to make it as playable as possible for as many players as possible. 
+
+### Graphics Options
 
 - **Color Blindness Mode:** Since the game relies on color-coded items so heavily I'd like to look into having this be an option to provide the best experience possible to people with color blindness.
 - **Scalable HUD:** HUD and dialogue boxes should possibly be scalable to some degree for readability.
+- **Customizable HUD:** May allow the player to choose the color of their text and menu boxes.
 
 ### Control Options
 
@@ -303,8 +304,6 @@ It would be ideal if the game has a decent variety of accessibility options to m
 - **Classic Controls:** A possible control scheme option set up to play more like an old NES game.
 - **Default Keyboard Mouse Controls:** Default control scheme if the player is playing with a keyboard/mouse setup.
 - **Custom Controls:** Allows the player to map their own custom control scheme with keyboard/mouse or controller setup.
-
-
 
 
 # Music/Sound
