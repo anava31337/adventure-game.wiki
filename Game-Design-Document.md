@@ -97,22 +97,6 @@ Progression will come in several forms, including:
 
 ## Game Mechanics
 
-### The Overworld Map
-
-The game will have an overworld map that functions as a hub world to go between side-scrolling stages. The player will walk around on the map in a simple top-down 8-directional setup that won't require any real physics. There will be a number of interesting features visible on the map. The player will have the ability to press the Action Button to choose to interface with or 'Search' map nodes. More eye-catching and individualized land features might generally indicate larger or more intricate stages while simple repetitive features may indicate nothing at all. Interacting with different map nodes by pressing the Action Button while colliding with said node may trigger any of the following events:
-
-1. The player is prompted to enter a side-scrolling stage (dungeon, cave, town, etc.)
-2. The player is teleported into a combat side-scrolling stage (lairs)
-3. The player is shown a text prompt or NPC interaction right there on the map
-4. The player finds an item
-5. Nothing is found 
-6. Perhaps a small sound (like a little 'tch tch') to indicate that a 'search' has taken place. 
-
-There may also sometimes be a boss enemy on the map that can teleport the player into a combat side-scrolling level upon collision. These enemies would be very specifically placed and mostly stationary unless approached at which point they may give chase but give up quickly if the player leaves their range, giving the player a fair shake at avoiding these battles. These enemies are NOT random pop-up battles, and there are NO pop-up enemies in this game except for those which are not random and are the result of an elective button press or which make sure to give the player fair chase.
-
-
-
-
 ### The EN Meter, Endurance and Stamina
 
 I want to simulate the idea of the hardship of travel while the player traverses the overworld. The EN meter will be a yellow meter that drops very gradually as the player walks around the overworld. While in the overworld the EN meter represents the long term endurance (henceforth referred to as *Endurance*) of the player character. If the player isn't moving then time 'stands still' and the Endurance meter doesn't drop, but for every unit of distance the player travels, a respective amount of Endurance is lost. When the player enters a side-scrolling level, the EN meter effectively becomes a much snappier, lighter yellow meter which represents short term combat stamina (henceforth referred to as *Stamina*). The Stamina meter drops and recovers quickly when the player performs attacks. The higher Endurance the player has when they search an overworld map node, the more Stamina they will have upon entering that stage. As the EN meter is restored by consumables or permanently upgraded by level-ups, both Endurance and Stamina are extended respectively as they are both represented by the EN meter. If the Stamina meter hits the bottom of the EN meter the player will become fatigued, lengthening attack recovery time and forcing the player to wait for the EN meter to recharge fully before returning to normal. The Stamina meter will turn a dull color while it is recharging and is 'fully recharged' when it reaches the top of the EN bar, turning fully light yellow again. A yellow, green or orange item must be consumed or the player must rest at an inn or campsite to restore the EN meter to its maximum, thus restoring both Endurance and Stamina (EN) to maximum.
@@ -287,6 +271,19 @@ It would be ideal if the game has a decent variety of accessibility options to m
 - **Classic Controls:** A possible control scheme option set up to play more like an old NES game.
 - **Default Keyboard Mouse Controls:** Default control scheme if the player is playing with a keyboard/mouse setup.
 - **Custom Controls:** Allows the player to map their own custom control scheme with keyboard/mouse or controller setup.
+
+## The Overworld Map
+
+The game will have an overworld map that functions as a hub world to go between side-scrolling stages. The player will walk around on the map in a simple top-down 8-directional setup that won't require any real physics. There will be a number of interesting features visible on the map. The player will have the ability to press the Action Button to choose to interface with or 'Search' map nodes. More eye-catching and individualized land features might generally indicate larger or more intricate stages while simple repetitive features may indicate nothing at all. Interacting with different map nodes by pressing the Action Button while colliding with said node may trigger any of the following events:
+
+1. The player is prompted to enter a side-scrolling stage (dungeon, cave, town, etc.)
+2. The player is teleported into a combat side-scrolling stage (lairs)
+3. The player is shown a text prompt or NPC interaction right there on the map
+4. The player finds an item
+5. Nothing is found 
+6. Perhaps a small sound (like a little 'tch tch') to indicate that a 'search' has taken place. 
+
+There may also sometimes be a boss enemy on the map that can teleport the player into a combat side-scrolling level upon collision. These enemies would be very specifically placed and mostly stationary unless approached at which point they may give chase but give up quickly if the player leaves their range, giving the player a fair shake at avoiding these battles. These enemies are NOT random pop-up battles, and there are NO pop-up enemies in this game except for those which are not random and are the result of an elective button press or which make sure to give the player fair chase.
 
 ## Side Scrolling Stages
 
