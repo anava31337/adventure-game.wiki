@@ -288,12 +288,23 @@ The game will have a very basic character creator when the player starts a new g
 - **Skin Color:** The player may choose from wide pallet of skin colors. This will change the player character's appearance in-game but will not have any physical affect beyond that. Otherwise strictly for immersion and cultivating the feeling that the player can put themselves into the journey.
 - **Dominant Hand:** The player may choose whether the character is left handed or right handed. This will have the affect of mirroring the player sprite and mechanics in gameplay. This change will also show up in the inventory affecting the sword, whip, shield and lamp.
 
-## Accessibility Options
+## Options Menu
+
+### Accessibility Options
 
 It would be ideal if the game has a decent variety of accessibility options to make it as playable as possible for as many players as possible. 
 
 - **Color Blindness Mode:** Since the game relies on color-coded items so heavily I'd like to look into having this be an option to provide the best experience possible to people with color blindness.
-- **HUD Options:** 
+- **Scalable HUD:** HUD and dialogue boxes should possibly be scalable to some degree for readability.
+
+### Control Options
+
+- **Default Controls:** The default control scheme if the player is playing with a controller.
+- **Classic Controls:** A possible control scheme option set up to play more like an old NES game.
+- **Default Keyboard Mouse Controls:** Default control scheme if the player is playing with a keyboard/mouse setup.
+- **Custom Controls:** Allows the player to map their own custom control scheme with keyboard/mouse or controller setup.
+
+
 
 
 # Music/Sound
