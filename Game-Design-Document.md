@@ -185,9 +185,9 @@ These are items that are stored up to a certain quantity and can be used at any 
 
 - **Snake Oil:** Cures all status ailments
 
-- **Armstrong Tonic:** Raises *attack* stat 
+- **Armstrong Tonic:** Temporarily raises *attack* stat 
 
-- **Ironflesh Tincture:** Raises *defense* stat 
+- **Ironflesh Tincture:** Temporarily raises *defense* stat 
 
 ### Weapons & Equipment
 
