@@ -110,29 +110,7 @@ The game will have an overworld map that functions as a hub world to go between 
 
 There may also sometimes be a boss enemy on the map that can teleport the player into a combat side-scrolling level upon collision. These enemies would be very specifically placed and mostly stationary unless approached at which point they may give chase but give up quickly if the player leaves their range, giving the player a fair shake at avoiding these battles. These enemies are NOT random pop-up battles, and there are NO pop-up enemies in this game except for those which are not random and are the result of an elective button press or which make sure to give the player fair chase.
 
-### Friendly Side-Scrolling Stages
 
-- **Towns:** Towns are friendly stages found in the overworld. Towns may be made up of multiple map nodes and may be entered at different nodes which will cause the player to be spawned in different areas of town. For example searching the westernmost map node in Town 1 will spawn the player in Town 1 West (town1W), whereas searching the easternmost map node would spawn the player in Town 1 East (town1E), and likewise entering one of the middle nodes would put the player in Town 1 Central (town1C). Towns contain a variety of NPCs and structures. A structure may be entered by interacting with its door.
-
-- **Structures:** Structures include houses and other friendly buildings. They have a unique interior perspective differing from other stages and may have multiple rooms, basements and backyards. Some structures may even contain secret entrances to dungeons or caves.
-
-- **Campsites:** Campsites are stationed by church guards and are official military stops. They are small friendly areas found within larger hostile stages or sometimes entered from the map via an overworld Campsite node. Campsites contain tents where the player may sleep for free, which saves the game and restores the player's EN meter. Campsites may also have a shop with Foods and Cures and a taxi service that can be used as a form of fast travel to get between campsites (for a fee).
-
-### Hostile Side-Scrolling Stages
-
-- **Dungeons:** Dungeons are stages with an ancient architectural aesthetic and a mini-boss or boss at the end. They may contain riddles, puzzles, or labyrinth features and may also be home to numerous enemies. There will usually be some item, ability or power-up to be found inside of a dungeon.
-
-- **Caves:** Caves are stages with a theme of darkness. The player will need a lantern to navigate caves, with cave stages being centered around utilizing the lantern to spot escape routes, enemies, chasms and treasures. Caves may have multiple entrances and exits, sometimes interconnecting areas of the overworld map. Some caves are deeply explorable and may be full of ancient treasures or even secret dungeon entrances.
-
-- **Forests:** When searching certain forested nodes on the overworld map, the player may be prompted to enter a forest level. They are wild, sometimes dark stages populated by numerous animals and enemies. Some forest stages may be eerie and spooky while others are pretty and whimsical. The trees may hide all sorts of resources and secrets.
-
-- **Prairies:** Prairies are standard grassy green stages that may be hostile or semi-hostile. They usually contain a variety of low to mid level enemies. Sometimes NPCs and Structures may be found in prairie stages. They may also contain entrances to hidden caves, dungeons and other types of more dangerous stages.
-
-- **Lairs:** Lairs are one-shot stages that disappear upon completion. They may come in a few varieties such as bandit hideouts or monster nests. When the player presses the Action Button to search a lair map node they will be instantly teleported into the stage with no confirmation prompt. Lairs are crawling with enemies and contain a boss or mini-boss.
-
-- **Boss Stages:** Boss Stages are a unique type of small stage where the player will fight a mini-boss or boss. Usually found at the end of a Dungeon or Lair.
-
-- **Overworld Boss Stages:** An Overworld Boss Stage is a rare type of Boss Stage that appears as a mobile enemy sprite on the overworld map. Overworld Bosses will guard one map node and have a small range of sight and movement wherein they will give chase if the player enters said range but will give up quickly and return to their designated node if the player gets out of their range. They will instantly teleport the player into the Boss Stage UPON COLLISION with said sprite, which is why they may be avoided with some being easier to avoid than others. 
 
 
 ### The EN Meter, Endurance and Stamina
@@ -309,6 +287,30 @@ It would be ideal if the game has a decent variety of accessibility options to m
 - **Classic Controls:** A possible control scheme option set up to play more like an old NES game.
 - **Default Keyboard Mouse Controls:** Default control scheme if the player is playing with a keyboard/mouse setup.
 - **Custom Controls:** Allows the player to map their own custom control scheme with keyboard/mouse or controller setup.
+
+### Friendly Side-Scrolling Stages
+
+- **Towns:** Towns are friendly stages found in the overworld. Towns may be made up of multiple map nodes and may be entered at different nodes which will cause the player to be spawned in different areas of town. For example searching the westernmost map node in Town 1 will spawn the player in Town 1 West (town1W), whereas searching the easternmost map node would spawn the player in Town 1 East (town1E), and likewise entering one of the middle nodes would put the player in Town 1 Central (town1C). Towns contain a variety of NPCs and structures. A structure may be entered by interacting with its door.
+
+- **Structures:** Structures include houses and other friendly buildings. They have a unique interior perspective differing from other stages and may have multiple rooms, basements and backyards. Some structures may even contain secret entrances to dungeons or caves.
+
+- **Campsites:** Campsites are stationed by church guards and are official military stops. They are small friendly areas found within larger hostile stages or sometimes entered from the map via an overworld Campsite node. Campsites contain tents where the player may sleep for free, which saves the game and restores the player's EN meter. Campsites may also have a shop with Foods and Cures and a taxi service that can be used as a form of fast travel to get between campsites (for a fee).
+
+### Hostile Side-Scrolling Stages
+
+- **Dungeons:** Dungeons are stages with an ancient architectural aesthetic and a mini-boss or boss at the end. They may contain riddles, puzzles, or labyrinth features and may also be home to numerous enemies. There will usually be some item, ability or power-up to be found inside of a dungeon.
+
+- **Caves:** Caves are stages with a theme of darkness. The player will need a lantern to navigate caves, with cave stages being centered around utilizing the lantern to spot escape routes, enemies, chasms and treasures. Caves may have multiple entrances and exits, sometimes interconnecting areas of the overworld map. Some caves are deeply explorable and may be full of ancient treasures or even secret dungeon entrances.
+
+- **Forests:** When searching certain forested nodes on the overworld map, the player may be prompted to enter a forest level. They are wild, sometimes dark stages populated by numerous animals and enemies. Some forest stages may be eerie and spooky while others are pretty and whimsical. The trees may hide all sorts of resources and secrets.
+
+- **Prairies:** Prairies are standard grassy green stages that may be hostile or semi-hostile. They usually contain a variety of low to mid level enemies. Sometimes NPCs and Structures may be found in prairie stages. They may also contain entrances to hidden caves, dungeons and other types of more dangerous stages.
+
+- **Lairs:** Lairs are one-shot stages that disappear upon completion. They may come in a few varieties such as bandit hideouts or monster nests. When the player presses the Action Button to search a lair map node they will be instantly teleported into the stage with no confirmation prompt. Lairs are crawling with enemies and contain a boss or mini-boss.
+
+- **Boss Stages:** Boss Stages are a unique type of small stage where the player will fight a mini-boss or boss. Usually found at the end of a Dungeon or Lair.
+
+- **Overworld Boss Stages:** An Overworld Boss Stage is a rare type of Boss Stage that appears as a mobile enemy sprite on the overworld map. Overworld Bosses will guard one map node and have a small range of sight and movement wherein they will give chase if the player enters said range but will give up quickly and return to their designated node if the player gets out of their range. They will instantly teleport the player into the Boss Stage UPON COLLISION with said sprite, which is why they may be avoided with some being easier to avoid than others. 
 
 
 # Music/Sound
