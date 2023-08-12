@@ -290,7 +290,7 @@ The game will have a very basic character creator when the player starts a new g
 
 ## Options Menu
 
-It would be ideal if the game has a decent variety of accessibility options to make it as playable as possible for as many players as possible. 
+It would be ideal if the game has a decent variety of accessibility options to make it as playable as possible for as many players as possible. It isn't necessary that these things make it into the demo.
 
 ### Graphics Options
 
