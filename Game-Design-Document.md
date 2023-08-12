@@ -278,6 +278,18 @@ This trading card system will provide a lot of semi-generalized collectables tha
 - Phaedragoon (Pink magic type Dragoon Spirit)
 
  # Game Elements
+
+## Character Creator
+
+The game will have a very basic character creator when the player starts a new game. It will be a limited creator that gives the player a few simple aesthetic decisions that have no real physical impact on gameplay but are intended to give the player just a little bit of customization to enhance immersion and relatability. 
+
+- **Name:** The player must give a name of their choosing to the player character.
+- **Gender:** The player may choose a gender for the character. This does not affect the player sprite or gameplay in any way as the character is always fully armored and NPCs always address the player as a soldier so gendered language could reasonably never be used to refer to the player character. This is strictly for the player's own psychological satisfaction, immersion, etc. and only appears as a small male or female symbol in the status screen.
+- **Skin Color:** The player may choose from wide pallet of skin colors. This will change the player character's appearance in-game but will not have any physical affect beyond that. Otherwise strictly for immersion and cultivating the feeling that the player can put themselves into the journey.
+- **Dominant Hand:** The player may choose whether the character is left handed or right handed. This will have the affect of mirroring the player sprite and mechanics in gameplay. This change will also show up in the inventory affecting the sword, whip, shield and lamp.
+
+
+
 # Music/Sound
 # Technical Description
 Initially, the game will release as a digital PC/Mac standalone version available through common retailers such as Steam, GOG, etc.,.
