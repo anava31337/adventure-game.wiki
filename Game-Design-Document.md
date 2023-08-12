@@ -169,13 +169,13 @@ These are items that are stored up to a certain quantity and can be used at any 
 
 - **Pumpkin Marmalade:** Restores HP, EN (orange)
 
-**Cures**
+**Meds**
 
 - **Bandage:** Cures *bleed* status ailment
 
 - **Antitoxin:** Cures *poisoned* status ailment
 
-- **Medicine:** Cures *sick* status ailment
+- **Elixir:** Cures *sick* status ailment
 
 - **Icebalm:** Cures *burn* status ailment
 
