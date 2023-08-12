@@ -288,6 +288,8 @@ It would be ideal if the game has a decent variety of accessibility options to m
 - **Default Keyboard Mouse Controls:** Default control scheme if the player is playing with a keyboard/mouse setup.
 - **Custom Controls:** Allows the player to map their own custom control scheme with keyboard/mouse or controller setup.
 
+## Side Scrolling Stages
+
 ### Friendly Side-Scrolling Stages
 
 - **Towns:** Towns are friendly stages found in the overworld. Towns may be made up of multiple map nodes and may be entered at different nodes which will cause the player to be spawned in different areas of town. For example searching the westernmost map node in Town 1 will spawn the player in Town 1 West (town1W), whereas searching the easternmost map node would spawn the player in Town 1 East (town1E), and likewise entering one of the middle nodes would put the player in Town 1 Central (town1C). Towns contain a variety of NPCs and structures. A structure may be entered by interacting with its door.
