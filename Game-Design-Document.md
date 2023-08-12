@@ -185,6 +185,10 @@ These are items that are stored up to a certain quantity and can be used at any 
 
 - **Snake Oil:** Cures all status ailments
 
+- **Armstrong Tonic:** Raises *attack* stat 
+
+- **Ironflesh Tincture:** Raises *defense* stat 
+
 ### Weapons & Equipment
 
 - **Deputy Sword:** The initial sword the player begins the game with. Equips to dominant hand. Standard issue sword used by guards working under the Sheriffs. Ordinary sword with no special powers or abilities, deals baseline damage.
