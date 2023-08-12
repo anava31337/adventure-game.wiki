@@ -187,17 +187,17 @@ These are items that are stored up to a certain quantity and can be used at any 
 
 ### Weapons & Equipment
 
-- **Deputy Sword:** The initial sword the player begins the game with. Equips to right hand. Standard issue sword used by guards working under the Sheriffs. Ordinary sword with no special powers or abilities, deals baseline damage.
+- **Deputy Sword:** The initial sword the player begins the game with. Equips to dominant hand. Standard issue sword used by guards working under the Sheriffs. Ordinary sword with no special powers or abilities, deals baseline damage.
 
-- **Deputy Shield:** Initial shield the player begins the game with. Equips to left hand. Can be upgraded, provides base defense points and blocks low level enemy collisions if raised in front of player character.
+- **Deputy Shield:** Initial shield the player begins the game with. Equips to non-dominant hand. Can be upgraded, provides base defense points and blocks low level enemy collisions if raised in front of player character.
 
-- **Lantern:** Casts an aura of light around player in a dark area. Can be raised in the same manner as the shield to project a long, narrow beam of light out in front of player. Equips to left hand so it may be used instead of shield, sacrificing defense for light. May be purchased in Town1, will be needed to navigate dark caves safely.
+- **Lantern:** Casts an aura of light around player in a dark area. Can be raised in the same manner as the shield to project a long, narrow beam of light out in front of player. Equips to non-dominant hand so it may be used instead of shield, sacrificing defense for light. May be purchased in Town1, will be needed to navigate dark caves safely.
 
 - **Mysterious Sword:** Is found in Dungeon2 in the opening area. Can have upgrades and magical abilities added to it. Replaces the Deputy Sword, deals slightly higher base damage and has upgradeable attack power. Is actually an ancient multi tool device.
 
-- **Whip:** Will be available to purchase in towns / shops outside the opening tutorial area. Does damage to enemies, may stun some enemies, and can be used to swing across gaps and chasms.
+- **Whip:** Will be available to purchase in towns / shops outside the opening tutorial area. Equips to dominant hand. Does damage to enemies, may stun some enemies, and can be used to swing across gaps and chasms.
 
-- **Bow:** Will be available to purchase in towns / shops outside the opening tutorial area.
+- **Bow:** Will be available to purchase in towns / shops outside the opening tutorial area. Requires both hands.
 
 ### Magic Powers
 
