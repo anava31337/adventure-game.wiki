@@ -296,7 +296,12 @@ It would be ideal if the game has a decent variety of accessibility options to m
 
 - **Color Blindness Mode:** Since the game relies on color-coded items so heavily I'd like to look into having this be an option to provide the best experience possible to people with color blindness.
 - **Scalable HUD:** HUD and dialogue boxes should possibly be scalable to some degree for readability.
-- **Customizable HUD:** May allow the player to choose the color of their text and menu boxes.
+- **Custom HUD:** May allow the player to choose the color of their text and menu boxes.
+
+### Audio Options
+
+- **Music Volume:** Standard slider allowing player to turn music up and down.
+- **SFX Volume:** Standard slider allowing player to turn sound effects up and down.
 
 ### Control Options
 
