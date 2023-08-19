@@ -51,11 +51,11 @@ Once the player works their way through the dark cavern it will open up into a s
 
 ## Theme
 
-## Gameplay
+# Gameplay
 
-### Objectives
+## Objectives
 
-**Side Quests**
+### Side Quests
 
 - **Side Quest 1:** Involves Farmer 1 and takes place in the opening demo area in a farm stage somewhere near Town 1. When the player speaks to Farmer 1, they will be told that while tending to the crops he was attacked by some kind of monster he'd never seen before and was injured, disabling him from working on the farm. He will ask the player for a bandage for his wounds which can be easily bought in Town 1 or found nearby. When the player gives him the bandage, Farmer 1 will thank them and then proceed to tell them that the crops have been unhealthy and the fields have been dry and there hasn't been enough for his livestock to eat and if it keeps going this way he's worried his harvest will be poor and his family and and other villagers relying on his harvest could go hungry. The player will enter the fields through a gate at the far right side of the farm stage. There will be a number of landlice running amok in the fields. Some of them are small, quick and aggressive and others are fully pregnant and draining the soil of nutrients. The player must destroy all the landlice in the stage and then return to speak to Farmer 1. He will comment on how this may be an ongoing problem that is getting worse as of recently, warning the player that others have claimed to experience similar troubles and while he was skeptical at first he's now a believer. He will then thank the player for their help and give them some sort of reward (haven't decided exactly what yet). When the player returns to Farm 1, Farmer 1 will be back out in the fields working and may have an additional interaction available for the player.
 
