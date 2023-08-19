@@ -69,25 +69,19 @@ Once the player works their way through the dark cavern it will open up into a s
 
 - **Trading Card Story Quest:** Canonically, *Spirits of Ylgwyl* is considered offensive heretical material by the Church of Galungawa and has been recently publicly banned. The trading cards were created by an NPC named Trading Card Guy who has gone into hiding as he has been labeled a heretic and is wanted by the church. Because of the church’s condemnation of *Spirits of Ylgwyl* there is a bit of a Satanic Panic surrounding the cards with many NPCs seeing them as a bad thing. Nevertheless, many NPCs still collect them, trade them and may buy or sell them. If the player completes certain quests and defeats certain bosses they may be able to ‘reform’ the church and get the cards unbanned and lift the bounty on Trading Card Guy which may unlock a number of rare cards and may reveal Trading Card Guy's full story, unlocking a final super rare card. It might also be possible for the player to arrest Trading Card Guy and turn him into the church and collect the bounty themselves but that would shut off access to the final rare card and any other rewards or quests that may come from Trading Card Guy.
 
-### Game Progression
+### Main Quest
 
-Progression will come in several forms, including: 
+The game opens with the Player character starting his/her first day of work as the new Deputy of Town1. They will meet their new boss, the Sheriff of Town1, who will give them a brief 'training session' to explain controls, make them feel like it's their first day on the job and give them a general sense of their objective which is to patrol their jurisdiction looking for anything out of place and helping citizens in need, then they'll be set loose into the initial tutorial sector of the map where there will be a few points of interest within the region to go to such as an old ruined temple, a rocky area with a cave, some forests and a farm or two. They are now free to explore any of these areas including Town1 but will be told it's not within their jurisdiction if they attempt to leave the County (tutorial area) at this point.
 
-1. an EXP based leveling system where each enemy destroyed gives the player a fixed amount of EXP and the amount of EXP needed to level up increases with each level up. Upon each level up the player will be allowed to choose to upgrade one of four stats: HP, ATK, DEF, or EN.  
+There will be a number of townsfolk to talk to and a number of things that may be observed that will indicate to the player that things have been amiss lately. Problems such as people having trouble with monsters on their farms, seeing or hearing strange things in woods, a villager that has gone missing and was last seen in a frantic state heading into a cave and strange noises coming from within the ruined temple. Doing these quests will introduce the basic low level monsters and threats that the player will be facing throughout the game and will also help set up the story.
 
-- Upgrading HP adds to the maximum hit point value the character has
-- Upgrading ATK increases base attack stat across all weapons including projectiles and magic
-- Upgrading DEF increases base character defense stat
-- Upgrading EN increases Endurance and Stamina
+Going to the ruined temple will reveal some Deputy guards that tell the player they're not permitted to set foot in the temple and they have to get written authorization from the region's Judgelord to be allowed to enter. **Judgelord1** [don't have any ideas for name or characterization yet] will be found in Town1 in a church or civic building. The Player gets an audience with Judgelord1 and is laughed at and harshly denied access to the old temple on their first day of work (as very few people are allowed access to any ancient structure). This introduces the character Judgelord1 and may also trigger a sudden event in town [haven't worked out all the details] that distracts and leads the player back to the ruined temple where we find that the guards are missing and one is fatally wounded so there's nothing stopping the player from entering. If you talk to the dying guard he tells you the other guards followed something into the temple. 
 
-2. A weapon leveling system calculated separately from the character leveling system that multiplies the base attack stat of the sword and bow individually. For example, killing enemies with the sword will accumulate 'Sword EXP' and will eventually lead to a 'Sword Weapon Level Up' which will multiply damage done only with the sword, whereas killing enemies with the bow will accumulate 'Bow EXP' leading to a 'Bow Weapon Level Up' which will multiply damage done only by the bow. This will hopefully encourage the player to use both their sword and bow often. 
+The player enters the temple and we find that it is **Dungeon1**, where we will find our first boss. Before entering the boss area, the player may talk to another dying guard who says they wounded it but couldn't kill it. The player will follow the path into the dark unseen depths of the dungeon and discover the monster, which will be some kind of hideous demonic beast that appears wounded in some way and isn't too hard to kill but isn't super easy either. Upon defeating the monster, a path will continue to open up into the dungeon that takes the player into new areas that appear to be undiscovered. At the end of the dungeon the player will find a strange technological altar that imbues them with a **High Jump** ability. This allows the player to jump back to the surface of the dungeon level and return to the overworld map.
 
-3. The player will find physical sword, bow, shield and armor upgrades throughout the world that will add to ATK and DEF stats separately from the standard character or weapon leveling systems and may also increase physical stats such as sword reach, arrow speed, etc. This type of upgrade might include finding a new sword or shield, upgrading a sword, shield or armor at a blacksmith or something, finding a new bow or bow accessory, etc.
+Now that the player has High Jump there are areas in the rocky region to the west that are now accessible that were not before. If you head west into this rocky region there is a cave entrance that will lead you deep into a cavern with lots of gaps and chasms in the pitch darkness, so not only will this cavern make good use of your new High Jump ability, but you’ll also need a lantern to proceed. The lantern can be purchased in Town1 so if the player hasn’t bought it yet somehow then they’ll need to return to Town1 and do so. 
 
-4. The player's blue MP meter, which runs out when using magical attacks or abilities, is the only standard meter that doesn't upgrade with level ups. The MP meter instead upgrades with power up items found in the world called 'Magic Expansions' (not that, but something better than that). They are actually ancient technological devices that work with the player character's metabolism to create magical energy (which is canonically why eating certain foods can restore MP meter). Magic Expansions may be found anywhere in nooks and crannies of the world on ancient tech altars and function similarly to Metroid power ups such as energy tanks or missile expansions.
-
-5. Gaining physical magical abilities such as High Jump or obtaining items such as the Whip may give the player access to new areas. Additionally, defeating certain bosses, solving certain puzzles or riddles, completing certain levels, and engaging with certain NPC interactions are all situations that may trigger events or environmental changes that allow the player to reach previously inaccessible areas. This is how objectives may be gatekept in situations where we want things to be done in a certain order, such as storyline or side quest progression.
-
+Once the player works their way through the dark cavern it will open up into a second level, Dungeon2, which will be a slightly trickier and more dangerous dungeon than Dungeon1. 
 
 ### Enemies
 
@@ -120,6 +114,25 @@ To save the game the player must stop and sleep somewhere. This is usually done 
 - **Inns:** Inns are found in towns and cities and allow the player to sleep in a comfortable bed for a price, which saves the game and restores ALL meters.
 
 - **Special Locations:** These places are unique locations where the player may sleep and save the game. They may be an NPC's house or any other odd or unique location where we may allow the player to save the game.
+
+### Game Progression
+
+Progression will come in several forms, including: 
+
+1. an EXP based leveling system where each enemy destroyed gives the player a fixed amount of EXP and the amount of EXP needed to level up increases with each level up. Upon each level up the player will be allowed to choose to upgrade one of four stats: HP, ATK, DEF, or EN.  
+
+- Upgrading HP adds to the maximum hit point value the character has
+- Upgrading ATK increases base attack stat across all weapons including projectiles and magic
+- Upgrading DEF increases base character defense stat
+- Upgrading EN increases Endurance and Stamina
+
+2. A weapon leveling system calculated separately from the character leveling system that multiplies the base attack stat of the sword and bow individually. For example, killing enemies with the sword will accumulate 'Sword EXP' and will eventually lead to a 'Sword Weapon Level Up' which will multiply damage done only with the sword, whereas killing enemies with the bow will accumulate 'Bow EXP' leading to a 'Bow Weapon Level Up' which will multiply damage done only by the bow. This will hopefully encourage the player to use both their sword and bow often. 
+
+3. The player will find physical sword, bow, shield and armor upgrades throughout the world that will add to ATK and DEF stats separately from the standard character or weapon leveling systems and may also increase physical stats such as sword reach, arrow speed, etc. This type of upgrade might include finding a new sword or shield, upgrading a sword, shield or armor at a blacksmith or something, finding a new bow or bow accessory, etc.
+
+4. The player's blue MP meter, which runs out when using magical attacks or abilities, is the only standard meter that doesn't upgrade with level ups. The MP meter instead upgrades with power up items found in the world called 'Magic Expansions' (not that, but something better than that). They are actually ancient technological devices that work with the player character's metabolism to create magical energy (which is canonically why eating certain foods can restore MP meter). Magic Expansions may be found anywhere in nooks and crannies of the world on ancient tech altars and function similarly to Metroid power ups such as energy tanks or missile expansions.
+
+5. Gaining physical magical abilities such as High Jump or obtaining items such as the Whip may give the player access to new areas. Additionally, defeating certain bosses, solving certain puzzles or riddles, completing certain levels, and engaging with certain NPC interactions are all situations that may trigger events or environmental changes that allow the player to reach previously inaccessible areas. This is how objectives may be gatekept in situations where we want things to be done in a certain order, such as storyline or side quest progression.
 
 ## Items
 
