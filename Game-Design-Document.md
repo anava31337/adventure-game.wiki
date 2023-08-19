@@ -73,13 +73,19 @@ Once the player works their way through the dark caverns of Cave 1 it will open 
 
 ### Enemies
 
-**<a href="https://github.com/alexnava86/AdventureGame/wiki/Lore-and-Backstory-Reference#enemy-lore">Adderlily</a>:** A carnivorous vine that contains the ‘berserked’ gene. Some varieties are poisonous.  
+This is now information relevant to in-game enemy behavior and stats. For deeper enemy lore and backstory information, see <a href="https://github.com/alexnava86/AdventureGame/wiki/Lore-and-Backstory-Reference#enemy-lore">Enemy Lore</a>.
 
-**Bandit:** Human enemies who come in many varieties. They are wanted by the law or have been deemed heretics and criminals for their misdeeds and untrustworthiness. Their having been ostracized from society gives them no choice but to pursue a life of dastardly crime, making them some of the prime targets for the Deputies. The player will find no shortage of bandits in the land of Wudragar. They may swordfight using movements similar to the player's.
+**Adderlily:** A carnivorous vine. Adderlilies are stationary enemies which may spit poison and will snap at the player if they get too close.
 
-**Landlouse:** Landlice are parasitic arthropod type creatures who carry the ‘berserked’ gene. They are small, quick, carnivorous and aggressive in their larval form when they hatch from their eggs which are carried in the bodies of adult landlice. When fully mature, adults develop fertile eggs asexually and then bury their entire head in the ground (like a tick does on skin) and start drinking nutrients straight from the soil. This can kill plants and trees and may sometimes destroy crops or gardens. As it drinks it grows and will more than quadruple in size before its death at which point it will explode into goop and its eggs will drop, hatching quickly and releasing multiple aggressive larva at once.  
+**Outlaw:** Human enemies who come in many varieties. They will swordfight using mechanics similar to the player's.
 
-**Scuttler:**  Scuttlers are the descendants of people who became ‘berserked’ long ago. Over time berserked humans were mostly eradicated on the surface world but many had been driven into the deep, dark and unfathomably huge cave and maintenance tunnel systems beneath the bubbles. For thousands of years they have lived and reproduced and writhed in the darkness below the bubbles, evolving and changing genetically to reflect their berserked and deranged state physically as well as mentally. They are blind as their eyes are not needed in the dark but they can hear and smell exceptionally and are very fast when climbing or ‘scuttling’ though dark caves.
+**Landlouse:** Landlice will run back and forth occasionally jumping at the player. They are a common enemy. They may hatch from a landlouse egg.
+
+**Landlouse Egg:** Has no abilities on its own but may be rolled or tossed around and may cause damage if in motion. A few seconds after it appears on screen a landlouse egg will hatch and spawn a landlouse which will then start behaving as a normal landlouse. A landlouse egg may be destroyed by the player before hatching, killing the landlouse inside before it spawns.
+
+**Pregnant Landlouse:** A mature variety of landlice. They are stationary enemies that are bouncy upon collision with the player and will cause knockback but no loss of health as a direct result of collision with the pregnant landlouse itself. They may be difficult to jump over due to their size and bounciness. A pregnant landlouse will lob a landlouse egg every few seconds. The tossed eggs may hit the player while airborne, causing damage. After they land they will behave as standard landlouse eggs, hatching after a few seconds. Pregnant landlice will drop two to three final eggs when they are destroyed.
+
+**Scuttler:**  Scuttlers are found in dark caves. Their LOS is shorter than the length of the player's focused lantern light but longer than the radius of the standard lamplight circle, so they may suddenly appear from the darkness and surprise the player if they're not remembering to focus their lamplight periodically.
 
 ## Game Mechanics
 
