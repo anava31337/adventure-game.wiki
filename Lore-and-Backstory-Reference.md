@@ -19,6 +19,16 @@ I made this page to keep the Game Design Document a little cleaner and more focu
 
 # Lore
 
+## Enemy Lore
+
+**Adderlily:** A carnivorous vine that contains the ‘berserked’ gene. Some varieties are poisonous.  
+
+**Bandit:** Human enemies who come in many varieties. They are wanted by the law or have been deemed heretics and criminals for their misdeeds and untrustworthiness. Their having been ostracized from society gives them no choice but to pursue a life of dastardly crime, making them some of the prime targets for the Deputies. The player will find no shortage of bandits in the land of Wudragar. They may swordfight using movements similar to the player's.
+
+**Landlouse:** Landlice are parasitic arthropod type creatures who carry the ‘berserked’ gene. They are small, quick, carnivorous and aggressive in their larval form when they hatch from their eggs which are carried in the bodies of adult landlice. When fully mature, adults develop fertile eggs asexually and then bury their entire head in the ground (like a tick does on skin) and start drinking nutrients straight from the soil. This can kill plants and trees and may sometimes destroy crops or gardens. As it drinks it grows and will more than quadruple in size before its death at which point it will explode into goop and its eggs will drop, hatching quickly and releasing multiple aggressive larva at once.  
+
+**Scuttler:**  Scuttlers are the descendants of people who became ‘berserked’ long ago. Over time berserked humans were mostly eradicated on the surface world but many had been driven into the deep, dark and unfathomably huge cave and maintenance tunnel systems beneath the bubbles. For thousands of years they have lived and reproduced and writhed in the darkness below the bubbles, evolving and changing genetically to reflect their berserked and deranged state physically as well as mentally. They are blind as their eyes are not needed in the dark but they can hear and smell exceptionally and are very fast when climbing or ‘scuttling’ though dark caves.
+
 ## The Forgotten History of the Bubbles    0X – c.8000X
 
 **(0X – 1200X)** The first bubble was originally built to protect the ancients from the harsh environment of the outside world. It was a carefully balanced enclosed ecosystem to house the ancients while they terraformed the world outside. They released a synthetic terraforming life force to transform the harsh ecosystem and climate of the planet outside the bubble. Its intent would be to quickly grow, spread and evolve to do whatever it had to do to get the planet to a habitable state for humans in a relatively short timeframe. It would create analogs to low level life forms such as moss, mold, worms and fungi that would evolve to take whatever complex shapes they needed to produce the organic materials and gases necessary to build a healthy atmosphere and reach the desired climate across the entire planet. 
