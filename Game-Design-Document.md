@@ -18,7 +18,7 @@
 # Game Description
 ## Characters
 
-**Farmer 1:** An injured farmer NPC in the opening area near Town 1 who will ask the player to go into his fields to find out what is ruining his crops. Giver of Side Quest 1(#1a-sidequest1).
+**Farmer 1:** An injured farmer NPC in the opening area near Town 1 who will ask the player to go into his fields to find out what is ruining his crops. Giver of [Side Quest 1](#1a-sidequest1).
 
 **Judgelord 1:** Judgelord of County 1. I don't know much about this character yet.
 
