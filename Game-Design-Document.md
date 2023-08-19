@@ -75,17 +75,17 @@ Once the player works their way through the dark caverns of Cave 1 it will open 
 
 This is now information relevant to in-game enemy behavior and stats. For deeper enemy lore and backstory information, see <a href="https://github.com/alexnava86/AdventureGame/wiki/Lore-and-Backstory-Reference#enemy-lore">Enemy Lore</a>.
 
-**Adderlily:** A carnivorous vine. Adderlilies are stationary enemies which may spit poison and will snap at the player if they get too close.
+- **Adderlily:** A carnivorous vine. Adderlilies are stationary enemies which may spit poison and will snap at the player if they get too close.
 
-**Outlaw:** Human enemies who come in many varieties. They will swordfight using mechanics similar to the player's.
+- **Outlaw:** Human enemies who come in many varieties. They will swordfight using mechanics similar to the player's.
 
-**Landlouse:** Landlice will run back and forth occasionally jumping at the player. They are a common enemy. They may hatch from a landlouse egg.
+- **Landlouse:** Landlice will run back and forth occasionally jumping at the player. They are a common enemy. They may hatch from a landlouse egg.
 
-**Landlouse Egg:** Has no abilities on its own but may be rolled or tossed around and may cause damage if in motion. A few seconds after it appears on screen a landlouse egg will hatch and spawn a landlouse which will then start behaving as a normal landlouse. A landlouse egg may be destroyed by the player before hatching, killing the landlouse inside before it spawns.
+- **Landlouse Egg:** Has no abilities on its own but may be rolled or tossed around and may cause damage if in motion. A few seconds after it appears on screen a landlouse egg will hatch and spawn a landlouse which will then start behaving as a normal landlouse. A landlouse egg may be destroyed by the player before hatching, killing the landlouse inside before it spawns.
 
-**Pregnant Landlouse:** A mature variety of landlice. They are stationary enemies that are bouncy upon collision with the player and will cause knockback but no loss of health as a direct result of collision with the pregnant landlouse itself. They may be difficult to jump over due to their size and bounciness. A pregnant landlouse will lob a landlouse egg every few seconds. The tossed eggs may hit the player while airborne, causing damage. After they land they will behave as standard landlouse eggs, hatching after a few seconds. Pregnant landlice will drop two to three final eggs when they are destroyed.
+- **Pregnant Landlouse:** A mature variety of landlice. They are stationary enemies that are bouncy upon collision with the player and will cause knockback but no loss of health as a direct result of collision with the pregnant landlouse itself. They may be difficult to jump over due to their size and bounciness. A pregnant landlouse will lob a landlouse egg every few seconds. The tossed eggs may hit the player while airborne, causing damage. After they land they will behave as standard landlouse eggs, hatching after a few seconds. Pregnant landlice will drop two to three final eggs when they are destroyed.
 
-**Scuttler:**  Scuttlers are found in dark caves. Their LOS is shorter than the length of the player's focused lantern light but longer than the radius of the standard lamplight circle, so they may suddenly appear from the darkness and surprise the player if they're not remembering to focus their lamplight periodically.
+- **Scuttler:**  Scuttlers are found in dark caves. Their LOS is shorter than the length of the player's focused lantern light but longer than the radius of the standard lamplight circle, so they may suddenly appear from the darkness and surprise the player if they're not remembering to focus their lamplight periodically.
 
 ## Game Mechanics
 
