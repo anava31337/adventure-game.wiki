@@ -73,7 +73,7 @@ Once the player works their way through the dark caverns of Cave 1 it will open 
 
 ### Enemies
 
-**Adderlily:** A carnivorous vine that contains the ‘berserked’ gene. Some varieties are poisonous.  
+**<a href="https://github.com/alexnava86/AdventureGame/wiki/Lore-and-Backstory-Reference#enemy-lore">Adderlily</a>:** A carnivorous vine that contains the ‘berserked’ gene. Some varieties are poisonous.  
 
 **Bandit:** Human enemies who come in many varieties. They are wanted by the law or have been deemed heretics and criminals for their misdeeds and untrustworthiness. Their having been ostracized from society gives them no choice but to pursue a life of dastardly crime, making them some of the prime targets for the Deputies. The player will find no shortage of bandits in the land of Wudragar. They may swordfight using movements similar to the player's.
 
