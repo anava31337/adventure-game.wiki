@@ -34,21 +34,6 @@
 
 ## Story
 
-The game opens with the Player character starting his/her first day of work as the new Deputy of Town1. They will meet their new boss, the Sheriff of Town1, who will give them a brief 'training session' to explain controls, make them feel like it's their first day on the job and give them a general sense of their objective which is to patrol their jurisdiction looking for anything out of place and helping citizens in need, then they'll be set loose into the initial tutorial sector of the map where there will be a few points of interest within the region to go to such as an old ruined temple, a rocky area with a cave, some forests and a farm or two. They are now free to explore any of these areas including Town1 but will be told it's not within their jurisdiction if they attempt to leave the County (tutorial area) at this point.
-
-There will be a number of townsfolk to talk to and a number of things that may be observed that will indicate to the player that things have been amiss lately. Problems such as people having trouble with monsters on their farms, seeing or hearing strange things in woods, a villager that has gone missing and was last seen in a frantic state heading into a cave and strange noises coming from within the ruined temple. Doing these quests will introduce the basic low level monsters and threats that the player will be facing throughout the game and will also help set up the story.
-
-Going to the ruined temple will reveal some Deputy guards that tell the player they're not permitted to set foot in the temple and they have to get written authorization from the region's Judgelord to be allowed to enter. **Judgelord1** [don't have any ideas for name or characterization yet] will be found in Town1 in a church or civic building. The Player gets an audience with Judgelord1 and is laughed at and harshly denied access to the old temple on their first day of work (as very few people are allowed access to any ancient structure). This introduces the character Judgelord1 and may also trigger a sudden event in town [haven't worked out all the details] that distracts and leads the player back to the ruined temple where we find that the guards are missing and one is fatally wounded so there's nothing stopping the player from entering. If you talk to the dying guard he tells you the other guards followed something into the temple. 
-
-The player enters the temple and we find that it is **Dungeon1**, where we will find our first boss. Before entering the boss area, the player may talk to another dying guard who says they wounded it but couldn't kill it. The player will follow the path into the dark unseen depths of the dungeon and discover the monster, which will be some kind of hideous demonic beast that appears wounded in some way and isn't too hard to kill but isn't super easy either. Upon defeating the monster, a path will continue to open up into the dungeon that takes the player into new areas that appear to be undiscovered. At the end of the dungeon the player will find a strange technological altar that imbues them with a **High Jump** ability. This allows the player to jump back to the surface of the dungeon level and return to the overworld map.
-
-Now that the player has High Jump there are areas in the rocky region to the west that are now accessible that were not before. If you head west into this rocky region there is a cave entrance that will lead you deep into a cavern with lots of gaps and chasms in the pitch darkness, so not only will this cavern make good use of your new High Jump ability, but you’ll also need a lantern to proceed. The lantern can be purchased in Town1 so if the player hasn’t bought it yet somehow then they’ll need to return to Town1 and do so. 
-
-Once the player works their way through the dark cavern it will open up into a second level, Dungeon2, which will be a slightly trickier and more dangerous dungeon than Dungeon1. 
-
-
-
-
 ## Theme
 
 # Gameplay
