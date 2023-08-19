@@ -18,15 +18,15 @@
 # Game Description
 ## Characters
 
-**Farmer 1:** An injured farmer NPC in the opening area near Town 1 who will ask the player to go into his fields to find out what is ruining his crops. Quest giver of [Side Quest 1](#1a-sidequest1).
+**Farmer 1:** An injured farmer NPC in the opening area near Town 1 who will ask the player to go into his fields to find out what is ruining his crops. See [Side Quest 1](#1a-sidequest1).
 
 **Judgelord 1:** Judgelord of County 1. I don't know much about this character yet.
 
 **Judgelord Boarheart:** Judgelord Boarheart is a Holy Judge of the Church of Galungawa and one of the nine Judges presiding over the Sheriffs of the various counties of Wudragar. They are the highest political and religious figures in the land, formally called Judgelords. Boarheart believes himself to be the true incarnation of the Boarheart of ancient legend and sees it as his duty and purpose to reform the traditions of the church and the laws of the land in his image. He is ultimately deranged and obsessed with divine power such that he begins to see himself as a prophet of Galungawa and writes an entirely new volume of the Divine Teachings himself. This creates a political divide in the land of Wudragar wherein some people embrace his new teachings and others don’t, even amidst the nine Judgelords. Lord Boarheart and his supporters form a splinter branch of the Church of Galungawa as well as a new political party to challenge the church’s ancient traditions. He will appear as a late game boss after it's been established that the player's goals do not align with the goals of his new order.
 
-**Old Friend 1:** An NPC found on his deathbed who will mention an old friend of his with whom he wishes he could have one last interaction. Giver of [Side Quest: Old Friends](#1a-sidequestof).
+**Old Friend 1:** An NPC found on his deathbed who will mention an old friend of his with whom he wishes he could have one last interaction. See [Side Quest: Old Friends](#1a-sidequestof).
 
-**Old Friend 2:** An NPC that will be found by the player lying in a meadow waiting to be taken by the earth. He will tell the player that living is inherently selfish and for him to exist other things must die, so the only path to true selflessness is to lie right here in the forest floor until he dies and is recycled by the forest.
+**Old Friend 2:** An NPC that will be found by the player lying in a meadow waiting to be taken by the earth. He will tell the player that living is inherently selfish and for him to exist other things must die, so the only path to true selflessness is to lie right here in the forest floor until he dies and is recycled by the forest. See [Side Quest: Old Friends](#1a-sidequestof).
 
 **Sheriff 1:** I don't have any name or characterization for Sheriff of Town1 yet but I want them to be an interesting character, may base them on an old boss of mine or something since I want to make it feel like you're on the job.
 
