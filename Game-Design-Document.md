@@ -69,7 +69,7 @@ The player enters the temple and we find that it is **Dungeon 1**, where we will
 
 Now that the player has High Jump the rocky region to the west is now accessible. If the player heads into this region they will find Cave 1. Entering this cave will lead you deep into a cavern with lots of gaps and chasms in the pitch darkness, so not only will this cavern make good use of your new High Jump ability, but you’ll also need a lantern to proceed. The lantern can be purchased in Town 1 so if the player hasn’t bought it yet on their own then they’ll need to return to Town 1 and do so and then return to Cave 1. 
 
-Once the player works their way through the dark caverns of Cave 1 it will open up into a ruined subterranean structure, Dungeon 2, which will be slightly trickier and more dangerous than Dungeon 1. The player must navigate Dungeon 2 where they will find the **Mysterious Sword** which will help them defeat the boss of Dungeon 2.
+Once the player works their way through the dark caverns of Cave 1 it will open up into a ruined subterranean structure, Dungeon 2, which will be slightly trickier and more dangerous than Dungeon 1. The player must navigate Dungeon 2 where they will find the [**Mysterious Sword**](#1a-mystsword) which will help them defeat the boss of Dungeon 2.
 
 ### Enemies
 
@@ -208,7 +208,7 @@ These are items that are stored up to a certain quantity and can be used at any 
 
 - **Lantern:** Casts an aura of light around player in a dark area. Can be raised in the same manner as the shield to project a long, narrow beam of light out in front of player. Equips to non-dominant hand so it may be used instead of shield, sacrificing defense for light. May be purchased in Town1, will be needed to navigate dark caves safely.
 
-- **Mysterious Sword:** Is found in Dungeon2 in the opening area. Can have upgrades and magical abilities added to it. Replaces the Deputy Sword, deals slightly higher base damage and has upgradeable attack power. Is actually an ancient multi tool device.
+- **Mysterious Sword:**<a name="1a-mystsword"></a> Is found in Dungeon2 in the opening area. Can have upgrades and magical abilities added to it. Replaces the Deputy Sword, deals slightly higher base damage and has upgradeable attack power. Is actually an ancient multi tool device.
 
 - **Whip:** Will be available to purchase in towns / shops outside the opening tutorial area. Equips to dominant hand. Does damage to enemies, may stun some enemies, and can be used to swing across gaps and chasms.
 
