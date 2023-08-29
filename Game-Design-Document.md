@@ -214,6 +214,8 @@ These are items that are stored up to a certain quantity and can be used at any 
 
 - **Bow:** Will be available to purchase in towns / shops outside the opening tutorial area. Requires both hands.
 
+- **Fishing Rod:** Will be available to purchase in towns. Requires both hands to wield, may not be available in the demo. 
+
 ### Magic Powers
 
 Magic Powers are found as one-of-a-kind power ups in the world. They are acquired at ancient magic tech altars and imbue the Mysterious Sword with offensive abilities that can be toggled on or off and consume MP when used.
