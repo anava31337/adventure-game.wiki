@@ -1,9 +1,18 @@
-# List of all features
+# List of Features
+
 # Choice of Game engine
-# High level diagrams 
-# Details about the 2d objects, terrain, scenes.
+Unity 4.28f
+
+# High Level Diagrams 
+
+# Details about the 2D objects, terrain, scenes, etc.,
+
 # Use of Physics Engine, collision detection, interaction
-# Game logic and artificial intelligence
-# Audio and Visual details and specifications
+
+# Game Logic and Artificial Intelligence
+
+# Audio and Visual Details and Specifications
+
 # Networking
-# Delivery platform & hardware/software requirements for running the game on a system
+
+# Delivery Platform & Hardware/Software Requirements
