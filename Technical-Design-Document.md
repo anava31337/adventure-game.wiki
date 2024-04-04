@@ -1,7 +1,14 @@
 ## List of Features
 
-## Choice of Game engine
+## Choice of Game Engine & Tools
 Unity 4.28f
+Visual Studio
+Tiled Map Editor
+Aesprite
+Photoshop
+Discord
+GitHub
+DropBox
 
 ## High Level Diagrams 
 
