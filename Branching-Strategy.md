@@ -1,4 +1,4 @@
-The central idea behind branching strategy is to isolate your work into different types of branches. There are five different branch types in total. The two primary branches are `main` and `develop`. There are three types of supporting branches with different intended purposes: `feature`, `release`, and `hotfix`.
+The central idea behind a branching strategy is to isolate your work into different types of branches. There are five different branch types in total. The two primary branches are `main` and `develop`. There are three types of supporting branches with different intended purposes: `feature`, `release`, and `hotfix`.
 
 ## main
 Represents the stable, production-ready code. It should always reflect the latest released version of the software. Any code in the `main` branch should be deployable. To request feedback or help, or when you think your work is ready to merge into the `main` branch, open a _pull request_.
