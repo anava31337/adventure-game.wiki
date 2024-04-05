@@ -1,7 +1,7 @@
 The central idea behind branching strategy is to isolate your work into different types of branches. There are five different branch types in total. The two primary branches are `main` and `develop`. There are three types of supporting branches with different intended purposes: `feature`, `release`, and `hotfix`.
 
 ## main
-Represents the stable, production-ready code. It should always reflect the latest released version of the software. Any code in the `main` branch should be deployable. To request feedback or help, or when you think your work is ready to merge into the main branch, open a _pull request_.
+Represents the stable, production-ready code. It should always reflect the latest released version of the software. Any code in the `main` branch should be deployable. To request feedback or help, or when you think your work is ready to merge into the `main` branch, open a _pull request_.
 
 ## develop
 Where ongoing development occurs; this is the integration branch for feature development. Developers branch off from `develop` when working on new features or fixes. Once features are completed, they are merged back into `develop` for integration testing. Feature branches are created off `develop` when working on new features or enhancements. This allows developers to work on isolated features without impacting the `main` development branch. Once the feature is complete, it is merged back into `develop`.
