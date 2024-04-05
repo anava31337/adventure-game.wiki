@@ -13,4 +13,4 @@ Release branches are used to prepare the codebase for a new release or version. 
 Branches off from `develop` for developing new features. Create new descriptively-named branches for new work, such as `feature-add-enemy-spritesheet`. After your work or feature has been reviewed and approved, it can be merged into the main branch.
 
 ## hotfix
-Branches off from `master` to quickly fix critical issues in the production environment. Allows for immediate fixes without interrupting ongoing development in the develop branch. Once the `hotfix` is complete, it is merged back into both `main` (to ensure the fix is deployed to production) and `develop` (to incorporate the fix into future development).
+These are the only branches that will ever branch off of `main` in order to quickly fix critical issues in the production environment. Allows for immediate fixes without interrupting ongoing development in the develop branch. Once the `hotfix` is complete, it is merged back into both `main` (to ensure the fix is deployed to production) and `develop` (to incorporate the fix into future development).
