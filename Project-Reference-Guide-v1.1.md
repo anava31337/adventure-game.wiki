@@ -63,7 +63,7 @@ First we will begin by familiarizing ourselves with Unity’s interface. Below i
 
 ![Image](https://www.dropbox.com/scl/fi/jfuev8db4r6gdzimcvacl/ProjectReferenceGuide-v1.1-Fig1.1.png?rlkey=jmd5sla54o0u75ti5piws7vu1&raw=1)
 
-These are the most basic and important elements of navigating the interface. Almost everything takes places in one of these windows/tabs. Click on the links below to navigate to the corresponding sections:
+These are the most basic and important elements of navigating the Unity interface. Almost everything takes places in one of these windows/tabs. Click on the links below to navigate to the corresponding sections:
 - [Scene](#1a-scene)
 - [Hierarchy](#1a-hierarchy)
 - [Project](#1a-project)
