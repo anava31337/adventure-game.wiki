@@ -59,7 +59,7 @@
 
 ## <a name="1a-working-in-unity"></a> Working in Unity
 ### <a name="1a-navigating-the-interface"></a> Navigating the Interface
-First we will begin by familiarizing ourselves with Unity’s interface. Below is a screenshot of a standard ‘TEST‘ [_**Scene**_](#_glossary-s-scene), along with some labeled elements.
+Let's start by familiarizing ourselves with Unity’s interface. Below is a screenshot of a standard ‘TEST‘ [_**Scene**_](#_glossary-s-scene), along with some labeled elements.
 
 ![Image](https://www.dropbox.com/scl/fi/jfuev8db4r6gdzimcvacl/ProjectReferenceGuide-v1.1-Fig1.1.png?rlkey=jmd5sla54o0u75ti5piws7vu1&raw=1)
 
