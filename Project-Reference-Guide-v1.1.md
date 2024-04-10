@@ -173,9 +173,9 @@ To make transitions to new animations, just right click on the initial state we 
 
 For most of our animations, transitions will be pretty simple. Essentially what we want for most of our humanoid characters will look something like this: 
 
+//Add Fig here showing Animation transitions
 
-
-This is so every animation can be reached from any other state, or ‘Any State’, and we want the default animation to be the ‘IdleRight’ (or sometimes ‘IdleLeft’). Because this process is a bit tedious and complex, this is why we will use the Player character as a template for all other character animations once he is fully completed and animated the way he should be in order to save time and work.
+This is so every animation can be reached from any other state, or ‘Any State’, and we want the default animation to be the ‘IdleRight’ (or sometimes ‘IdleLeft’). Because this process is a bit tedious and complex, this is why we will use the Player character as a template for all other character animations once he is fully animated the way he should be in order to save time and work.
 
 # <a name="2-creating+editing-maps"></a> Creating & Editing Maps
 ## <a name="2a-tiles"></a> Tiles
