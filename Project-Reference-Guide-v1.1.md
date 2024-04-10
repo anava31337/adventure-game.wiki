@@ -162,9 +162,11 @@ So now we have an Animation that we can to add to our Animator. To do this, navi
 
 So, now that we have added this animation to this [_**GameObject**_](#_glossary-g-gameobject)’s Animator, we can then navigate to the Animation tab to the right of the Animator tab as seen below, and now we have the option to select the ‘WalkRight‘ animation we just added to the Animator. In order to actually add sprites to this ‘WalkRight‘ animation we must drag them from the [_**Project**_](#1a-project) tab into the right portion of the Animation tab shown in the image below. Once moved, they are assigned to the ‘WalkRight‘ animation, and can be reordered as needed to produce the correct appearance and can also be spread out to lengthen a particular frame of animation.
 
+//Add Fig here showing Animation tab
+
 We can also preview the animation here in the Animation tab just by pressing the play button. But in order to make our ‘WalkRight’ animation loop so that it plays over and over as long as the ‘WalkRight’ parameter is true, we have to navigate to where we first created the ‘WalkRight’ animation in the ‘Resources/Art/Animations/NPC‘ folder in the [_**Project**_](#1a-project) tab and select it. Now view in the [_**Inspector**_](#1a-inspector) and check the ‘Loop Time’ option.
 
-Note that we can also alter the speed of the animation by changing the ‘Samples’ here as well, which is essentially the FPS (frames per second) of the animation. Typically we want a lower number for most animations such as walking, jumping, etc., typically around 8-12, but attack animations and some other animations might look better at a high Sample rate.
+Note that we can also alter the speed of the animation by changing the ‘Samples’ in the Animation tab here as well, which is essentially the FPS (frames per second) of the animation. Typically we want a lower number for most animations such as walking, jumping, etc., typically around 8-12, but attack animations and some other animations might look better at a higher Sample rate.
 
 ### <a name="1b-creating-animation-transitions"></a> Creating Animation Transitions
 To make transitions to new animations, just right click on the initial state we want the transition to come from (typically ‘Any State’ for our purposes, though we may later require more complex animation transitions), click ‘Make Transition’ and just click on the animation state you want to transition to.
