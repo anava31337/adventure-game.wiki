@@ -194,6 +194,9 @@ First locate the most appropriate folder in the project to place the [_**Tileset
 
 The easiest way to split a [_**Tileset**_](#_glossary-t-tileset) up is by navigating to and selecting the [_**Tileset**_](#_glossary-t-tileset) art file in the [_**Project**_](#1a-project) tab. In the [_**Inspector**_](#1a-inspector) tab, make sure the art is set to ‘Multiple‘ and open up [_**Tileset**_](#_glossary-t-tileset) art in the Sprite Editor. Then from the Sprite Editor, in the top left of the select the ‘Slice’ option, then for Type, select ‘Grid by Cell Size’. In this case, our cell size will be 16x16, because that is the size of the tiles we are working with. So, then in the Pixel Size X and Y, enter 16. Also for [_**Tilesets**_](#_glossary-t-tileset), we always want to select ‘Keep Empty Rects’, we will also always set our Pivot Point to Center, and our method to Delete Existing. Then we just click ‘Slice’ and our art has been sliced!
 
+We will also need to actually create Tiles in Unity, so that they can be read by Unity in its native tile interface...
+//Add information about creating tiles here...
+
 ### <a name="2a-adding-a-new-tileset-in-tiled"></a> Adding a New Tileset in Tiled
 To add a new [_**Tileset**_](#_glossary-t-tileset) to Tiled, find the ... (Placeholder Text)
 
