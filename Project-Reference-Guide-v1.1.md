@@ -90,7 +90,10 @@ Assets such as art and music or sound effect files can be added to the project b
 ### <a name="1a-game"></a> Game
 Game View is where we can see a preview of the game, approximately as the player should see it. Some things (such as UI elements, because they are based on screen position and may be too large to fit within this window) may look strange here, and resolution can be a bit distorted based on how big the window and the application itself are scaled in your OS. In other words, this view likely won’t be pixel perfect, and may even play worse in terms of performance and quality than if you were to create an actual build, which we will go over later but it is sufficient for most general testing purposes. Game view can also be set to ‘Maximize on Play‘ with the click of a button just under the Game tab to the right indicated in Fig 1.2 below, though even when maximized resolution will still be distorted based on window size. 
 
-//Add Fig 1.2 here showing the Maximize on Play button
+<!--- + Add Fig 1.2 here showing the Maximize on Play button + -->
+<a name="Fig1.2"></a>
+<!-- + [Image](https://www.dropbox.com/scl/fi/adsrgx1ivrh0vcjxq5zzq/ProjectReferenceGuide-v2-Fig1.1.png?rlkey=dwp8jr89wlu9cqhb5o4fbcvbt&&raw=1) + -->!
+_<p align="center">Fig 1.2 - Maximize on Play</p>_
 
 ### <a name="1a-inspector"></a> Inspector
 Here we can inspect information of specific [_**GameObject(s)**_](#_glossary-g-gameobject) and other assets by selecting them in the current [_**Scene**_](#_glossary-s-scene) or [_**Hierarchy**_](#1a-hierarchy) tab, or also by selecting them within the [_**Project**_](#1a-project) tab. This is also where we attach new [_**Component(s)**_](#_glossary-c-component) to [_**GameObject(s)**_](#_glossary-g-gameobject), and by doing so, add new functionality to them. All of the [_**Component(s)**_](#_glossary-c-component) (and by extension, any public or ‘serialized’ variables) attached to a given [_**GameObject**_](#_glossary-g-gameobject) can be viewed and altered here.
