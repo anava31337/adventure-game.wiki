@@ -51,11 +51,13 @@
 
 ## [Glossary](#_glossary)
 -->
-# <a name="1-getting-started"></a> Getting Started
+
 ## <a name="1a-useful-links"></a> Useful Links
 - [Tiled Map Editor Documentation](https://doc.mapeditor.org/en/stable/)
 - [Unity 2019.4 User Manual](https://docs.unity3d.com/2019.4/Documentation/Manual/index.html)
 - [Unity 2019.4 Scripting API](https://docs.unity3d.com/2019.4/Documentation/ScriptReference/index.html)
+
+# <a name="1-getting-started"></a> Getting Started
 
 ## <a name="1a-working-in-unity"></a> Working in Unity
 ### <a name="1a-navigating-the-interface"></a> Navigating the Interface
