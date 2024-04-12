@@ -63,6 +63,7 @@ Let's start by familiarizing ourselves with Unity’s interface. Below is a scre
 
 ![Image](https://www.dropbox.com/scl/fi/adsrgx1ivrh0vcjxq5zzq/ProjectReferenceGuide-v2-Fig1.1.png?rlkey=dwp8jr89wlu9cqhb5o4fbcvbt&&raw=1)
 _<p align="center">Fig 1.1 - Interface Navigation</p>_
+_<p align="center">Fig 1.1 - Interface Navigation</p>_(#Fig1.1)
 
 These are the most basic and important elements of navigating the Unity interface. Almost everything takes places in one of these windows/tabs. Click on the links below to navigate to the corresponding sections:
 - [Scene](#1a-scene)
@@ -95,7 +96,7 @@ Game View is where we can see a preview of the game, approximately as the player
 Here we can inspect information of specific [_**GameObject(s)**_](#_glossary-g-gameobject) and other assets by selecting them in the current [_**Scene**_](#_glossary-s-scene) or [_**Hierarchy**_](#1a-hierarchy) tab, or also by selecting them within the [_**Project**_](#1a-project) tab. This is also where we attach new [_**Component(s)**_](#_glossary-c-component) to [_**GameObject(s)**_](#_glossary-g-gameobject), and by doing so, add new functionality to them. All of the [_**Component(s)**_](#_glossary-c-component) (and by extension, any public or ‘serialized’ variables) attached to a given [_**GameObject**_](#_glossary-g-gameobject) can be viewed and altered here.
 
 ### <a name="1a-components"></a> Components
-Look back at Fig 1.1, we can see the ‘Player’ [_**Prefab(s)**_](#_glossary-p-prefab) is selected in the [_**Hierarchy**_](#1a-hierarchy) tab, and in the [_**Inspector**_](#1a-inspector), we can see the Transform, SpriteRenderer, Animator and RigidBody [_**Components**_](#_glossary-c-component) are attached to the ‘Player’. Each of these [_**Components**_](#_glossary-c-component) has different variables, which can be altered to change the behavior of the [_**GameObject**_](#_glossary-g-gameobject) they are attached to in some way. 
+Look back at [Fig 1.1](#Fig1.1), we can see the ‘Player’ [_**Prefab(s)**_](#_glossary-p-prefab) is selected in the [_**Hierarchy**_](#1a-hierarchy) tab, and in the [_**Inspector**_](#1a-inspector), we can see the Transform, SpriteRenderer, Animator and RigidBody [_**Components**_](#_glossary-c-component) are attached to the ‘Player’. Each of these [_**Components**_](#_glossary-c-component) has different variables, which can be altered to change the behavior of the [_**GameObject**_](#_glossary-g-gameobject) they are attached to in some way. 
 For example, the Transform [_**Component**_](#_glossary-c-component) has X/Y/Z variables for each Position, Rotation and Scale, which as you may already be aware or have guessed, are used to define the position, rotation and scale of the selected [_**GameObject**_](#_glossary-g-gameobject) in the Game World. The Transform [_**Component**_](#_glossary-c-component) is automatically attached to all [_**GameObjects**_](#_glossary-g-gameobject) by default and cannot be deleted or removed, but other [_**Components**_](#_glossary-c-component) can be added or removed as needed for functionality. Any scripts that are custom written for the project are also attached just like [_**Components**_](#_glossary-c-component).
 
 ### <a name="1a-project-structure"></a> Project Structure
