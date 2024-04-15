@@ -167,10 +167,15 @@ To add a new Parameter, all you have to do is navigate to the Animation tab, the
 ### <a name="1b-creating-animations"></a> Creating Animations
 So now that we have a ‘Base Layer‘ animation layer, and a Parameter for our animation, we can actually create an animation, and then attach some sprites to that animation. First, let’s create an Animation by navigating to the ‘Assets/Resources/Art/Animations/NPC‘ folder. Right click in the right area of the [_**Project**_](#1a-project) tab, inside the folder we just navigated to and select, ‘Create>Animation‘ and go ahead and name our Animation ‘WalkRight’, just like we named our Parameter.
 
-<!--- + Add Fig 1.4 here showing Creating Animations + -->
+<!--- + Add Fig 1.4a here showing Creating Animations + -->
 <a name="Fig1.4"></a>
 <!-- + ![Image](https://www.dropbox.com/scl/fi/adsrgx1ivrh0vcjxq5zzq/ProjectReferenceGuide-v2-Fig1.1.png?rlkey=dwp8jr89wlu9cqhb5o4fbcvbt&&raw=1) + -->
-_<p align="center">Fig 1.4 - Creating Animations</p>_
+_<p align="center">Fig 1.4a - Creating Animations</p>_
+
+<!--- + Add Fig 1.4b here showing Naming Animations + -->
+<a name="Fig1.4"></a>
+<!-- + ![Image](https://www.dropbox.com/scl/fi/adsrgx1ivrh0vcjxq5zzq/ProjectReferenceGuide-v2-Fig1.1.png?rlkey=dwp8jr89wlu9cqhb5o4fbcvbt&&raw=1) + -->
+_<p align="center">Fig 1.4b - Naming Animations</p>_
 
 ### <a name="1b-attaching-animations-to-gameobjects"></a> Attaching Animations to GameObject(s)
 So now we have an Animation that we can to add to our Animator. To do this, navigate to the Animator tab, and drag the ‘WalkRight‘ animation we just created into the right portion of the Animation tab, where the ‘Entry’, ‘Any State‘ and ‘Exit’ states can be seen. It will automatically be attached to the ‘Entry’ state, so that the ‘WalkRight’ animation becomes the default animation applied to this [_**GameObject**_](#_glossary-g-gameobject) whenever it is first loaded into the Game World. Now normally, we would probably want the ‘IdleRight‘ or ‘IdleLeft’ animations to be the default animations applied to a character but for example purposes, let’s continue using the ‘WalkRight’ animation and follow through with that just for illustrative purposes.
