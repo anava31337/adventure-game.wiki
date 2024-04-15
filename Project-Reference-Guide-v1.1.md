@@ -165,7 +165,7 @@ The code I have built to switch the animations works by changing the Animation b
 To add a new Parameter, all you have to do is navigate to the Animation tab, then below that you will see ‘Layer’ and ‘Parameter’. Select ‘Parameter’, and then click the + symbol to the lower right of the Parameter tab, and then select “Bool” and name the Parameter. Keep in mind the Parameter itself should have the exact same name as whatever the name of the Animation itself is or will be.
 
 ### <a name="1b-creating-animations"></a> Creating Animations
-So now that we have a ‘Base Layer‘ animation layer, and a Parameter for our animation, we can actually create an animation, and then attach some sprites to that animation. First, let’s create an Animation by navigating to the ‘Assets/Resources/Art/Animations/NPC‘ folder. Right click in the right area of the [_**Project**_](#1a-project) tab, inside the folder we just navigated to and select, ‘Create>Animation‘ and go ahead and name our Animation ‘WalkRight’, just like we named our Parameter.
+So now that we have a ‘Base Layer‘ animation layer, and a Parameter for our animation, we can actually create an animation, and then attach some sprites to that animation. First, let’s create an Animation by navigating to the ‘Assets/Resources/Art/Animations/NPC‘ folder. Right click in the right area of the [_**Project**_](#1a-project) tab, inside the folder we just navigated to and select, ‘Create>Animation‘ and go ahead and name our Animation ‘WalkRight’, as seen in Fig 1.4a and Fig 1.4b below.
 
 <!--- + Add Fig 1.4a here showing Creating Animations + -->
 <a name="Fig1.4"></a>
