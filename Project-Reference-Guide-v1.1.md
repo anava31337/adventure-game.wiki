@@ -167,12 +167,17 @@ To add a new Parameter, all you have to do is navigate to the Animation tab, the
 ### <a name="1b-creating-animations"></a> Creating Animations
 So now that we have a ‘Base Layer‘ animation layer, and a Parameter for our animation, we can actually create an animation, and then attach some sprites to that animation. First, let’s create an Animation by navigating to the ‘Assets/Resources/Art/Animations/NPC‘ folder. Right click in the right area of the [_**Project**_](#1a-project) tab, inside the folder we just navigated to and select, ‘Create>Animation‘ and go ahead and name our Animation ‘WalkRight’, just like we named our Parameter.
 
+<!--- + Add Fig 1.4 here showing Creating Animations + -->
+<a name="Fig1.4"></a>
+<!-- + ![Image](https://www.dropbox.com/scl/fi/adsrgx1ivrh0vcjxq5zzq/ProjectReferenceGuide-v2-Fig1.1.png?rlkey=dwp8jr89wlu9cqhb5o4fbcvbt&&raw=1) + -->
+_<p align="center">Fig 1.4 - Creating Animations</p>_
+
 ### <a name="1b-attaching-animations-to-gameobjects"></a> Attaching Animations to GameObject(s)
 So now we have an Animation that we can to add to our Animator. To do this, navigate to the Animator tab, and drag the ‘WalkRight‘ animation we just created into the right portion of the Animation tab, where the ‘Entry’, ‘Any State‘ and ‘Exit’ states can be seen. It will automatically be attached to the ‘Entry’ state, so that the ‘WalkRight’ animation becomes the default animation applied to this [_**GameObject**_](#_glossary-g-gameobject) whenever it is first loaded into the Game World. Now normally, we would probably want the ‘IdleRight‘ or ‘IdleLeft’ animations to be the default animations applied to a character but for example purposes, let’s continue using the ‘WalkRight’ animation and follow through with that just for illustrative purposes.
 
 So, now that we have added this animation to this [_**GameObject**_](#_glossary-g-gameobject)’s Animator, we can then navigate to the Animation tab to the right of the Animator tab as seen below, and now we have the option to select the ‘WalkRight‘ animation we just added to the Animator. In order to actually add sprites to this ‘WalkRight‘ animation we must drag them from the [_**Project**_](#1a-project) tab into the right portion of the Animation tab shown in the image below. Once moved, they are assigned to the ‘WalkRight‘ animation, and can be reordered as needed to produce the correct appearance and can also be spread out to lengthen a particular frame of animation.
 
-<!--- + Add Fig 1.4 here showing Animation tab + -->
+<!--- + Add Fig 1.5 here showing Animation tab + -->
 <a name="Fig1.4"></a>
 <!-- + ![Image](https://www.dropbox.com/scl/fi/adsrgx1ivrh0vcjxq5zzq/ProjectReferenceGuide-v2-Fig1.1.png?rlkey=dwp8jr89wlu9cqhb5o4fbcvbt&&raw=1) + -->
 _<p align="center">Fig 1.4 - Animation Tab</p>_
@@ -186,7 +191,7 @@ To make transitions to new animations, just right click on the initial state we 
 
 For most of our animations, transitions will be pretty simple. Essentially what we want for most of our humanoid characters will look something like this: 
 
-<!--- + Add Fig 1.5 here showing Animation transitions + -->
+<!--- + Add Fig 1.6 here showing Animation transitions + -->
 <a name="Fig1.5"></a>
 <!-- + ![Image](https://www.dropbox.com/scl/fi/adsrgx1ivrh0vcjxq5zzq/ProjectReferenceGuide-v2-Fig1.1.png?rlkey=dwp8jr89wlu9cqhb5o4fbcvbt&&raw=1) + -->
 _<p align="center">Fig 1.5 - Animation Transitions</p>_
