@@ -74,8 +74,8 @@ These are the most basic and important elements of navigating the Unity interfac
 - [Game](#1a-game)
 - [Inspector](#1a-inspector)
 - [Components](#1a-components)
-- Status Bar
-- [Animator]
+- [Status Bar](#1a-status-bar)
+- [Animator](#1b-animator)
 - [Animations](#1b-animations)
 
 ### <a name="1a-scene"></a> Scene
