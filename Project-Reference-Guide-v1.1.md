@@ -180,7 +180,7 @@ So, now that we have added this animation to this [_**GameObject**_](#_glossary-
 <!--- + Add Fig 1.5 here showing Animation tab + -->
 <a name="Fig1.4"></a>
 <!-- + ![Image](https://www.dropbox.com/scl/fi/adsrgx1ivrh0vcjxq5zzq/ProjectReferenceGuide-v2-Fig1.1.png?rlkey=dwp8jr89wlu9cqhb5o4fbcvbt&&raw=1) + -->
-_<p align="center">Fig 1.4 - Animation Tab</p>_
+_<p align="center">Fig 1.5 - Animation Tab</p>_
 
 We can also preview the animation here in the Animation tab just by pressing the play button. But in order to make our ‘WalkRight’ animation loop so that it plays over and over as long as the ‘WalkRight’ parameter is true, we have to navigate to where we first created the ‘WalkRight’ animation in the ‘Resources/Art/Animations/NPC‘ folder in the [_**Project**_](#1a-project) tab and select it. Now view in the [_**Inspector**_](#1a-inspector) and check the ‘Loop Time’ option.
 
@@ -194,7 +194,7 @@ For most of our animations, transitions will be pretty simple. Essentially what 
 <!--- + Add Fig 1.6 here showing Animation transitions + -->
 <a name="Fig1.5"></a>
 <!-- + ![Image](https://www.dropbox.com/scl/fi/adsrgx1ivrh0vcjxq5zzq/ProjectReferenceGuide-v2-Fig1.1.png?rlkey=dwp8jr89wlu9cqhb5o4fbcvbt&&raw=1) + -->
-_<p align="center">Fig 1.5 - Animation Transitions</p>_
+_<p align="center">Fig 1.6 - Animation Transitions</p>_
 
 This is so every animation can be reached from any other state, or ‘Any State’, and we want the default animation to be the ‘IdleRight’ (or sometimes ‘IdleLeft’). Because this process is a bit tedious and complex, this is why we will use the Player character as a template for all other character animations once he is fully animated the way he should be in order to save time and work.
 
@@ -205,10 +205,10 @@ Before adding a [_**Tileset**_](#_glossary-t-tileset) to Tiled to build a map, i
 
 In order for the art to refer to the file location of the [_**Tileset**_](#_glossary-t-tileset), it has to be embedded into the map. What that essentially means is that when the ‘.json’ file created from Tiled is opened, the path where the art is located is embedded as such:
 
-<!--- + Add Fig 1.6 here showing Tiled .json file / embedded art + -->
+<!--- + Add Fig 1.7 here showing Tiled .json file / embedded art + -->
 <a name="Fig1.6"></a>
 <!-- + ![Image](https://www.dropbox.com/scl/fi/adsrgx1ivrh0vcjxq5zzq/ProjectReferenceGuide-v2-Fig1.1.png?rlkey=dwp8jr89wlu9cqhb5o4fbcvbt&&raw=1) + -->
-_<p align="center">Fig 1.6 - Tiled .json file with Embedded Tileset</p>_
+_<p align="center">Fig 1.7 - Tiled .json file with Embedded Tileset</p>_
 
 In Fig 1.6 on line 696, a reference to the ‘adventuregame.png’ file can be seen, which is the value of the “image” attribute. In a file where the [_**Tileset**_](#_glossary-t-tileset) is not embedded, there is no actual reference to the location of the file, but rather a reference to the file location of the ‘.tsx’ or the unembedded [_**Tileset**_](#_glossary-t-tileset) file, which makes it impractical for telling Unity where the actual art is. This is why it is best practice to first import the art into the appropriate folder in Unity before creating and loading the tileset art into Tiled and creating your map, and to ensure all the tiles and objects are embedded into the Tiled map as well.
 
