@@ -92,7 +92,6 @@ Assets such as art and music or sound effect files can be added to the project b
 ### <a name="1a-game"></a> Game
 Game View is where we can see a preview of the game, approximately as the player should see it. Some things (such as UI elements, because they are based on screen position and may be too large to fit within this window) may look strange here, and resolution can be a bit distorted based on how big the window and the application itself are scaled in your OS. In other words, this view likely won’t be pixel perfect, and may even play worse in terms of performance and quality than if you were to create an actual build, which we will go over later but it is sufficient for most general testing purposes. Game view can also be set to ‘Maximize on Play‘ with the click of a button just under the Game tab to the right indicated in Fig 1.2 below, though even when maximized resolution will still be distorted based on window size. 
 
-<!--- + Add Fig 1.2 here showing the Maximize on Play button + -->
 <a name="Fig1.2"></a>
 ![Image](https://www.dropbox.com/scl/fi/bvth3imounvybya1oxrvu/ProjectReferenceGuide-v2-Fig1.2-Screen-Shot-2022-08-06-at-12.56.05-PM.png?rlkey=0l60ph6lq9r0ow7mfmcrfmxhg&raw=1)
 _<p align="center">Fig 1.2 - Maximize on Play</p>_
@@ -111,9 +110,8 @@ Not a Unity term but one we will use to describe the structure of folder/file or
 Adding and keeping art, music, sound effects, map files, etc., organized should be fairly straightforward. As stated previously, Assets can be added directly to the project by dragging/dropping from a file navigation application such as Windows Explorer or Finder (if using Mac OS) into the [_**Project**_](#1a-project) tab. Each type of Asset has a specific folder that it should be kept in. All of the Art assets, such as character sprite sheets or [_**Tilesets**_](#_glossary-t-tileset) are stored under the 
 ‘...Assets/Resources/Art’ folder, highlighted in the image below, each with their own appropriate folders.
 
-<!--- + Add Fig 1.3 here showing the file structure of Project tab with the '...Assets/Resources/Art’ highlighted + -->
 <a name="Fig1.3"></a>
-<!-- + ![Image](https://www.dropbox.com/scl/fi/adsrgx1ivrh0vcjxq5zzq/ProjectReferenceGuide-v2-Fig1.1.png?rlkey=dwp8jr89wlu9cqhb5o4fbcvbt&&raw=1) + -->
+![Image](https://www.dropbox.com/scl/fi/mit9srdbbrvme7hue2moc/ProjectReferenceGuide-v2-Fig1.3-Screen-Shot-2022-08-06-at-2.37.26-PM.png?rlkey=yol2hrodrm1gnhscci9aelcxe&raw=1)
 _<p align="center">Fig 1.3 - Adding Art Assets to Project</p>_
 
 The arrow to the left of the folder icon can be used to expand or collapse each set of folders/subfolder(s). You will notice there are many subfolders in the Art resources folder such as Animations, Animation Controllers, Debug, Effects, Items, NPCs, etc.,. Each of these folders are pretty self-explanatory except for a few. You would put art for the Player character in the ‘Assets/Resources/Art/Player’ folder, art for the NPCs and enemies in their respective ‘Enemies’, and ‘NPCs’ folders, etc., It is also important to note that the ‘Assets/Resources/Art‘ folder structure and the ‘Assets/Resources/Prefabs‘ folder structure are very similar, though serve different purposes. It is important to make sure we are placing art into the ‘Resources/Art‘ folder, and not the ‘Resources/Prefabs’ folder.
@@ -167,14 +165,12 @@ To add a new Parameter, all you have to do is navigate to the Animation tab, the
 ### <a name="1b-creating-animations"></a> Creating Animations
 So now that we have a ‘Base Layer‘ animation layer, and a Parameter for our animation, we can actually create an animation, and then attach some sprites to that animation. First, let’s create an Animation by navigating to the ‘Assets/Resources/Art/Animations/NPC‘ folder. Right click in the right area of the [_**Project**_](#1a-project) tab, inside the folder we just navigated to and select, ‘Create>Animation‘ and go ahead and name our Animation ‘WalkRight’, as seen in Fig 1.4a and Fig 1.4b below.
 
-<!--- + Add Fig 1.4a here showing Creating Animations + -->
 <a name="Fig1.4"></a>
-<!-- + ![Image](https://www.dropbox.com/scl/fi/adsrgx1ivrh0vcjxq5zzq/ProjectReferenceGuide-v2-Fig1.1.png?rlkey=dwp8jr89wlu9cqhb5o4fbcvbt&&raw=1) + -->
+![Image](https://www.dropbox.com/scl/fi/xgk86rfwalokm47okyhkz/ProjectReferenceGuide-v2-Fig1.4a-Screen-Shot-2022-12-31-at-1.39.23-PM.png?rlkey=zm9v2420rmq1ev83b3ctnfvjb&raw=1)
 _<p align="center">Fig 1.4a - Creating Animations</p>_
 
-<!--- + Add Fig 1.4b here showing Naming Animations + -->
 <a name="Fig1.4"></a>
-<!-- + ![Image](https://www.dropbox.com/scl/fi/adsrgx1ivrh0vcjxq5zzq/ProjectReferenceGuide-v2-Fig1.1.png?rlkey=dwp8jr89wlu9cqhb5o4fbcvbt&&raw=1) + -->
+![Image](https://www.dropbox.com/scl/fi/idnz7qdfjw45zshv1wlm4/ProjectReferenceGuide-v2-Fig1.4b-Screen-Shot-2022-12-31-at-1.39.57-PM.png?rlkey=fqt1b52ttayvtp81gsxdn54g6&raw=1)
 _<p align="center">Fig 1.4b - Naming Animations</p>_
 
 ### <a name="1b-attaching-animations-to-gameobjects"></a> Attaching Animations to GameObject(s)
