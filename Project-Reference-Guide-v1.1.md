@@ -64,7 +64,7 @@
 Let's start by familiarizing ourselves with Unity’s interface. Below is a screenshot of a standard ‘TEST‘ [_**Scene**_](#_glossary-s-scene), along with some labeled elements.
 
 <a name="Fig1.1"></a>
-![Image](https://www.dropbox.com/scl/fi/adsrgx1ivrh0vcjxq5zzq/ProjectReferenceGuide-v2-Fig1.1.png?rlkey=dwp8jr89wlu9cqhb5o4fbcvbt&&raw=1)
+![Image](https://www.dropbox.com/scl/fi/x62b5g25dnwemvdcirrxl/ProjectReferenceGuide-v2-Fig1.1-Screen-Shot-2022-08-02-at-10.09.01-PM.png?rlkey=sgwua6uzs4g9z8m3eq8webo2k&raw=1)
 _<p align="center">Fig 1.1 - Interface Navigation</p>_
 
 These are the most basic and important elements of navigating the Unity interface. Almost everything takes places in one of these windows/tabs. Click on the links below to navigate to the corresponding sections:
