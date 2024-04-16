@@ -94,7 +94,7 @@ Game View is where we can see a preview of the game, approximately as the player
 
 <!--- + Add Fig 1.2 here showing the Maximize on Play button + -->
 <a name="Fig1.2"></a>
-<!-- + ![Image](https://www.dropbox.com/scl/fi/x62b5g25dnwemvdcirrxl/ProjectReferenceGuide-v2-Fig1.1-Screen-Shot-2022-08-02-at-10.09.01-PM.png?rlkey=sgwua6uzs4g9z8m3eq8webo2k&raw=1) + -->
+<!-- + ![Image](https://www.dropbox.com/scl/fi/x62b5g25dnwemvdcirrxl/ProjectReferenceGuide-v2-Fig1.1-Screen-Shot-2022-08-02-at-10.09.01-PM.png?rlkey=sgwua6uzs4g9z8m3eq8webo2k&&raw=1) + -->
 _<p align="center">Fig 1.2 - Maximize on Play</p>_
 
 ### <a name="1a-inspector"></a> Inspector
