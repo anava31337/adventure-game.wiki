@@ -17,11 +17,11 @@
 - [Sprite Editor](#1a-sprite-editor)
 - [Creating Prefabs](#1a-creating-prefabs)
 
-### [Animations](#1b-animations)
+### [Working with Animations](#1b-working-with-animations)
 - [Adding an Animation Controller to a GameObject](#1b-adding-an-animation-controller-to-a-gameobject)
 - [Adding an Animation Layer](#1b-adding-an-animation-layer)
 - [Adding Animation Parameters to an Animation Controller](#1b-adding-animation-parameters-to-an-animation-controller)
-- [Creating Animations](#1b-creating-animations)
+- [Animations](#1b-animations)
 - [Attaching Animations to GameObject(s)](#1b-attaching-animations-to-gameobjects)
 - [Creating Animation Transitions](#1b-creating-animation-transitions)
 
@@ -142,12 +142,13 @@ Speaking of code that is written specifically for our game, there would also lik
 
 So, now we have our apple set exactly the way that we want all the apples in the game to behave. We can now make a [_**Prefab(s)**_](#_glossary-p-prefab) from it, so that when we generate our apples from the code that loads the game maps, and by extension the items and characters that inhabit the world, all the apples generated from that code will load a copy of this apple template or [_**Prefab**_](#_glossary-p-prefab). All we have to do to create a [_**Prefab**_](#_glossary-p-prefab), is to drag this ‘Apple’ [_**GameObject**_](#_glossary-g-gameobject) we have edited over from the [_**Hierarchy**_](#1a-hierarchy) tab into the [_**Project**_](#1a-project) tab in the appropriate folder. This is why the ‘Assets/Resources/Art’ folder and the ‘Assets/Resources/Prefabs’ folder are structured almost identically, because in Tiled we refer to the location of the art file to generate the Tiled map, but in Unity we load any ‘Objects’ as [_**Prefab(s)**_](#_glossary-p-prefab) so it is fairly simple to tell Unity where the [_**Prefab(s)**_](#_glossary-p-prefab) is located based on Tiled map data and the location of the art that Tiled is referring to.
 
-## <a name="1b-animations"></a> Animations
+## <a name="1b-working-with-animations"></a> Working with Animations
 Creating animations that can be used in-game is a bit of a tedious process but it is important to understand. Rarely will we ever actually animate a [_**GameObject**_](#_glossary-g-gameobject) from scratch. Most of the elements in the game that require animation are characters; NPCs, Enemies, etc.,. As such, once we have our Player character fully animated, we will use them as the base template for all other NPCs and any humanoid enemies too, though some enemies and NPCs might require additional animation work on a case by case basis as well.
 
-### <a name="1b-adding-an-animation-controller-to-a-gameobject"></a> Adding an Animation Controller to a GameObject
+### <a name="1b-animator"></a> Animator
 Before we can begin to actually animate anything, first the [_**GameObject**_](#_glossary-g-gameobject) we want to animate must have an an ‘Animator’ [_**Component**_](#_glossary-c-component) attached to that [_**GameObject**_](#_glossary-g-gameobject). To do this, ensure the [_**GameObject**_](#_glossary-g-gameobject) we are wanting to animate is selected, then in the [_**Inspector**_](#1a-inspector) tab, click on the 'Add Component' button and start typing 'Animator' into the search bar and then select it by clicking on it.
 
+### <a name="1b-adding-an-animation-controller-to-a-gameobject"></a> Adding an Animation Controller to a GameObject
 The ‘Animator’ [_**Component**_](#_glossary-c-component) must also have a corresponding ‘Animation Controller’ to reference. In order to achieve this, we must then create an Animation Controller for the [_**GameObject**_](#_glossary-g-gameobject). Navigate to the ‘Assets/Resources/Art/Animation Controllers’ folder in the [_**Project**_](#1a-project) tab. To create an Animation Controller for an NPC character, let us then navigate to the ‘Assets/Resources/Art/Animation Controllers/NPC’ folder. We can go ahead and right click anywhere in the empty space of the right area of the [_**Project**_](#1a-project) tab and select ‘Create>Animation Controller’, and go ahead and name the Animation Controller we just created ‘NPC-01’. 
 
 Now that we have an Animation Controller created for our NPC character, we can go ahead and attach it to a [_**GameObject**_](#_glossary-g-gameobject) by selecting the [_**GameObject**_](#_glossary-g-gameobject) in the [_**Hierarchy**_](#1a-hierarchy) tab or [_**Scene**_](#_glossary-s-scene) view, then dragging the ‘NPC-01’ Animation Controller we just created into the [_**Inspector**_](#1a-inspector) tab where the [_**Components**_](#_glossary-c-component) of the [_**GameObject**_](#_glossary-g-gameobject) can be viewed, to the ‘Controller’ field of the Animator [_**Component**_](#_glossary-c-component). Now, when we select that [_**GameObject**_](#_glossary-g-gameobject) and navigate to the ‘Animation’ tab (located just to the right of the [_**Scene**_](#_glossary-s-scene) tab) we can view the animations that are attached to that GameObject/Animation Controller, and any Animation Parameters that the Animation Controller has as well.
@@ -162,7 +163,7 @@ The code I have built to switch the animations works by changing the Animation b
 
 To add a new Parameter, all you have to do is navigate to the Animation tab, then below that you will see ‘Layer’ and ‘Parameter’. Select ‘Parameter’, and then click the + symbol to the lower right of the Parameter tab, and then select “Bool” and name the Parameter. Keep in mind the Parameter itself should have the exact same name as whatever the name of the Animation itself is or will be.
 
-### <a name="1b-creating-animations"></a> Creating Animations
+### <a name="1b-animations"></a> Animations
 So now that we have a ‘Base Layer‘ animation layer, and a Parameter for our animation, we can actually create an animation, and then attach some sprites to that animation. First, let’s create an Animation by navigating to the ‘Assets/Resources/Art/Animations/NPC‘ folder. Right click in the right area of the [_**Project**_](#1a-project) tab, inside the folder we just navigated to and select, ‘Create>Animation‘ and go ahead and name our Animation ‘WalkRight’, as seen in [Fig 1.4a](#Fig1.4a) and [Fig 1.4b](#Fig1.4b) below.
 
 <a name="Fig1.4a"></a>
