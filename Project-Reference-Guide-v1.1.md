@@ -270,7 +270,7 @@ Rotate an Object counter-clockwise: press ‘z’ + Shift keys while using the I
 ### <a name="2d1-map-properties"></a>Map Properties
 //Add text here describing how to alter map properties of a Tiled map...
 
-Creating A Game Build
+## Creating A Game Build
 //Add text here describing how to create build of the game for different platforms...
 
 # <a name="_glossary"></a> Glossary
