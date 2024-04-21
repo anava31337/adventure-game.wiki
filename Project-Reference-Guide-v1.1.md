@@ -220,10 +220,11 @@ First locate the most appropriate folder in the project to place the [_**Tileset
 The easiest way to split a [_**Tileset**_](#_glossary-t-tileset) up is by navigating to and selecting the [_**Tileset**_](#_glossary-t-tileset) art file in the [_**Project**_](#1a-project) tab. In the [_**Inspector**_](#1a-inspector) tab, make sure the art is set to ‘Multiple‘ and open up [_**Tileset**_](#_glossary-t-tileset) art in the Sprite Editor. Then from the Sprite Editor, in the top left of the select the ‘Slice’ option, then for Type, select ‘Grid by Cell Size’. In this case, our cell size will be 16x16, because that is the size of the tiles we are working with. So, then in the Pixel Size X and Y, enter 16. Also for [_**Tilesets**_](#_glossary-t-tileset), we always want to select ‘Keep Empty Rects’, we will also always set our Pivot Point to Center, and our method to Delete Existing. Then we just click ‘Slice’ and our art has been sliced!
 
 We will also need to actually create Tiles in Unity, so that they can be read by Unity in its native tile interface...
-//Add information about creating tiles here...
+//Add information about creating tiles in Unity here...
 
 ### <a name="2a-adding-a-new-tileset-in-tiled"></a> Adding a New Tileset in Tiled
-To add a new [_**Tileset**_](#_glossary-t-tileset) to Tiled, find the ... (Placeholder Text)
+To add a new [_**Tileset**_](#_glossary-t-tileset) to Tiled, find the ... 
+//Add text here describing how to add new Tilesets to Tiled...
 
 ### <a name="2a-placing-tiles-in-tiled"></a> Placing Tiles in Tiled
 Ensure the ‘Stamp Brush’ tool is the active selected tool, indicated by the stamp icon on the upper portion of the Tiled window interface as circled below. 
@@ -235,19 +236,19 @@ Rotate a Tile clockwise: press the ‘z’ key while using the Stamp Brush tool.
 Rotate a Tile counter-clockwise: press ‘z’ + Shift keys while using the Stamp Brush tool.
 
 ### <a name="2a-adding-tile-animations-in-tiled"></a> Adding Tile Animations in Tiled
-(Placeholder Text)
+//Add text here describing how to add Tile Animations in Tiled...
 
 ## <a name="2b-objects"></a> Objects
 ‘Objects’ in this sense are used to place things on the map that do not have the limitation of being bound to the map by tile size or even placement on the tile grid. This can range from things like simple art elements for example, perhaps an ‘object set’ of trees that vary in size and should not be bound to the map by placing them on specific tiles or tile coordinates. Also, anything which the Player interacts with that might require specific code in order to function as intended will likely also be considered an ‘Object’. For example, Items (both ‘Power Ups’ and ‘Inventory’ type items), or interactive elements in the environment. So, the apple example we looked at earlier is a good example of an Object.
 
 ### <a name="2b-adding-new-objects-in-unity"></a> Adding New Objects in Unity
-(Placeholder Text)
+//Add text here describing how to add new Objects in Tiled...
 
 ### <a name="2b-adding-an-object-set-in-tiled"></a> Adding an “Object” Set in Tiled
-(Placeholder Text)
+//Add text here describing how to add an Object set in Tiled...
 
 ### <a name="2b-placing-objects-in-tiled"></a> Placing Objects in Tiled
-(Placeholder Text)
+//Add text here describing how to place objects in Tiled...
 
 ### <a name="2b-flipping+rotating-objects-in-tiled"></a> Flipping/Rotating Objects in Tiled
 Flip an Object on the x-axis: press the ‘x’ key while using the Insert Tile tool.
@@ -258,19 +259,19 @@ Rotate an Object counter-clockwise: press ‘z’ + Shift keys while using the I
 ## <a name="2c-layer-properties"></a> Layer Properties
 
 ### <a name="2c-layer-opacity-and-color-tint-in-tiled"></a> Layer Opacity and Color Tint in Tiled
-(Placeholder Text)
+//Add text here describing how to set opacity and color tint to layers in Tiled...
 
 ### <a name="2c-parallax-scrolling-in-tiled"></a> Parallax Scrolling in Tiled
-(Placeholder Text)
+//Add text here describing how to set parallax scrolling in Tiled...
 
 ### <a name="2c-other-layer-properties-in-tiled"></a> Other Layer Properties in Tiled
 
 ## <a name="2d-map-properties"></a> Map Properties
 ### <a name="2d1-map-properties"></a>Map Properties
-(Placeholder Text)
+//Add text here describing how to alter map properties of a Tiled map...
 
 Creating A Game Build
-(Placeholder Text)
+//Add text here describing how to create build of the game for different platforms...
 
 # <a name="_glossary"></a> Glossary
 [//]: # (## <a name="_glossary-numerical"></a> 0#)
