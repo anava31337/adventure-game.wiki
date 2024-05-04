@@ -288,8 +288,8 @@ Rotate an Object counter-clockwise: press ‘z’ + Shift keys while using the I
 ## <a name="_glossary-a"></a> A
 ### <a name="_glossary-a-animation"></a> **Animation**
 An animation in this sense does not refer to just the sprites themselves which compose the animation, but rather a Unity construct to which sprites can be attached. An animation can be created by right-clicking in the empty space of the right area in the [_**Project**_](#1a-project) tab and selecting ‘Create>Animation’ (towards the bottom of that menu). Essentially an animation represents a collection of sprites, along with some other metadata which determines the 'Samples' (frames per second/speed) of the animation and other various information relevant to rendering or processing the animation.
-[//]: # (## <a name="_glossary-b"></a> B)
 
+[//]: # (## <a name="_glossary-b"></a> B)
 ## <a name="_glossary-c"></a> C
 ### <a name="_glossary-c-component"></a> **Component**
 A Component is a script which gives functionality to a GameObject. Unity comes installed with many standard Components. The most basic of which is the ‘Transform’ component. Every [_**GameObject**_](#_glossary-g-gameobject) automatically has a Transform component when they are created, which indicates its physical location in the Game World (an X/Y/Z coordinate used to position the [_**GameObject**_](#_glossary-g-gameobject) in the Game world). There are many other standard Components such as the SpriteRenderer, which renders a 2D image which most of our art assets will probably have. Any custom written scripts are also considered Components. You can learn more about individual Components and what they do in the Unity 2019.4 LTS Manual here [https://docs.unity3d.com/2019.4/Documentation/Manual/](https://docs.unity3d.com/2019.4/Documentation/Manual/)
