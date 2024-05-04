@@ -285,7 +285,7 @@ Rotate an Object counter-clockwise: press ‘z’ + Shift keys while using the I
 
 # <a name="_glossary"></a> Glossary
 [//]: # (## <a name="_glossary-numerical"></a> 0#)
-# (## <a name="_glossary-a"></a> A)
+## <a name="_glossary-A"></a> A
 ### <a name="_glossary-a-animation"></a> **Animation**
 An animation in this sense does not refer to just the sprites themselves which compose the animation, but rather a Unity construct to which sprites can be attached. An animation can be created by right-clicking in the empty space of the right area in the [_**Project**_](#1a-project) tab and selecting ‘Create>Animation’ (towards the bottom of that menu). Essentially an animation represents a collection of sprites, along with some other metadata which determines the 'Samples' (frames per second/speed) of the animation and other various information relevant to rendering or processing the animation.
 [//]: # (## <a name="_glossary-b"></a> B)
