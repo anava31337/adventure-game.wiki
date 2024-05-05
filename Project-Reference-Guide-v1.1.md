@@ -76,7 +76,7 @@ These are the most basic and important elements of navigating the Unity interfac
 - [Components](#1a-components)
 - [Status Bar](#1a-status-bar)
 - [Animator](#1b-animator)
-- [Animations](#1b-animations)
+- [Animations](#1b-animation)
 
 ### <a name="1a-scene"></a> Scene
 [_**Scene**_](#_glossary-s-scene) view is where we can move and manipulate [_**GameObject(s)**_](#_glossary-g-gameobject) in the physical space of the ‘game world’. Almost everything in Unity is considered a [_**GameObject**_](#_glossary-g-gameobject). If it’s in the game, chances are it is derived from a [_**GameObject**_](#_glossary-g-gameobject). They are essentially the building blocks of making games in Unity. A [_**Prefab(s)**_](#_glossary-p-prefab) is very similar, except that it has been predefined by the user to always behave in a specific way or perform a specific function. [_**GameObject(s)**_](#_glossary-g-gameobject) and [_**Prefab(s)**_](#_glossary-p-prefab) can be dragged and dropped from the [_**Project**_](#1a-project) tab directly into the [_**Scene**_](#_glossary-s-scene) view/Game World.
