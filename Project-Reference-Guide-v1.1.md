@@ -255,7 +255,7 @@ Rotate a Tile clockwise: press the ‘z’ key while using the Stamp Brush tool.
 Rotate a Tile counter-clockwise: press ‘z’ + Shift keys while using the Stamp Brush tool.
 
 ### <a name="2a-adding-tile-animations-in-tiled"></a> Adding Tile Animations in Tiled
-//Add text here describing how to add Tile Animations in Tiled...
+Adding Tile Animations in Tiled is fairly easy. Select the [_**Tileset**_](#_glossary-t-tileset) in Tiled you want to create the Animation from in the Tilesets window, and at the bottom of the Tilesets window there is an 'Edit Tileset' icon which when clicked will open the [_**Tileset**_](#_glossary-t-tileset) in a new tab in Tiled. From that window, there is a 'Tile Animation Editor' icon which resembles a film camera. Click on that icon which will open up the Tiled Editor Animation window in which you can see the Tiles in the [_**Tileset**_](#_glossary-t-tileset) in the right side of the window and an empty box on the left wise of the window. When you double click on a Tile in the right side of the window, it will appear in the left side of the window and be added to the Tile Animation. You can also adjust the duration of the frame of animation by either clicking to the right of the tile animation frame where the number is and inputting a number, or by tweaking the number in the area above the box with the tile animation frames are. Then to place the tile animation on the map,
 
 ## <a name="2b-objects"></a> Objects
 ‘Objects’ in this sense are used to place things on the map that do not have the limitation of being bound to the map by tile size or even placement on the tile grid. This can range from things like simple art elements for example, perhaps an ‘object set’ of trees that vary in size and should not be bound to the map by placing them on specific tiles or tile coordinates. Also, anything which the Player interacts with that might require specific code in order to function as intended ([_**Prefab**_](#_glossary-p-prefab)) will likely also be considered an ‘Object’. For example, Items (both ‘Power Ups’ and ‘Inventory’ type items), or interactive elements in the environment such as doors, switches, etc.,. So, the 'Apple' example we looked at earlier is a good example of an Object in this sense.
@@ -266,12 +266,14 @@ Just like Tiles, we should first import the artwork into Unity before creating a
 In order to create the Object in Unity, we essentially just need to create a [_**Prefab(s)**_](#_glossary-p-prefab) for the Object. So first need to import the art for the Object and place it in the appropriate folder, which will be one of the subfolders of the ‘...Assets/Resources/Art/...’ folder, then drag and drop it from the [_**Project**_](#1a-project) tab into the [_**Hierarchy**_](#1a-hierarchy) or [_**Scene**_](#_glossary-s-scene) tab, as described in the [Creating Prefabs](#1a-creating-prefabs) section. Once the [_**GameObject**_](#_glossary-g-gameobject) exists in the current [_**Scene**_](#_glossary-s-scene), we can then drag it back from the 
 [_**Hierarchy**_](#1a-hierarchy) or [_**Scene**_](#_glossary-s-scene) tab back into the [_**Project**_](#1a-project) tab but instead of putting it into the ‘...Assets/Resources/Art/...’ subfolder where we placed the art, we are going to place it into the corresponding ‘...Assets/Resources/Prefabs/...’ subfolder. Eventually, we will likely add a Sprite Atlas for Items, a Sprite Atlas for aesthetic Objects (such as environmental objects that the Player cannot interact with, etc., but for now this is unnecessary. We can work on this after the project has come together more.
 
-
 ### <a name="2b-adding-an-object-set-in-tiled"></a> Adding an “Object” Set in Tiled
-//Add text here describing how to add an Object set in Tiled...
+To create an Object set in Tiled, we need to create a new Tileset but in the 'Type' field instead of 'Based on Tileset Image' we need to select 'Collection of Images', and be sure to select 'Embed in Map' also. Object sets should be logically based on types of Objects to some extent where possible. For example, in our 'AdventureWaterfall1' map, we have an Object set for 'Items' which consists of any Items the Player can interact with. We also have another Object set for '#Tools' which consists of things which serve a purpose for development but shouldn't be apparent or visible to the player themselves, such as entry points, portals, etc.,. 
 
 ### <a name="2b-placing-objects-in-tiled"></a> Placing Objects in Tiled
-//Add text here describing how to place objects in Tiled...
+In order to place an Object onto a map, first we need to create an Object Layer by going to the Layer window and selecting the 'New Layer' icon towards the bottom of that area. After we create the Object Layer that we want to place our Objects on, make sure it is selected and then make sure the Object Tileset is selected in the Tilesets window. However, instead of using the 'Stamp Brush' tool, we want to make sure we have the 'Place Tile' tool selected in the Toolbar at the top which is indicated in Fig below. We also want to ensure that we have 'View/Snapping/Snap to Pixels' checked in the Application menu at the Top as indicated in Fig below. Even though we have 'Snap to Pixels' selected, it will base that off fof the center point of the object so if our height or width of the object is an odd number, the snapping will be off by a half pixel, which we can compensate for by padding the art a bit on the sides if desired to have placement exact but doesn't really matter all that much in the big picture.
+
+//Add Fig here showing the 'Place Tile' tool
+//Add Fig showing Snap to pixels
 
 ### <a name="2b-flipping+rotating-objects-in-tiled"></a> Flipping/Rotating Objects in Tiled
 Flip an Object on the x-axis: press the ‘x’ key while using the Insert Tile tool.
@@ -285,12 +287,13 @@ Rotate an Object counter-clockwise: press ‘z’ + Shift keys while using the I
 ## <a name="2c-layer-properties"></a> Layer Properties
 
 ### <a name="2c-layer-opacity-and-color-tint-in-tiled"></a> Layer Opacity and Color Tint in Tiled
-//Add text here describing how to set opacity and color tint to layers in Tiled...
+In addition to all of the ways we can edit tiles and objects individually, we can also apply certain properties to Layers as well, including Layer Opacity and Color Tint, which is fairly easy to do. Just select the layer in the Layer window, and in the Properties window, we can see several attributes such as 'Name', 'Class' 'Visible', etc.,. If a layer has an 'Opacity' of 1.0, that is full opacity. To adjust it, simply click in the field where the '1.0' is and set it to whatever you like. You can also adjust the Color Tint of the layer similarly, except there it will say 'Not Set' (unless it has been already set to a certain tint, in which case an array of RGBA values will appear here, such as (255, 0, 0 255) which is a full red tint). To the left of the Tint Color field is a small arrow which when clicked will open the 'Red', 'Green' and 'Blue' fields which can be adjusted as desired. 
 
 ### <a name="2c-parallax-scrolling-in-tiled"></a> Parallax Scrolling in Tiled
 //Add text here describing how to set parallax scrolling in Tiled...
 
 ### <a name="2c-other-layer-properties-in-tiled"></a> Other Layer Properties in Tiled
+
 
 ## <a name="2d-map-properties"></a> Map Properties
 ### <a name="2d1-map-properties"></a>Map Properties
