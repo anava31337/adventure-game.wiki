@@ -170,7 +170,7 @@ The code we have in the projects works by switching the [_**Animation(s)**_](#_g
 To add a new Parameter, all you have to do is navigate to the [_**Animator**_](#1b-animator) tab, then below that you will see ‘Layer’ and ‘Parameter’. Select ‘Parameter’, and then click the + symbol to the lower right of the Parameter tab, and then select “Bool” (True/False) and name the Parameter. Keep in mind the Parameter itself should have the exact same name as whatever the name of the [_**Animation**_](#1b-animation) itself is or will be. So now that we have a ‘Base Layer‘ animation layer, and a Parameter for our animation, we can actually create an animation, and then attach some sprites to that animation. 
 
 ### <a name="1b-animation"></a> Animation
-Now finally, let’s actually create an [_**Animation**_](#_glossary-a-animation). An [_**Animation**_](#_glossary-a-animation) is an asset that we create from Unity, meaning that there is an actual file that references that specific [_**Animation**_](#1b-animation). All of our animations should be created/placed in the ‘Assets/Resources/Art/Animations‘ folder. In this case, we are creating animations for our 'NPC001' character so we should also navigate to the ‘Assets/Resources/Art/Animations/NPCs‘ subfolder. Once we have done so, right click in the right area of the [_**Project**_](#1a-project) tab and select ‘Create>Animation‘ and go ahead and name our [_**Animation**_](#_glossary-a-animation) ‘WalkRight’, as seen in [Fig 1.4a](#Fig1.4a) and [Fig 1.4b](#Fig1.4b) below.
+Now finally, let’s actually create an [_**Animation**_](#_glossary-a-animation). An [_**Animation**_](#_glossary-a-animation) is an asset that we create from Unity, meaning that there is an actual file that references that specific [_**Animation**_](#1b-animation). All of our animations should be created/placed in the ‘Assets/Resources/Art/Animations‘ folder. In this case, we are creating an [_**Animation**_](#_glossary-a-animation) for our 'NPC001' character so we should also navigate to the ‘Assets/Resources/Art/Animations/NPCs‘ subfolder. Once we have done so, right click in the right area of the [_**Project**_](#1a-project) tab and select ‘Create>Animation‘ and go ahead and name our [_**Animation**_](#_glossary-a-animation) ‘WalkRight’, as seen in [Fig 1.4a](#Fig1.4a) and [Fig 1.4b](#Fig1.4b) below.
 
 <a name="Fig1.4a"></a>
 ![Image](https://www.dropbox.com/scl/fi/xgk86rfwalokm47okyhkz/ProjectReferenceGuide-v2-Fig1.4a-Screen-Shot-2022-12-31-at-1.39.23-PM.png?rlkey=zm9v2420rmq1ev83b3ctnfvjb&raw=1)
@@ -237,13 +237,13 @@ Then we will need to drag the artwork for the Tiles into the grid area of the Ti
 
 //Add Fig here showing the Sprite Atlas settings
 
-
 ### <a name="2a-adding-a-new-tileset-in-tiled"></a> Adding a New Tileset in Tiled
-To add a new [_**Tileset**_](#_glossary-t-tileset) to Tiled, first find the artwork in Unity that we want to make a tileset from.
-//Add text here describing how to add new Tilesets to Tiled...
+To add a new [_**Tileset**_](#_glossary-t-tileset) to Tiled, first find where the artwork is located in Unity that we want to make a [_**Tileset**_](#_glossary-t-tileset) from. In Tiled, we have several options for adding a new Tileset. We can navigate to the Application window, and select 'File/New/New Tileset...'. There is also a 'New' icon in the Toolbar at the top of the Tiled menu which you can click and create a 'New Tileset' (or a 'New Map'). There is also a 'New Tileset' icon in the Tilsets Toolbar. 
 
 ### <a name="2a-placing-tiles-in-tiled"></a> Placing Tiles in Tiled
-Ensure the ‘Stamp Brush’ tool is the active selected tool, indicated by the stamp icon on the upper portion of the Tiled window interface as circled below. 
+Ensure the ‘Stamp Brush’ tool is the active selected tool, indicated by the stamp icon on the upper portion of the Tiled Toolbar as circled in the Fig below. Also make sure you have the correct Layer you wish to place the Tiles onto selected in the Layers Window, and that you have selected the correct Tile you wish to place in the Tilesets window.
+
+//Add Fig here showing the Stamp Brush circled
 
 ### <a name="2a-flipping+rotating-tiles-in-tiled"></a> Flipping/Rotating Tiles in Tiled
 Flip a Tile on the x-axis: press the ‘x’ key while using the Stamp Brush tool.
@@ -326,7 +326,7 @@ A Prefab is an extension of a [_**GameObject**_](#_glossary-g-gameobject) that h
 A Scene is essentially the equivalent of a level. Each Scene is loaded from the project separately. Scenes should be named the same name as the Tiled map upon which they are based. For example if the name of the Tiled map is “Dungeon1.json“, the Scene should be named “Dungeon1“. The reason being that the MapManager script uses the Scene name to load the appropriate map from the ‘...Assets/Resources/Maps’ folder.
 ## <a name="_glossary-t"></a> T
 ### <a name="_glossary-t-tileset"></a> **Tileset**
-A collection of tiles contained in a single ‘.png’ file. Tilesets are split when importing into Tiled / Unity respectively. Standard tile size for our project is 16 x 16 pixels. No spacing between tiles in the art file. “Blank” or “empty” tiles (a completely transparent area devoid of any pixels in a single tile area) in the Tileset are also considered tiles and will be assigned a number ID/index of their own up splitting the Tileset.
+A collection of tiles contained in a single ‘.png’ file. Tilesets are split when importing into Tiled / Unity respectively. Standard tile size for our project is 16 x 16 pixels. No spacing between tiles in the art file. “Blank” or “empty” tiles (a completely transparent area devoid of any pixels in a single tile area) in the Tileset are also considered tiles and will be assigned a number ID/index of their own upon splitting the Tileset.
 
 [//]: # (## <a name="_glossary-u"></a> U)
 [//]: # (## <a name="_glossary-v"></a> V)
