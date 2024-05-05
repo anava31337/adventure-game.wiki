@@ -247,18 +247,23 @@ Ensure the ‘Stamp Brush’ tool is the active selected tool, indicated by the 
 
 ### <a name="2a-flipping+rotating-tiles-in-tiled"></a> Flipping/Rotating Tiles in Tiled
 Flip a Tile on the x-axis: press the ‘x’ key while using the Stamp Brush tool.
+
 Flip a Tile on the y-axis: press the ‘y’ key while using the Stamp Brush tool.
+
 Rotate a Tile clockwise: press the ‘z’ key while using the Stamp Brush tool.
+
 Rotate a Tile counter-clockwise: press ‘z’ + Shift keys while using the Stamp Brush tool.
 
 ### <a name="2a-adding-tile-animations-in-tiled"></a> Adding Tile Animations in Tiled
 //Add text here describing how to add Tile Animations in Tiled...
 
 ## <a name="2b-objects"></a> Objects
-‘Objects’ in this sense are used to place things on the map that do not have the limitation of being bound to the map by tile size or even placement on the tile grid. This can range from things like simple art elements for example, perhaps an ‘object set’ of trees that vary in size and should not be bound to the map by placing them on specific tiles or tile coordinates. Also, anything which the Player interacts with that might require specific code in order to function as intended will likely also be considered an ‘Object’. For example, Items (both ‘Power Ups’ and ‘Inventory’ type items), or interactive elements in the environment. So, the apple example we looked at earlier is a good example of an Object.
+‘Objects’ in this sense are used to place things on the map that do not have the limitation of being bound to the map by tile size or even placement on the tile grid. This can range from things like simple art elements for example, perhaps an ‘object set’ of trees that vary in size and should not be bound to the map by placing them on specific tiles or tile coordinates. Also, anything which the Player interacts with that might require specific code in order to function as intended ([_**Prefab**_](#_glossary-p-prefab)) will likely also be considered an ‘Object’. For example, Items (both ‘Power Ups’ and ‘Inventory’ type items), or interactive elements in the environment such as doors, switches, etc.,. So, the 'Apple' example we looked at earlier is a good example of an Object in this sense.
 
 ### <a name="2b-adding-new-objects-in-unity"></a> Adding New Objects in Unity
-//Add text here describing how to add new Objects in Tiled...
+Just like Tiles, we should first import the artwork into Unity before creating an Object set in Tiled and placing the Object into the map. However, unlike Tiles, we should save each Object individually rather than saving all of them together into one .png file, they should each have their own .png file essentially.
+
+In order to create the Object in Unity, we first need to import the art for the Object and place it in the appropriate folder, which will be one of the subfolders of the 
 
 ### <a name="2b-adding-an-object-set-in-tiled"></a> Adding an “Object” Set in Tiled
 //Add text here describing how to add an Object set in Tiled...
@@ -268,8 +273,11 @@ Rotate a Tile counter-clockwise: press ‘z’ + Shift keys while using the Stam
 
 ### <a name="2b-flipping+rotating-objects-in-tiled"></a> Flipping/Rotating Objects in Tiled
 Flip an Object on the x-axis: press the ‘x’ key while using the Insert Tile tool.
+
 Flip an Object on the y-axis: press the ‘y’ key while using the Insert Tile tool.
+
 Rotate an Object clockwise: press the ‘z’ key while using the Insert Tile tool.
+
 Rotate an Object counter-clockwise: press ‘z’ + Shift keys while using the Insert Tile tool.
 
 ## <a name="2c-layer-properties"></a> Layer Properties
