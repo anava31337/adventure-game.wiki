@@ -1,6 +1,6 @@
 ![Project Reference Guide v2.0](https://www.dropbox.com/s/8gaqs5lsl30318s/Screen%20Shot%202023-05-22%20at%209.11.10%20PM%20%40%20300ppi.png?raw=1)
 
- _Note: The project now runs on **Unity 2022.3.52f1** (updated from 2019.4.28f1); the interface is nearly identical, so all the original instructions still apply._
+ _Note: The project now runs on **Unity 2022.3.52f1** (up from 2019.4.28f1); the interface is nearly identical, so all the original instructions still apply._
 
 
 <!---
@@ -24,7 +24,7 @@
 - [Adding an Animation Controller to a GameObject](#1b-adding-an-animation-controller-to-a-gameobject)
 - [Adding an Animation Layer](#1b-adding-an-animation-layer)
 - [Adding Animation Parameters to an Animation Controller](#1b-adding-animation-parameters-to-an-animation-controller)
-- [Animations](#1b-animations)
+- [Animations](#1b-animation)
 - [Attaching Animations to GameObject(s)](#1b-attaching-animations-to-gameobjects)
 - [Creating Animation Transitions](#1b-creating-animation-transitions)
 
@@ -50,7 +50,7 @@
 ### [Map Properties](#2d-map-properties)
 - [Map Properties](#2d1-map-properties)
 
-## [The Dialogue Tree Editor](#3-dialogue-tree-editor)
+## [Dialogue Tree Editor](#3-dialogue-tree-editor)
 ### [Opening the Editor](#3a-opening)
 ### [Anatomy of the Editor Window](#3b-anatomy)
 ### [Building a Conversation](#3c-building)
@@ -331,7 +331,7 @@ We can also set other various properties in the Layer Properties such as 'Name',
 ### <a name="2d1-map-properties"></a>Map Properties
 In addition to Tile Properties and Layer Properties, we can also set certain properties to the Map itself, though we don't really have a need to do so in most cases. You might find some use of altering the 'Parallax Origin' at some point. We also want to make sure that our 'Tile Layer Format' property is set to 'CSV', our 'Tile Render Order' is set to 'Right Down' and our 'Compression Level' is set to -1. You shouldn't use the 'Background Color' property to actually set the background color though because the code that renders the map into Unity doesn't read this value in at this point. Rather you should use the 'SKY' layer and paint the entire layer with the blank white tile from the Blank tileset and alter the 'Color Tint' of the Layer accordingly.
 
-# <a name="3-dialogue-tree-editor"></a> The Dialogue Tree Editor
+# <a name="3-dialogue-tree-editor"></a> Dialogue Tree Editor
 
 The Dialogue Tree Editor is a custom window built right into Unity for writing conversations. Instead of editing text in a script or a spreadsheet, you lay out a conversation visually as a flowchart — boxes of dialogue connected by lines, with branching player choices. This is probably the tool you'll spend the most time in when writing the story, so it's worth getting comfortable with.
 
@@ -420,7 +420,7 @@ The editor warns you with a small "● Unsaved changes" note when you have work 
 
 Once a conversation is saved, you attach it to a character in the world. An [_**NPC**_](#_glossary2-npc) [_**GameObject**_](#_glossary-g-gameobject) has two relevant [_**Components**_](#_glossary-c-component):
 
-- **NPC** — holds the character's canonical **Character Name** and **Character Icon** (portrait). These are the fallback values the dialogue editor uses when a conversation doesn't override them.
+- **NPC** — holds the character's canonical **Character Name** and **Character Icon** (portrait). These are the fallback values the Dialogue Editor uses when a conversation doesn't override them.
 - **NPCDialogue** — has a **Dialogue Tree Json** field. Drag your saved `.json` conversation file from the [_**Project**_](#1a-project) tab into this field.
 
 That's it — the NPC now has that conversation. Because the name and portrait live on the NPC, you can reuse the same dialogue file logic across characters and let each one supply its own identity.
