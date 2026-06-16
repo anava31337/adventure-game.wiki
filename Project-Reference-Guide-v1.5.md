@@ -1,4 +1,7 @@
-![Project Reference Guide v1.1](https://www.dropbox.com/s/8gaqs5lsl30318s/Screen%20Shot%202023-05-22%20at%209.11.10%20PM%20%40%20300ppi.png?raw=1)
+![Project Reference Guide v2.0](https://www.dropbox.com/s/8gaqs5lsl30318s/Screen%20Shot%202023-05-22%20at%209.11.10%20PM%20%40%20300ppi.png?raw=1)
+
+ _Note: The project now runs on **Unity 2022.3.52f1** (up from 2019.4.28f1); the interface is nearly identical, so all the original instructions still apply.
+
 
 <!---
 # Contents
@@ -25,7 +28,7 @@
 - [Attaching Animations to GameObject(s)](#1b-attaching-animations-to-gameobjects)
 - [Creating Animation Transitions](#1b-creating-animation-transitions)
 
-## [Creating & Editing Maps](#2-creating-&-editing-maps)
+## [Creating & Editing Maps](#2-creating+editing-maps)
 ### [Tiles](#2a-tiles)
 - [Adding a New Tileset in Unity](#2a-adding-a-new-tileset-in-unity)
 - [Adding a New Tileset in Tiled](#2a-adding-a-new-tileset-in-tiled)
@@ -47,7 +50,38 @@
 ### [Map Properties](#2d-map-properties)
 - [Map Properties](#2d1-map-properties)
 
-## [Creating A Game Build](#3-creating-a-game-build)
+## [The Dialogue Tree Editor](#3-dialogue-tree-editor)
+### [Opening the Editor](#3a-opening)
+### [Anatomy of the Editor Window](#3b-anatomy)
+### [Building a Conversation](#3c-building)
+### [Connecting Nodes & Options](#3d-connecting)
+### [Character Names & Portraits](#3e-character)
+### [Quest Events on Nodes](#3f-quest-events)
+### [Saving & Loading Dialogue Trees](#3g-saving)
+### [Putting a Conversation on an NPC](#3h-npc)
+
+## [Terrain Effects](#4-terrain)
+### [Surface Terrain vs. Volume Terrain](#4a-surface-vs-volume)
+### [Creating a Terrain Modifier](#4b-creating-modifier)
+### [Applying Surface Terrain](#4c-surface)
+### [Applying Volume Terrain (Water, Quicksand)](#4d-volume)
+### [Swimming](#4e-swimming)
+
+## [Player Abilities](#5-player-abilities)
+### [How Abilities Work](#5a-how)
+### [The Whip / Hookshot](#5b-whip)
+### [The Bow & Arrow](#5c-bow)
+### [Hook Points](#5d-hookpoints)
+
+## [Enemy Behaviors](#6-enemy-behaviors)
+### [Mixing & Matching Behaviors](#6a-mixing)
+### [Movement: Patrol, Jump, LedgeStop](#6b-movement)
+### [Awareness: Sight, Chase, Flee](#6c-awareness)
+### [Combat: Projectile, Swing, ContactDamage](#6d-combat)
+### [Reactions: HealthState, SpawnEnemy](#6e-reactions)
+### [Wiring Behaviors Together with Events](#6f-events)
+
+## [Creating A Game Build](#7-game-build)
 
 ## [Glossary](#_glossary)
 -->
@@ -56,8 +90,8 @@
 
 ## <a name="1a-useful-links"></a> Useful Links
 - [Tiled Map Editor Documentation](https://doc.mapeditor.org/en/stable/)
-- [Unity 2019.4 User Manual](https://docs.unity3d.com/2019.4/Documentation/Manual/index.html)
-- [Unity 2019.4 Scripting API](https://docs.unity3d.com/2019.4/Documentation/ScriptReference/index.html)
+- [Unity 2022.3 User Manual](https://docs.unity3d.com/2022.3/Documentation/Manual/index.html)
+- [Unity 2022.3 Scripting API](https://docs.unity3d.com/2022.3/Documentation/ScriptReference/index.html)
 
 ## <a name="1a-working-in-unity"></a> Working in Unity
 ### <a name="1a-navigating-the-interface"></a> Navigating the Interface
@@ -295,53 +329,319 @@ We can also set other various properties in the Layer Properties such as 'Name',
 
 ## <a name="2d-map-properties"></a> Map Properties
 ### <a name="2d1-map-properties"></a>Map Properties
-In addition to Tile Properties and Layer Properties, we can also set certain properties to the Map itself, though we don't really have a need to do so in most cases. You might find some use of altering the 'Parallax Origin' at some point. We also want to make sure that our 'Tile Layer Format' property is set to 'CSV', our 'Tile Render Order' is set to 'Right Down' and our 'Compression Level' is set to -1. You shouldn't use the 'Background Color' property to actually set the background color though because the code that renders the map into Unity doesn't read this value in at this point. Rather you should use the 'SKY' layer and paint the entire layer with the blank white tile from the Blank tileset and alter the 'Color Tint' of the Layer accordingly. 
+In addition to Tile Properties and Layer Properties, we can also set certain properties to the Map itself, though we don't really have a need to do so in most cases. You might find some use of altering the 'Parallax Origin' at some point. We also want to make sure that our 'Tile Layer Format' property is set to 'CSV', our 'Tile Render Order' is set to 'Right Down' and our 'Compression Level' is set to -1. You shouldn't use the 'Background Color' property to actually set the background color though because the code that renders the map into Unity doesn't read this value in at this point. Rather you should use the 'SKY' layer and paint the entire layer with the blank white tile from the Blank tileset and alter the 'Color Tint' of the Layer accordingly.
 
-## Creating A Game Build
+# <a name="3-dialogue-tree-editor"></a> The Dialogue Tree Editor
+
+The Dialogue Tree Editor is a custom window built right into Unity for writing conversations. Instead of editing text in a script or a spreadsheet, you lay out a conversation visually as a flowchart — boxes of dialogue connected by lines, with branching player choices. This is probably the tool you'll spend the most time in when writing the story, so it's worth getting comfortable with.
+
+## <a name="3a-opening"></a> Opening the Editor
+
+Open the editor from the Application menu at the top of Unity. There will be a menu entry for the Dialogue Tree Editor (look under the custom tools menu). Clicking it opens the editor in its own window, which you can dock anywhere in the Unity layout just like the [_**Scene**_](#1a-scene) or [_**Inspector**_](#1a-inspector) tabs.
+
+//Add Fig here showing the menu entry to open the Dialogue Tree Editor
+
+## <a name="3b-anatomy"></a> Anatomy of the Editor Window
+
+The window is split into two areas. The large area on the left is the **graph** — this is your canvas where the conversation is laid out. The panel on the right (about a third of the window) is where all the buttons, settings, and properties live.
+
+<a name="Fig3.1"></a>
+//Add Fig here showing the full editor window with the graph on the left and panel on the right
+_<p align="center">Fig 3.1 - The Dialogue Tree Editor</p>_
+
+In the graph you'll see two kinds of boxes, which we call [_**Nodes**_](#_glossary2-node):
+
+- **Dialogue Nodes** (red header) — a single thing a character says.
+- **Dialogue Options** (teal header) — a choice the player can pick in response.
+
+The very first Dialogue Node in a conversation is the **Root** (orange header) — it's where the conversation begins.
+
+Moving around the graph works like you'd expect from Tiled or any map tool:
+- **Pan**: hold the middle mouse button (or Alt + drag) and move the mouse.
+- **Zoom**: scroll the mouse wheel, or use the ⊖ / ⊕ buttons.
+- **Select** a node: click it. The right panel then shows that node's properties.
+
+The right panel is organized into labelled sections — **History** (undo/redo), **Tree Operations** (new/load/save), **Nodes & Connections** (adding and linking boxes), **Tree Settings**, **Layout Spacing**, and the **Node Properties** for whatever you've selected.
+
+## <a name="3c-building"></a> Building a Conversation
+
+To start a fresh conversation, click **New Tree** in the **Tree Operations** section. You'll get a single Root node to begin from.
+
+To add more to the conversation, use the two buttons in the **Nodes & Connections** section:
+- **Add Dialogue Node** — adds a new line of speech.
+- **Add Dialogue Option** — adds a new player choice.
+
+When you select a Dialogue Node, the **Node Properties** section on the right lets you type the **Dialogue Text** (what the character actually says). When you select a Dialogue Option, you type the **Option Text** (what the player chooses).
+
+If the layout gets messy as you add boxes, click the **Layout** button and the editor will automatically arrange everything into a tidy top-to-bottom flow. The **Layout Spacing** section has two sliders — **Horizontal Gap** and **Vertical Gap** — that control how much breathing room there is between boxes when you auto-arrange.
+
+## <a name="3d-connecting"></a> Connecting Nodes & Options
+
+A conversation is just boxes connected by lines. The lines show the flow: which line of dialogue leads to which, and which choices branch off where. There are a few simple rules the editor enforces so you can't make an invalid conversation:
+
+- A Dialogue Node can lead **either** straight to another Dialogue Node (a continuing line of speech) **or** to a set of Dialogue Options (giving the player a choice) — but not both at once.
+- A Dialogue Option always leads to another Dialogue Node (the response to that choice).
+
+To connect two boxes, select the box you want to connect **from**, then click the **Connect Node** button (there's one in the right panel and one in the toolbar at the top of the graph — they do the same thing). A line will appear following your cursor. Then click the box you want to connect **to**, and the connection is made. To remove a connection, select a box and use **Disconnect Node**.
+
+There's a limit on how many Options a single Node can offer, set by the **Max Options Per Node** slider in **Tree Settings** (default is a handful — raise it if a moment in the story needs more choices).
+
+//Add Fig here showing a connection line being drawn between two nodes
+
+## <a name="3e-character"></a> Character Names & Portraits
+
+Every conversation can show a character's name and a portrait image next to the dialogue. There are a few layers to how this is decided, which sounds more complicated than it is. Think of it as "most specific wins":
+
+- **Per-node**: an individual Dialogue Node can override the portrait (the **Icon Override** field in Node Properties). This is handy if a character's expression changes mid-conversation — a happy portrait on one line, an angry one on the next.
+- **Per-tree**: in **Tree Settings**, the **Default Character Name** and **Default Portrait Icon** apply to the whole conversation. Setting a Default Character Name here is a nice way to give a character a temporary nickname just for one conversation.
+- **From the NPC**: if you leave the above blank, the name and portrait fall back to whatever is set on the [_**NPC**_](#_glossary2-npc) itself (more on that in [Putting a Conversation on an NPC](#3h-npc)).
+
+So in the common case you don't set any of this in the editor at all — you just let it pull from the NPC. You only fill in names and portraits here when you want to override the default for a specific conversation or a specific line.
+
+## <a name="3f-quest-events"></a> Quest Events on Nodes
+
+This is how the story actually _does_ things. Any Dialogue Node or Dialogue Option can carry **Quest Events** — instructions that fire when the player reaches that node or picks that option. Right now the two main events are **Start Quest** and **Complete Quest**.
+
+When you select a node or option, scroll the Node Properties to the **Quest Events** section and click **+ Add Quest Event**. You'll get a dropdown to pick the event type (start or complete) and a field to pick which quest it affects.
+
+If a [_**Quest Database**_](#_glossary2-questdb) exists in the project, the quest field becomes a convenient dropdown list of all defined quests. If there isn't one yet, you'll get a plain text field to type a quest ID into, plus a **Create Quest Database…** button that makes one for you.
+
+A practical example: on the Dialogue Option where the player says "Yes, I'll help you," you'd add a **Start Quest** event pointing at the relevant quest. On the Node where the quest-giver says "You did it, thank you!", you'd add a **Complete Quest** event. That's the entire loop — no code.
+
+//Add Fig here showing the Quest Events section with the dropdown
+
+## <a name="3g-saving"></a> Saving & Loading Dialogue Trees
+
+Conversations are saved as **.json** files, the same format Tiled uses for maps, so they're easy to keep track of. Use **Save** (or **Save As…**) in the **Tree Operations** section. Save your dialogue files into the `Assets/Resources/Dialogue Trees` folder so the game can find and load them.
+
+The editor warns you with a small "● Unsaved changes" note when you have work that hasn't been saved yet, and it'll prompt you if you try to close with unsaved changes. Standard shortcuts work too — Ctrl+S to save, Ctrl+Z / Ctrl+Y to undo and redo.
+
+## <a name="3h-npc"></a> Putting a Conversation on an NPC
+
+Once a conversation is saved, you attach it to a character in the world. An [_**NPC**_](#_glossary2-npc) [_**GameObject**_](#_glossary-g-gameobject) has two relevant [_**Components**_](#_glossary-c-component):
+
+- **NPC** — holds the character's canonical **Character Name** and **Character Icon** (portrait). These are the fallback values the dialogue editor uses when a conversation doesn't override them.
+- **NPCDialogue** — has a **Dialogue Tree Json** field. Drag your saved `.json` conversation file from the [_**Project**_](#1a-project) tab into this field.
+
+That's it — the NPC now has that conversation. Because the name and portrait live on the NPC, you can reuse the same dialogue file logic across characters and let each one supply its own identity.
+
+A nice detail worth knowing: the **NPC** component also has an **Is Hostile** checkbox. An NPC can be peaceful (gives dialogue) or hostile (behaves like an enemy and can be hit), and this can even be flipped during the game — for instance, a friendly character who turns against the player partway through a quest.
+
+---
+
+# <a name="4-terrain"></a> Terrain Effects
+
+Terrain effects change how the player moves through different parts of the world — sliding on ice, slogging through sand, swimming in water, sinking in quicksand. The whole system is data-driven, which means you create a little settings asset for each kind of terrain and then apply it wherever you want, without writing code.
+
+## <a name="4a-surface-vs-volume"></a> Surface Terrain vs. Volume Terrain
+
+There are two flavors of terrain, and the difference matters:
+
+- **Surface terrain** is something the player walks **on top of** — like an icy floor or a sandy path. The effect happens because the player is standing on that surface.
+- **Volume terrain** is a space the player moves **through** — like a body of water or a pit of quicksand. The effect happens because the player is inside that area.
+
+Water is the clearest example of why we need both: a lake isn't a floor you stand on, it's a volume you're submerged in. Walking on ice is the opposite — it's purely about the surface under your feet. Pick the flavor that matches how the terrain works in reality.
+
+## <a name="4b-creating-modifier"></a> Creating a Terrain Modifier
+
+Both flavors share the same settings asset, called a [_**Terrain Modifier**_](#_glossary2-terrainmod). To make one, right-click in the [_**Project**_](#1a-project) tab and choose **Create ▸ Game ▸ Terrain Modifiers**. Give it a clear name like "Ice", "Sand", or "Water".
+
+Select the new asset and the [_**Inspector**_](#1a-inspector) shows all its settings. The main ones, in plain terms:
+
+- **Speed Multiplier** — how fast the player moves. `1` is normal, below `1` is slower (mud, water), above `1` is faster.
+- **Friction Multiplier** — how quickly the player stops. Very low (like `0.04`) gives slippery ice; higher than `1` makes them stop on a dime (sticky sand).
+- **Jump Multiplier** — how high the player can jump here. `1` is normal, lower means stunted jumps (sand, water), higher means a boost (a springy surface).
+- **Fall Gravity Multiplier** — how floaty falling feels. Below `1` makes the player drift down gently (good for water).
+
+For volume terrain specifically, there are a few extra settings:
+
+- **Volume Gravity Scale** — makes the _entire_ jump/fall arc floaty, not just the falling part. Great for the underwater feel.
+- **Continuous Downforce** — a constant downward pull. Use this for quicksand that slowly sucks the player down.
+- **Infinite Jump** — lets the player "swim" by jumping endlessly while inside the volume (see [Swimming](#4e-swimming)).
+- **Is Lethal** / **Lethal Delay** — if the player stays in this volume too long, it kills them. The delay is how many seconds they have. Leave the death clock generous for water (so it acts like a future oxygen meter) or short for something nasty like lava.
+
+You don't have to understand every slider — start from one of the common setups below and nudge values until it feels right.
+
+| Terrain | Speed | Friction | Jump | Notes |
+|---|---|---|---|---|
+| Ice | 1 | 0.04 | 1 | very slippery |
+| Sand | 0.65 | 1.8 | 0.8 | slow, short jumps |
+| Shallow water | 0.55 | 1 | 0.75 | floaty, set Volume Gravity Scale ~0.4 |
+| Quicksand | 0.3 | 1 | 0.45 | set Continuous Downforce ~250, Is Lethal on |
+
+## <a name="4c-surface"></a> Applying Surface Terrain
+
+For a surface like ice or sand, add a **TerrainType** [_**Component**_](#_glossary-c-component) to the ground object the player walks on, and drag your Terrain Modifier asset into its **Modifiers** field. That's all — when the player stands on it, the effect applies, and when they step off, it stops.
+
+## <a name="4d-volume"></a> Applying Volume Terrain (Water, Quicksand)
+
+For a volume like water, the setup is a little different because we're describing an _area_, not a floor. The simplest reliable approach:
+
+1. Create an empty [_**GameObject**_](#_glossary-g-gameobject) over the water area.
+2. Add a **BoxCollider2D** [_**Component**_](#_glossary-c-component) and size it to cover the water. Check its **Is Trigger** box.
+3. Add a **TerrainVolume** [_**Component**_](#_glossary-c-component) and drag your water Terrain Modifier into its **Modifiers** field.
+
+Make sure the GameObject is on the **Trigger** layer (the project uses this layer for these "you're inside an area" checks). That's the whole setup — when the player enters the box, the water effect kicks in; when they leave, it stops.
+
+> **A note on water tiles and collision:** water tiles are often very transparent, and Unity sometimes can't build collision for very transparent art. The map-loading code already handles this automatically by filling in a full-tile collision shape when needed, so you don't have to do anything special — but if you ever notice a water area that the player passes through with no effect at all, that's the kind of thing to flag.
+
+//Add Fig here showing a BoxCollider2D trigger sized over a water area with the TerrainVolume component
+
+## <a name="4e-swimming"></a> Swimming
+
+To make water swimmable rather than just slow, turn on **Infinite Jump** in the water's Terrain Modifier. This lets the player press jump repeatedly to "stroke" upward through the water instead of being limited to a fixed number of jumps. Pair it with a low **Jump Multiplier** (around `0.5`) so each stroke is a small push, and a low **Volume Gravity Scale** (around `0.3`) so they gently sink between strokes. The result reads like swimming. Swim animations will be added later; for now it's about the movement feel.
+
+---
+
+# <a name="5-player-abilities"></a> Player Abilities
+
+Abilities are special actions the player gains by finding items in the world — a whip, a bow, and more to come. The system is built so abilities can be handed to the player the moment they pick up the matching item, and taken away just as easily.
+
+## <a name="5a-how"></a> How Abilities Work
+
+Each ability is its own [_**Component**_](#_glossary-c-component). The player has an **PlayerAbilityManager** component that keeps track of which abilities are active and connects them to the two ability buttons (call them Ability 1 and Ability 2). When the player obtains the whip, the whip ability gets added and slotted to a button; lose the whip and it's removed. For testing, you can also just add an ability component directly to the Player in the [_**Inspector**_](#1a-inspector) — the manager finds it automatically.
+
+This modular setup is the same idea as the enemy behaviors below: small, single-purpose components you add and remove rather than one giant script. It keeps things flexible — new abilities slot in without disturbing the old ones.
+
+## <a name="5b-whip"></a> The Whip / Hookshot
+
+The whip is a short-reach weapon that doubles as a grappling tool. It reaches about two to three tiles in front of the player. Its real trick is latching onto special [_**Hook Points**_](#5d-hookpoints) in the world and letting the player swing across gaps too wide to jump.
+
+The **WhipAbility** component has settings worth knowing:
+- **Max Whip Length** — how far it reaches (in pixels; one tile is 16).
+- **Min Hook Length** — the whip won't grab a hook closer than this, which stops awkward tiny swings.
+- **Origin Height** — how high up the whip emits from (so it comes from the hand, not the feet).
+- **Pump Force** / **Max Swing Angle** — how much the player can build a swing by tapping left/right while hanging, and how far the swing can go.
+
+The player aims the whip with the movement direction — straight ahead, diagonally up, or straight up — so they can reach hooks above and to the sides. Once latched, holding the button and pressing left/right pumps the swing higher, and releasing launches the player off in the direction they're swinging.
+
+> The visible "rope" is currently drawn as a simple line for testing. It'll be replaced with proper whip animations later, so don't worry about how the line itself looks.
+
+## <a name="5c-bow"></a> The Bow & Arrow
+
+The bow fires arrows and requires the player to have both a bow _and_ arrows. The **BowAbility** component fires an **Arrow** [_**Prefab**_](#_glossary-p-prefab) when the button is pressed.
+
+The player can shoot straight ahead (left or right) or diagonally upward. Straight shots fly level and fast; diagonal shots arc through the air like a real arrow. Useful settings:
+- **Arrow Speed** — how fast arrows travel.
+- **Arc Intensity** — how far diagonal shots carry before gravity pulls them down. Higher gives a flatter, longer arc.
+- **Spawn Offset** — where on the player the arrow appears (set the Y to roughly bow height so arrows don't come out of the player's feet).
+- **Fire Cooldown** — minimum time between shots.
+
+To make an arrow, you create an Arrow Prefab: a [_**GameObject**_](#_glossary-g-gameobject) with an arrow **Sprite**, a small trigger collider, a Rigidbody2D, and the **Arrow** component. Then drag that prefab into the BowAbility's **Arrow Prefab** field. Anyone comfortable making a simple prefab (covered in the original guide) can build new projectile types this way.
+
+## <a name="5d-hookpoints"></a> Hook Points
+
+A Hook Point is a spot in the world the whip can grab. To make one, create a small [_**GameObject**_](#_glossary-g-gameobject) (a 2×2 or 3×3 pixel sprite works) with a small circular trigger collider and the **HookPoint** [_**Component**_](#_glossary-c-component), placed on the **Trigger** layer. You'll typically place these as Objects in Tiled, the same way you place other interactive Objects (see the Objects section of the main guide).
+
+Hook Points gently pulse on their own to catch the player's eye, and brighten when the player aims the whip at them, so it's clear where the player can swing from. Place them thoughtfully across gaps — a hook that's higher up gives a wider, more natural-looking swing than one placed low.
+
+//Add Fig here showing a hook point placed over a gap with a swing arc illustrated
+
+---
+
+# <a name="6-enemy-behaviors"></a> Enemy Behaviors
+
+Enemies are built out of small, mix-and-match [_**Component(s)**_](#_glossary-c-component) called **behaviors**. Rather than one big "enemy brain" script, each behavior does one thing — patrol, jump, see the player, chase, shoot, and so on. You build an enemy's personality by adding the behaviors you want to its [_**Prefab**_](#_glossary-p-prefab). A timid creature might get Patrol + Sight + Flee; an aggressive one might get Patrol + Sight + Chase + ContactDamage.
+
+This is the same modular philosophy as the player abilities — small pieces you combine, so we can create lots of enemy variety without writing new code each time.
+
+## <a name="6a-mixing"></a> Mixing & Matching Behaviors
+
+To give an enemy a behavior, select its [_**Prefab**_](#_glossary-p-prefab), and in the [_**Inspector**_](#1a-inspector) use **Add Component** to add the behavior you want, then set its fields. Add as many as make sense together. Most behaviors need the enemy to already have the basics (a Rigidbody2D and the Enemy component), which our enemy prefabs already have.
+
+The behaviors fall into a few natural groups, covered below.
+
+## <a name="6b-movement"></a> Movement: Patrol, Jump, LedgeStop
+
+- **Patrol** — walks back and forth, pausing at each end. Set how long it walks and holds, and which direction it starts. (This one's been around a while; it's the backbone of most wandering enemies.)
+- **EnemyJump** — makes the enemy hop on a timer. Good for frog- or spring-like creatures. The hop interval has a little built-in randomness so it doesn't look robotic. Needs a ground-check point at the enemy's feet, like the player has.
+- **EnemyLedgeStop** — keeps a patrolling enemy from walking off the edge of a platform (and optionally from walking into walls). It looks just ahead of the enemy for solid ground; if there's none, it turns the enemy around. Add this to any patroller you don't want wandering off a cliff.
+
+## <a name="6c-awareness"></a> Awareness: Sight, Chase, Flee
+
+- **EnemySight** — gives the enemy a field of vision, drawn as a cone in the [_**Scene**_](#1a-scene) view so you can see exactly what it can see. Settings control how far it sees (**View Distance**) and how wide the cone is (**View Angle**). It only "sees" the player if they're within the cone _and_ not hidden behind a wall. Crucially, it has three **events** — **On Player Spotted**, **On Player In Sight**, and **On Player Lost** — that you can hook other behaviors to (see [Wiring Behaviors Together](#6f-events)).
+- **EnemyChase** — moves the enemy toward the player. It's meant to be switched on when sight spots the player. It keeps chasing for a moment after losing sight (so the enemy looks like it's searching, not instantly giving up) and can pause a Patrol while it chases.
+- **EnemyFlee** — the opposite of chase: the enemy runs _away_ from the player. Perfect for timid creatures that scatter when seen. Like chase, it's meant to be triggered by sight.
+
+The Sight + Chase (or Sight + Flee) combination is how you make an enemy that "notices" the player and reacts. Not every enemy needs sight, though — a feral creature that just wanders and attacks anything it bumps into can skip it entirely, which reads as an animal that doesn't really care what the player is doing.
+
+//Add Fig here showing the EnemySight vision cone drawn in the Scene view
+
+## <a name="6d-combat"></a> Combat: Projectile, Swing, ContactDamage
+
+- **EnemyProjectile** — fires a projectile prefab on a timer, aiming at the player if they're within range (otherwise shooting straight ahead). It's the enemy version of the player's bow, and it can even use the same Arrow prefab. Assign a projectile prefab and set the fire rate and range.
+- **EnemySwing** — makes the enemy hang from a fixed point and swing back and forth like a pendulum (a spiked ball on a chain, a hanging hazard). Place the enemy at the pivot point; it swings on a rope below. Set the rope length and starting angle.
+- **EnemyContactDamage** — hurts the player on contact and can knock them back. Add this to anything that should be dangerous to touch. It has a short cooldown so it doesn't drain the player instantly, and optional knockback to shove the player away.
+
+## <a name="6e-reactions"></a> Reactions: HealthState, SpawnEnemy
+
+- **EnemyHealthState** — watches the enemy's health and fires an event when it drops below a threshold (and another if it heals back up). Use the **On Enraged** event to make a wounded enemy faster or more aggressive — for example, speeding up its chase or shortening its attack cooldown.
+- **SpawnEnemy** — when this enemy dies, it spawns smaller enemies that burst outward in an arc from where it died (think of a big creature splitting into little ones). It checks for solid ground at each spawn point and nudges the spawn upward if needed, so the little ones never end up stuck inside a wall where the player can't reach them.
+
+## <a name="6f-events"></a> Wiring Behaviors Together with Events
+
+The real power of this system is connecting behaviors using **events**, and you do it entirely in the [_**Inspector**_](#1a-inspector) — no code. Several behaviors (like **EnemySight** and **EnemyHealthState**) have event fields that show up as little boxes in the Inspector with a **+** button.
+
+Here's the typical setup for an enemy that patrols until it sees the player, then chases:
+
+1. Add **Patrol**, **EnemySight**, and **EnemyChase** to the enemy.
+2. On the EnemyChase component, point its **Patrol To Pause** field at the Patrol component.
+3. On the EnemySight component, find the **On Player Spotted** event, click **+**, drag the enemy itself into the object slot, and choose **EnemyChase ▸ BeginChase** from the dropdown.
+4. Do the same for **On Player Lost**, choosing **EnemyChase ▸ EndChase**.
+
+Now sight drives the chase automatically. The same pattern works for sight → flee, or for health-state → enrage (point **On Enraged** at whatever you want to change). Once you've wired one of these, the rest follow the same rhythm: pick the event, drag in the target object, choose the action.
+
+//Add Fig here showing a UnityEvent being wired in the Inspector (On Player Spotted → BeginChase)
+
+---
+
+# <a name="7-game-build"></a> Creating A Game Build
 If we want to create an actual build of the game that runs as an app built for various platforms (Windows, Mac, Linux, etc.,), all we have to do is select the 'File/Build Settings...' option in the Application window of Unity, ensure that we have added the [_**Scene(s)**_](#_glossary-s-scene) we want to include in the build by checking them in the 'Scenes in Build' section, and ensure the correct platform is selected in the 'Target Platform' field. Then we can select 'Build and Run' at the bottom of the 'Build Settings' window, and then choose where we'd like the exported build to be saved and voila, build created!
 
 # <a name="_glossary"></a> Glossary
-[//]: # (## <a name="_glossary-numerical"></a> 0#)
+
 ## <a name="_glossary-a"></a> A
 ### <a name="_glossary-a-animation"></a> **Animation**
 An animation in this sense does not refer to just the sprites themselves which compose the animation, but rather a Unity construct to which sprites can be attached. An animation can be created by right-clicking in the empty space of the right area in the [_**Project**_](#1a-project) tab and selecting ‘Create>Animation’ (towards the bottom of that menu). Essentially an animation represents a collection of sprites, along with some other metadata which determines the 'Samples' (frames per second/speed) of the animation and other various information relevant to rendering or processing the animation.
 
-[//]: # (## <a name="_glossary-b"></a> B)
+## <a name="_glossary-b"></a> B
+### <a name="_glossary2-behavior"></a> **Behavior (Enemy)**
+A single-purpose [_**Component**_](#_glossary-c-component) that gives an enemy one piece of its personality — patrolling, jumping, seeing, chasing, fleeing, shooting, and so on. Enemies are built by combining several behaviors on one [_**Prefab**_](#_glossary-p-prefab) rather than writing one large script.
+
 ## <a name="_glossary-c"></a> C
 ### <a name="_glossary-c-component"></a> **Component**
-A Component is a script which gives functionality to a GameObject. Unity comes installed with many standard Components. The most basic of which is the ‘Transform’ component. Every [_**GameObject**_](#_glossary-g-gameobject) automatically has a Transform component when they are created, which indicates its physical location in the game world (an X/Y/Z coordinate used to position the [_**GameObject**_](#_glossary-g-gameobject) in the game world). There are many other standard Components such as the SpriteRenderer, which renders a 2D image which most of our art assets will probably have. Any custom written scripts are also considered Components. You can learn more about individual Components and what they do in the Unity 2019.4 LTS Manual here [https://docs.unity3d.com/2019.4/Documentation/Manual/](https://docs.unity3d.com/2019.4/Documentation/Manual/)
+A Component is a script which gives functionality to a GameObject. Unity comes installed with many standard Components. The most basic of which is the ‘Transform’ component. Every [_**GameObject**_](#_glossary-g-gameobject) automatically has a Transform component when they are created, which indicates its physical location in the game world (an X/Y/Z coordinate used to position the [_**GameObject**_](#_glossary-g-gameobject) in the game world). There are many other standard Components such as the SpriteRenderer, which renders a 2D image which most of our art assets will probably have. Any custom written scripts are also considered Components. You can learn more about individual Components and what they do in the Unity 2022.3 LTS Manual here [https://docs.unity3d.com/2022.3/Documentation/Manual/](https://docs.unity3d.com/2022.3/Documentation/Manual/)
 
-[//]: # (## <a name="_glossary-d"></a> D)
-[//]: # (## <a name="_glossary-e"></a> E)
-[//]: # (## <a name="_glossary-f"></a> F)
+## <a name="_glossary-e"></a> E
+### <a name="_glossary2-event"></a> **Event (UnityEvent)**
+A connection point in the Inspector that lets one component trigger an action on another without any code. Behaviors like EnemySight expose events (e.g. "On Player Spotted") that you can wire to actions (e.g. "BeginChase") by dragging in a target object and picking the action from a dropdown.
+
 ## <a name="_glossary-g"></a> G
 ### <a name="_glossary-g-gameobject"></a> **GameObject**
 Unity defines a GameObject as a “Base class for all entities in Unity Scenes.” Essentially, everything that can be placed into the Game World is a GameObject. Including sprites, tile maps, the camera, and UI elements.
 
-[//]: # (## <a name="_glossary-h"></a> H)
-[//]: # (## <a name="_glossary-i"></a> I)
-[//]: # (## <a name="_glossary-j"></a> J)
-[//]: # (## <a name="_glossary-k"></a> K)
-[//]: # (## <a name="_glossary-l"></a> L)
-[//]: # (## <a name="_glossary-m"></a> M)
-[//]: # (## <a name="_glossary-n"></a> N)
-[//]: # (## <a name="_glossary-o"></a> O)
+## <a name="_glossary-n"></a> N
+### <a name="_glossary2-node"></a> **Node**
+In the Dialogue Tree Editor, a Node is a single box in the conversation flowchart. A **Dialogue Node** is one line a character speaks; a **Dialogue Option** is one choice the player can make. Nodes are connected by lines to form the branching flow of a conversation.
+
+### <a name="_glossary2-npc"></a> **NPC**
+Short for "non-player character" — any character in the world the player doesn't control, such as a villager, shopkeeper, or quest-giver. In our project an NPC is a [_**GameObject**_](#_glossary-g-gameobject) with an **NPC** [_**Component**_](#_glossary-c-component) (holding its name and portrait) and usually an **NPCDialogue** component (holding its conversation). An NPC can also be flagged hostile, making it behave like an enemy.
+
 ## <a name="_glossary-p"></a> P
 ### <a name="_glossary-p-prefab"></a> **Prefab**
 A Prefab is an extension of a [_**GameObject**_](#_glossary-g-gameobject) that has been saved as a predefined, specific instance of that GameObject. In our project, almost everything will have a Prefab, besides tiles. Essentially anything that interacts with the player or the world. The Player, NPCs, Enemies, Items, etc., will all have a corresponding Prefab that has all the of the appropriate functionality for the [_**GameObject**_](#_glossary-g-gameobject) saved so that it can be loaded into the world in a specific way.
 
-[//]: # (## <a name="_glossary-q"></a> Q)
-[//]: # (## <a name="_glossary-r"></a> R)
+## <a name="_glossary-q"></a> Q
+### <a name="_glossary2-questdb"></a> **Quest Database**
+A single asset that holds the list of all quests in the game — their IDs, names, and descriptions. When it exists, the Dialogue Tree Editor can show quest choices as a convenient dropdown instead of asking you to type quest IDs by hand. Created via **Create ▸ Dialogue Editor ▸ Quest Database** (or the shortcut button in the editor's Quest Events section).
+
 ## <a name="_glossary-s"></a> S
 ### <a name="_glossary-s-scene"></a> **Scene**
 A Scene is essentially the equivalent of a level. Each Scene is loaded from the project separately. Scenes should be named the same name as the Tiled map upon which they are based. For example if the name of the Tiled map is “Dungeon1.json“, the Scene should be named “Dungeon1“. The reason being that the MapManager script uses the Scene name to load the appropriate map from the ‘...Assets/Resources/Maps’ folder.
+
 ## <a name="_glossary-t"></a> T
+### <a name="_glossary2-terrainmod"></a> **Terrain Modifier**
+A small settings asset that describes how a piece of terrain affects the player — speed, friction, jump height, gravity, and hazards. The same kind of asset is used for both surface terrain (ice, sand) applied via a **TerrainType** component, and volume terrain (water, quicksand) applied via a **TerrainVolume** component. Created via **Create ▸ Game ▸ Terrain Modifiers**.
+
 ### <a name="_glossary-t-tileset"></a> **Tileset**
 A collection of tiles contained in a single ‘.png’ file. Tilesets are split when importing into Tiled / Unity respectively. Standard tile size for our project is 16 x 16 pixels. No spacing between tiles in the art file. “Blank” or “empty” tiles (a completely transparent area devoid of any pixels in a single tile area) in the Tileset are also considered tiles and will be assigned a number ID/index of their own upon splitting the Tileset.
-
-[//]: # (## <a name="_glossary-u"></a> U)
-[//]: # (## <a name="_glossary-v"></a> V)
-[//]: # (## <a name="_glossary-w"></a> W)
-[//]: # (## <a name="_glossary-x"></a> X)
-[//]: # (## <a name="_glossary-y"></a> Y)
-[//]: # (## <a name="_glossary-z"></a> Z)
