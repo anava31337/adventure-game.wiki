@@ -1,6 +1,6 @@
 ![Project Reference Guide v2.0](https://www.dropbox.com/s/8gaqs5lsl30318s/Screen%20Shot%202023-05-22%20at%209.11.10%20PM%20%40%20300ppi.png?raw=1)
 
- _Note: The project now runs on **Unity 2022.3.52f1** (up from 2019.4.28f1); the interface is nearly identical, so all the original instructions still apply.
+ _Note: The project now runs on **Unity 2022.3.52f1** (up from 2019.4.28f1); the interface is nearly identical, so all the original instructions still apply._
 
 
 <!---
