@@ -1,10 +1,10 @@
 ## List of Features
 
 ## Choice of Game Engine & Tools
-Unity 4.28f
+Unity 2022.3.52f1
 Visual Studio
 Tiled Map Editor
-Aesprite
+Aseprite
 Photoshop
 Discord
 GitHub
