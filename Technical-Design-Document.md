@@ -1,14 +1,14 @@
 ## List of Features
 
 ## Choice of Game Engine & Tools
-Unity 2022.3.52f1
-Visual Studio
-Tiled Map Editor
-Aseprite
-Photoshop
-Discord
-GitHub
-DropBox
+- Unity 2022.3.52f1
+- Visual Studio
+- Tiled Map Editor
+- Aseprite
+- Photoshop
+- Discord
+- GitHub
+- DropBox
 
 ## High Level Diagrams 
 
